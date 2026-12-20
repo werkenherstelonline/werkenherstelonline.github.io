@@ -1,22 +1,21 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-root="../../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Woordenlijst verzuim en re-integratie: moeilijke woorden uitgelegd | Herstelwijzer</title>
-<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Woordenlijst. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste controle. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
+<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Woordenlijst. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste update. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
 <meta name="description" content="Moeilijke woorden over ziekte, verzuim en re-integratie uitgelegd in gewone taal. Van actueel oordeel tot Ziektewet.">
 <meta name="theme-color" content="#eef3f1">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<!-- [DOMEIN] invullen zodra het domein bekend is -->
-<link rel="canonical" href="https://[DOMEIN]/vragen/woordenlijst/">
+<link rel="canonical" href="https://werkenherstel.online/vragen/woordenlijst/">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:site_name" content="Herstelwijzer">
 <meta property="og:title" content="Woordenlijst">
 <meta property="og:description" content="Moeilijke woorden over ziekte, verzuim en re-integratie uitgelegd in gewone taal. Van actueel oordeel tot Ziektewet.">
-<meta property="og:url" content="https://[DOMEIN]/vragen/woordenlijst/">
-<meta property="og:image" content="https://[DOMEIN]/assets/img/deelafbeelding.png">
+<meta property="og:url" content="https://werkenherstel.online/vragen/woordenlijst/">
+<meta property="og:image" content="https://werkenherstel.online/assets/img/deelafbeelding.png">
 <link rel="preload" href="../../assets/fonts/source-sans-3.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="../../assets/css/site.css">
 <script type="application/ld+json">
@@ -28,24 +27,23 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://[DOMEIN]/"
+      "item": "https://werkenherstel.online/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Veelgestelde vragen",
-      "item": "https://[DOMEIN]/vragen/"
+      "item": "https://werkenherstel.online/vragen/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Woordenlijst",
-      "item": "https://[DOMEIN]/vragen/woordenlijst/"
+      "item": "https://werkenherstel.online/vragen/woordenlijst/"
     }
   ]
 }
 </script>
-<!-- Bezoekersstatistieken zonder cookies (Cloudflare Web Analytics): code hier plakken zodra de site online staat -->
 </head>
 <body>
 
@@ -65,10 +63,30 @@
         <path d="M5 9h21l5 4.5-5 4.5H5z" fill="var(--pine)"/>
         <path d="M29 20H9l-5 4.5L9 29h20z" fill="var(--lake)"/>
       </svg>
-      Herstelwijzer
+      <span class="brand-text">Herstelwijzer<small>Praktische informatie over ziekte, herstel en werk</small></span>
     </a>
-    <a class="head-btn" href="../../#zoeken"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
+    <nav class="topnav" aria-label="Rubrieken">
+      <ul>
+        <li><a href="../../ziek-gemeld/">Ziek gemeld</a></li>
+        <li><a href="../../weer-aan-het-werk/">Weer aan het werk</a></li>
+        <li><a href="../../klachten/">Klachten A-Z</a></li>
+        <li><a href="../../regels-en-rechten/">Regels en rechten</a></li>
+        <li><a href="../../werkgevers/">Werkgevers</a></li>
+      </ul>
+    </nav>
+    <a class="head-btn" id="zoek-knop" href="../../#zoeken" aria-controls="kopzoek" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
     <button class="head-btn" type="button" id="menu-knop" aria-expanded="false" aria-controls="menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>Menu</button>
+  </div>
+  <div class="head-search" id="kopzoek" hidden>
+    <div class="wrap">
+      <form class="search-box" role="search" data-zoek>
+        <label class="visually-hidden" for="kopzoekwoord">Zoek op deze site</label>
+        <input type="search" id="kopzoekwoord" autocomplete="off" placeholder="Bijvoorbeeld: loon, rugpijn of spoor 2">
+        <button class="btn" type="submit">Zoek</button>
+      </form>
+      <p class="zoek-privacy">Zoeken gebeurt in je eigen browser. Je zoekwoorden worden niet verstuurd.</p>
+      <div aria-live="polite" class="zoek-uit"></div>
+    </div>
   </div>
   <nav class="menu" id="menu" aria-label="Hoofdmenu">
     <div class="wrap">
@@ -80,6 +98,9 @@
         <li><a href="../../regels-en-rechten/"><strong>Regels en rechten</strong><span>Poortwachter, privacy, UWV en de WIA</span></a></li>
         <li><a href="../../werkgevers/"><strong>Voor werkgevers</strong><span>Je rol en wat je wel en niet mag vragen</span></a></li>
         <li><a href="../../richtlijnen/"><strong>Richtlijnen</strong><span>Beroepsrichtlijnen in gewone taal</span></a></li>
+        <li><a href="../../gezond-werken/"><strong>Gezond werken</strong><span>Werkdruk, ongewenst gedrag en zorgverlof</span></a></li>
+        <li><a href="../../tools/"><strong>Tools</strong><span>Planner, rekenhulp, opbouwschema en meer</span></a></li>
+        <li><a href="../../uitleg/"><strong>Uitlegplaten</strong><span>Plaatjes om samen te bekijken</span></a></li>
         <li><a href="../../hulpmiddelen/"><strong>Hulpmiddelen</strong><span>Checklists en schema's om te printen</span></a></li>
         <li><a href="../../vragen/"><strong>Vragen en woordenlijst</strong><span>Korte antwoorden en moeilijke woorden</span></a></li>
       </ul>
@@ -97,6 +118,7 @@
         </ol>
       </nav>
       <h1>Woordenlijst</h1>
+      <div class="page-tools" id="paginatools" hidden></div>
       <div class="summary">
         <h2>In het kort</h2>
         <ul>
@@ -109,7 +131,8 @@
   </div>
 
   <div class="band">
-    <div class="wrap"><div class="prose">
+    <div class="wrap page-grid">
+    <div class="prose">
 
 <ul class="letters" aria-label="Kies een letter">
   <li><a href="#letter-0-9">0-9</a></li>
@@ -118,6 +141,7 @@
   <li><a href="#letter-c">C</a></li>
   <li><a href="#letter-d">D</a></li>
   <li><a href="#letter-e">E</a></li>
+  <li><a href="#letter-f">F</a></li>
   <li><a href="#letter-h">H</a></li>
   <li><a href="#letter-i">I</a></li>
   <li><a href="#letter-j">J</a></li>
@@ -136,193 +160,218 @@
 </ul>
 <h2 id="letter-0-9">0-9</h2>
 <dl>
-  <dt>42e-weeksmelding</dt>
+  <dt id="t-42e-weeksmelding">42e-weeksmelding</dt>
   <dd>De melding die je werkgever doet bij UWV als je 42 weken ziek bent.</dd>
 </dl>
 <h2 id="letter-a">A</h2>
 <dl>
-  <dt>Actueel oordeel</dt>
+  <dt id="t-actueel-oordeel">Actueel oordeel</dt>
   <dd>Het nieuwste advies van de bedrijfsarts over wat je kunt. <a href="../../regels-en-rechten/documenten/">Lees meer</a></dd>
-  <dt>Arbeidsdeskundige</dt>
+  <dt id="t-ado">ADO</dt>
+  <dd>Arbeidsdeskundig onderzoek: een onderzoek dat vergelijkt wat je kunt met wat je werk vraagt, en welk werk past. <a href="../../weer-aan-het-werk/arbeidsdeskundig-onderzoek/">Lees meer</a></dd>
+  <dt id="t-aios">AIOS</dt>
+  <dd>Arts in opleiding tot specialist. Een AIOS bedrijfsgeneeskunde wordt bedrijfsarts en werkt onder supervisie. <a href="../../regels-en-rechten/wie-doet-wat/">Lees meer</a></dd>
+  <dt id="t-arbeidsdeskundige">Arbeidsdeskundige</dt>
   <dd>Specialist in werk. Kijkt welk werk past bij wat je kunt. <a href="../../weer-aan-het-werk/arbeidsdeskundig-onderzoek/">Lees meer</a></dd>
-  <dt>Arbeidsongeschikt</dt>
+  <dt id="t-arbeidsongeschikt">Arbeidsongeschikt</dt>
   <dd>Je kunt door ziekte niet of minder werken en verdienen dan vroeger. <a href="../../regels-en-rechten/wia/">Lees meer</a></dd>
-  <dt>Arbeidstherapeutisch werken</dt>
+  <dt id="t-arbeidstherapeutisch-werken">Arbeidstherapeutisch werken</dt>
   <dd>Oefenen met werken terwijl je ziek gemeld blijft. <a href="../../weer-aan-het-werk/opbouwen/">Lees meer</a></dd>
-  <dt>Arbo-adviseur</dt>
-  <dd>Adviseur die samen met de bedrijfsarts en onder diens verantwoordelijkheid werkt. <a href="../../ziek-gemeld/gesprek-arbo-adviseur/">Lees meer</a></dd>
-  <dt>Arbodienst</dt>
+  <dt id="t-arbo-adviseur">Arbo-adviseur</dt>
+  <dd>Professional die afgebakende taken uitvoert in opdracht van de bedrijfsarts (taakdelegatie). De bedrijfsarts blijft eindverantwoordelijk. <a href="../../ziek-gemeld/gesprek-bedrijfsarts/">Lees meer</a></dd>
+  <dt id="t-arboarts">Arboarts</dt>
+  <dd>Arts met een BIG-registratie die in de bedrijfsgeneeskunde werkt, onder supervisie van een bedrijfsarts. Ook wel basisarts. <a href="../../regels-en-rechten/wie-doet-wat/">Lees meer</a></dd>
+  <dt id="t-arbodienst">Arbodienst</dt>
   <dd>Organisatie met bedrijfsartsen en andere deskundigen die werkgevers helpt bij verzuim en gezond werken.</dd>
-  <dt>Arbowet</dt>
+  <dt id="t-arbowet">Arbowet</dt>
   <dd>De wet over gezond en veilig werken. <a href="../../werkgevers/preventie/">Lees meer</a></dd>
 </dl>
 <h2 id="letter-b">B</h2>
 <dl>
-  <dt>Basiscontract</dt>
+  <dt id="t-bar">BAR</dt>
+  <dd>Beschrijving Arbeidsbelastbaarheid en Re-integratiemogelijkheden: hulpmiddel van de bedrijfsarts om op een vaste manier te beschrijven wat je kunt. <a href="../../weer-aan-het-werk/arbeidsdeskundig-onderzoek/">Lees meer</a></dd>
+  <dt id="t-basiscontract">Basiscontract</dt>
   <dd>Het verplichte contract tussen werkgever en arbodienst of bedrijfsarts. <a href="../../werkgevers/preventie/">Lees meer</a></dd>
-  <dt>Bedrijfsarts</dt>
-  <dd>Arts die kijkt naar werk en gezondheid. Adviseert werknemer en werkgever. <a href="../../regels-en-rechten/wie-doet-wat/">Lees meer</a></dd>
-  <dt>Beroepsgeheim</dt>
+  <dt id="t-bedrijfsarts">Bedrijfsarts</dt>
+  <dd>Geregistreerd medisch specialist in arbeid en gezondheid. Is eindverantwoordelijk voor de begeleiding en adviseert werknemer en werkgever. <a href="../../regels-en-rechten/wie-doet-wat/">Lees meer</a></dd>
+  <dt id="t-belastbaarheid">Belastbaarheid</dt>
+  <dd>Wat je op dit moment aankunt, lichamelijk en psychisch. Dat beschrijft de bedrijfsarts. <a href="../../weer-aan-het-werk/belastbaarheid/">Lees meer</a></dd>
+  <dt id="t-benutbare-mogelijkheden">Benutbare mogelijkheden</dt>
+  <dd>Wat je ondanks je klachten nog kunt doen in werk. Daar kijkt de bedrijfsarts naar. <a href="../../weer-aan-het-werk/belastbaarheid/">Lees meer</a></dd>
+  <dt id="t-beroepsgeheim">Beroepsgeheim</dt>
   <dd>De plicht van artsen om niets door te vertellen over je gezondheid zonder jouw toestemming. <a href="../../regels-en-rechten/privacy/">Lees meer</a></dd>
-  <dt>Beroepsziekte</dt>
+  <dt id="t-beroepsziekte">Beroepsziekte</dt>
   <dd>Een ziekte die (vooral) door je werk komt. <a href="../../regels-en-rechten/ziek-door-werk/">Lees meer</a></dd>
-  <dt>Beter melden</dt>
+  <dt id="t-beter-melden">Beter melden</dt>
   <dd>Laten weten dat je weer helemaal aan het werk kunt. <a href="../../weer-aan-het-werk/beter-melden/">Lees meer</a></dd>
 </dl>
 <h2 id="letter-c">C</h2>
 <dl>
-  <dt>Cao</dt>
+  <dt id="t-cao">Cao</dt>
   <dd>Collectieve arbeidsovereenkomst: afspraken over werk en loon voor een sector of bedrijf.</dd>
-  <dt>Casemanager</dt>
+  <dt id="t-casemanager">Casemanager</dt>
   <dd>Je vaste contactpersoon die je re-integratie regelt en bewaakt. <a href="../../regels-en-rechten/wie-doet-wat/">Lees meer</a></dd>
 </dl>
 <h2 id="letter-d">D</h2>
 <dl>
-  <dt>Deskundigenoordeel</dt>
-  <dd>Onafhankelijk oordeel van UWV als werknemer en werkgever het niet eens zijn. <a href="../../regels-en-rechten/niet-eens/">Lees meer</a></dd>
-  <dt>Detachering</dt>
+  <dt id="t-deskundigenoordeel">Deskundigenoordeel</dt>
+  <dd>Onafhankelijk advies van UWV over arbeidsgeschiktheid, passend werk of re-integratie. Kost de werknemer € 100. <a href="../../regels-en-rechten/niet-eens/">Lees meer</a></dd>
+  <dt id="t-detachering">Detachering</dt>
   <dd>Tijdelijk bij een andere werkgever werken terwijl je bij je eigen werkgever in dienst blijft. <a href="../../weer-aan-het-werk/spoor-1-en-2/">Lees meer</a></dd>
 </dl>
 <h2 id="letter-e">E</h2>
 <dl>
-  <dt>Eerstejaarsevaluatie</dt>
+  <dt id="t-eerstejaarsevaluatie">Eerstejaarsevaluatie</dt>
   <dd>Terugblik op het eerste ziektejaar, uiterlijk in week 52. <a href="../../regels-en-rechten/documenten/">Lees meer</a></dd>
-  <dt>Eigenrisicodrager</dt>
+  <dt id="t-eigenrisicodrager">Eigenrisicodrager</dt>
   <dd>Werkgever die zelf de kosten van de Ziektewet of WGA draagt, in plaats van premie aan UWV. <a href="../../werkgevers/kosten-en-verzekeringen/">Lees meer</a></dd>
-  <dt>Eindevaluatie</dt>
+  <dt id="t-eindevaluatie">Eindevaluatie</dt>
   <dd>Terugblik op de hele ziekteperiode, voor de WIA-aanvraag. <a href="../../regels-en-rechten/documenten/">Lees meer</a></dd>
-  <dt>Energiedagboek</dt>
+  <dt id="t-energiedagboek">Energiedagboek</dt>
   <dd>Een overzicht waarin je bijhoudt wat je doet en hoeveel energie het kost. <a href="../../herstel/energie/">Lees meer</a></dd>
+</dl>
+<h2 id="letter-f">F</h2>
+<dl>
+  <dt id="t-fml">FML</dt>
+  <dd>Functionele Mogelijkhedenlijst: vaste lijst waarin een arts beschrijft wat je wel en niet kunt. <a href="../../weer-aan-het-werk/arbeidsdeskundig-onderzoek/">Lees meer</a></dd>
 </dl>
 <h2 id="letter-h">H</h2>
 <dl>
-  <dt>Huisarts</dt>
+  <dt id="t-huisarts">Huisarts</dt>
   <dd>Je eigen dokter. Er voor je behandeling.</dd>
 </dl>
 <h2 id="letter-i">I</h2>
 <dl>
-  <dt>IVA</dt>
-  <dd>Inkomensvoorziening volledig arbeidsongeschikten: WIA-uitkering als je niet of bijna niet meer kunt werken en weinig kans hebt op herstel. <a href="../../regels-en-rechten/wia/">Lees meer</a></dd>
+  <dt id="t-iva">IVA</dt>
+  <dd>Inkomensvoorziening volledig arbeidsongeschikten: WIA-uitkering als je volledig en duurzaam arbeidsongeschikt bent. <a href="../../regels-en-rechten/wia/">Lees meer</a></dd>
+  <dt id="t-izp">IZP</dt>
+  <dd>Inzetbaarheidsprofiel: beschrijving door de bedrijfsarts van waarvoor je inzetbaar bent in werk. <a href="../../weer-aan-het-werk/arbeidsdeskundig-onderzoek/">Lees meer</a></dd>
 </dl>
 <h2 id="letter-j">J</h2>
 <dl>
-  <dt>Jobcoach</dt>
+  <dt id="t-jobcoach">Jobcoach</dt>
   <dd>Iemand die je op je werk begeleidt. <a href="../../weer-aan-het-werk/aangepast-werk/">Lees meer</a></dd>
 </dl>
 <h2 id="letter-l">L</h2>
 <dl>
-  <dt>Loondoorbetaling</dt>
+  <dt id="t-loondoorbetaling">Loondoorbetaling</dt>
   <dd>Je werkgever betaalt je loon door als je ziek bent, maximaal 2 jaar. <a href="../../ziek-gemeld/loon/">Lees meer</a></dd>
-  <dt>Loonsanctie</dt>
-  <dd>Je werkgever moet langer loon betalen omdat er te weinig aan re-integratie is gedaan. <a href="../../regels-en-rechten/loonsanctie/">Lees meer</a></dd>
+  <dt id="t-loonsanctie">Loonsanctie</dt>
+  <dd>Je werkgever moet tot 52 weken langer loon betalen, omdat er zonder goede reden te weinig aan re-integratie is gedaan. <a href="../../regels-en-rechten/loonsanctie/">Lees meer</a></dd>
 </dl>
 <h2 id="letter-m">M</h2>
 <dl>
-  <dt>Mediation</dt>
+  <dt id="t-mediation">Mediation</dt>
   <dd>Bemiddeling door een neutrale persoon bij een conflict. <a href="../../ziek-gemeld/conflict/">Lees meer</a></dd>
-  <dt>Minimumloon</dt>
+  <dt id="t-minimumloon">Minimumloon</dt>
   <dd>Het laagste loon dat een werkgever volgens de wet mag betalen.</dd>
 </dl>
 <h2 id="letter-n">N</h2>
 <dl>
-  <dt>No-riskpolis</dt>
+  <dt id="t-no-riskpolis">No-riskpolis</dt>
   <dd>Regeling waarbij UWV bij ziekte een uitkering betaalt, bijvoorbeeld voor werknemers met een arbeidsbeperking. <a href="../../werkgevers/kosten-en-verzekeringen/">Lees meer</a></dd>
-  <dt>NVAB</dt>
+  <dt id="t-nvab">NVAB</dt>
   <dd>Nederlandse Vereniging voor Arbeids- en Bedrijfsgeneeskunde: vereniging van bedrijfsartsen. <a href="../../richtlijnen/">Lees meer</a></dd>
-  <dt>NVVG</dt>
+  <dt id="t-nvvg">NVVG</dt>
   <dd>Nederlandse Vereniging voor Verzekeringsgeneeskunde: vereniging van verzekeringsartsen. <a href="../../richtlijnen/">Lees meer</a></dd>
 </dl>
 <h2 id="letter-o">O</h2>
 <dl>
-  <dt>Opzegverbod</dt>
+  <dt id="t-opzegverbod">Opzegverbod</dt>
   <dd>Je werkgever mag je contract niet opzeggen als je ziek bent, met uitzonderingen. <a href="../../ziek-gemeld/contract/">Lees meer</a></dd>
 </dl>
 <h2 id="letter-p">P</h2>
 <dl>
-  <dt>PAGO</dt>
+  <dt id="t-pacing">Pacing</dt>
+  <dd>Je activiteiten zo verdelen dat je binnen je energiegrenzen blijft. <a href="../../klachten/long-covid/">Lees meer</a></dd>
+  <dt id="t-pago">PAGO</dt>
   <dd>Periodiek arbeidsgezondheidskundig onderzoek: een vrijwillig onderzoek naar gezondheid en werk. <a href="../../werkgevers/preventie/">Lees meer</a></dd>
-  <dt>Passend werk</dt>
+  <dt id="t-passend-werk">Passend werk</dt>
   <dd>Werk dat past bij wat je nog kunt, ook als het ander werk is. <a href="../../weer-aan-het-werk/aangepast-werk/">Lees meer</a></dd>
-  <dt>Plan van aanpak</dt>
+  <dt id="t-pem">PEM</dt>
+  <dd>Post-exertionele malaise: klachten die erger worden na inspanning, soms pas uren of dagen later. <a href="../../klachten/long-covid/">Lees meer</a></dd>
+  <dt id="t-plan-van-aanpak">Plan van aanpak</dt>
   <dd>Het plan van werknemer en werkgever voor terugkeer naar werk, uiterlijk in week 8. <a href="../../weer-aan-het-werk/plan-van-aanpak/">Lees meer</a></dd>
-  <dt>Preventiemedewerker</dt>
+  <dt id="t-preventiemedewerker">Preventiemedewerker</dt>
   <dd>Medewerker die helpt bij gezond en veilig werken. <a href="../../werkgevers/preventie/">Lees meer</a></dd>
-  <dt>Probleemanalyse</dt>
+  <dt id="t-probleemanalyse">Probleemanalyse</dt>
   <dd>Advies van de bedrijfsarts over wat je wel en niet kunt, uiterlijk rond week 6. <a href="../../weer-aan-het-werk/plan-van-aanpak/">Lees meer</a></dd>
 </dl>
 <h2 id="letter-r">R</h2>
 <dl>
-  <dt>Re-integratie</dt>
+  <dt id="t-re-integratie">Re-integratie</dt>
   <dd>Terugkeer naar werk na ziekte. <a href="../../weer-aan-het-werk/">Lees meer</a></dd>
-  <dt>Re-integratiebureau</dt>
+  <dt id="t-re-integratiebureau">Re-integratiebureau</dt>
   <dd>Bureau dat helpt bij het vinden van werk, vaak bij spoor 2. <a href="../../weer-aan-het-werk/spoor-1-en-2/">Lees meer</a></dd>
-  <dt>Re-integratieverslag</dt>
+  <dt id="t-re-integratieverslag">Re-integratieverslag</dt>
   <dd>Alle documenten over je re-integratie samen. Nodig voor de WIA-aanvraag. <a href="../../regels-en-rechten/documenten/">Lees meer</a></dd>
-  <dt>Revalidatie</dt>
+  <dt id="t-revalidatie">Revalidatie</dt>
   <dd>Begeleiding om na ziekte of een ongeluk weer zo goed mogelijk mee te doen. <a href="../../herstel/revalidatie/">Lees meer</a></dd>
-  <dt>Richtlijn</dt>
+  <dt id="t-richtlijn">Richtlijn</dt>
   <dd>Advies voor artsen over de beste aanpak. <a href="../../richtlijnen/">Lees meer</a></dd>
-  <dt>RI&amp;E</dt>
+  <dt id="t-rie">RI&amp;E</dt>
   <dd>Risico-inventarisatie en -evaluatie: overzicht van de risico's in het werk. <a href="../../werkgevers/preventie/">Lees meer</a></dd>
 </dl>
 <h2 id="letter-s">S</h2>
 <dl>
-  <dt>Second opinion</dt>
+  <dt id="t-second-opinion">Second opinion</dt>
   <dd>Een tweede mening van een andere bedrijfsarts. <a href="../../regels-en-rechten/niet-eens/">Lees meer</a></dd>
-  <dt>Spoor 1</dt>
+  <dt id="t-spoor-1">Spoor 1</dt>
   <dd>Terugkeer naar werk bij je eigen werkgever. <a href="../../weer-aan-het-werk/spoor-1-en-2/">Lees meer</a></dd>
-  <dt>Spoor 2</dt>
+  <dt id="t-spoor-2">Spoor 2</dt>
   <dd>Terugkeer naar werk bij een andere werkgever. <a href="../../weer-aan-het-werk/spoor-1-en-2/">Lees meer</a></dd>
-  <dt>Spreekuur bedrijfsarts</dt>
+  <dt id="t-spreekuur-bedrijfsarts">Spreekuur bedrijfsarts</dt>
   <dd>Je mag ook zonder ziekmelding met vragen over werk en gezondheid naar de bedrijfsarts. <a href="../../ziek-gemeld/rechten-en-plichten/">Lees meer</a></dd>
+  <dt id="t-supervisie">Supervisie</dt>
+  <dd>Een arts die nog geen bedrijfsarts is, werkt onder begeleiding en verantwoordelijkheid van een bedrijfsarts. <a href="../../regels-en-rechten/wie-doet-wat/">Lees meer</a></dd>
 </dl>
 <h2 id="letter-t">T</h2>
 <dl>
-  <dt>Taakdelegatie</dt>
-  <dd>Een bedrijfsarts laat een deel van het werk doen door een ander, onder eigen verantwoordelijkheid. <a href="../../regels-en-rechten/wie-doet-wat/">Lees meer</a></dd>
-  <dt>Time-out</dt>
+  <dt id="t-taakdelegatie">Taakdelegatie</dt>
+  <dd>Een bedrijfsarts laat afgebakende taken doen door een andere professional. De bedrijfsarts blijft verantwoordelijk. <a href="../../regels-en-rechten/wie-doet-wat/">Lees meer</a></dd>
+  <dt id="t-time-out">Time-out</dt>
   <dd>Korte periode van afstand bij een conflict. Geen ziekteverlof. <a href="../../ziek-gemeld/conflict/">Lees meer</a></dd>
-  <dt>Transitievergoeding</dt>
+  <dt id="t-transitievergoeding">Transitievergoeding</dt>
   <dd>Vergoeding die je meestal krijgt als je werkgever je ontslaat. <a href="../../regels-en-rechten/ontslag-na-2-jaar/">Lees meer</a></dd>
 </dl>
 <h2 id="letter-u">U</h2>
 <dl>
-  <dt>UWV</dt>
+  <dt id="t-uwv">UWV</dt>
   <dd>Uitvoeringsinstituut Werknemersverzekeringen: voert onder meer de Ziektewet en de WIA uit.</dd>
 </dl>
 <h2 id="letter-v">V</h2>
 <dl>
-  <dt>Vangnetregeling</dt>
+  <dt id="t-vangnetregeling">Vangnetregeling</dt>
   <dd>Regeling waarbij UWV de werkgever compenseert, bijvoorbeeld bij ziekte door zwangerschap. <a href="../../regels-en-rechten/ziektewet/">Lees meer</a></dd>
-  <dt>Vaststellingsovereenkomst</dt>
+  <dt id="t-vaststellingsovereenkomst">Vaststellingsovereenkomst</dt>
   <dd>Afspraak tussen werkgever en werknemer om het contract samen te stoppen. <a href="../../ziek-gemeld/contract/">Lees meer</a></dd>
-  <dt>Vertrouwenspersoon</dt>
+  <dt id="t-vertrouwenspersoon">Vertrouwenspersoon</dt>
   <dd>Iemand bij wie je vertrouwelijk je verhaal kwijt kunt, bijvoorbeeld over een conflict. <a href="../../ziek-gemeld/conflict/">Lees meer</a></dd>
-  <dt>Verzekeringsarts</dt>
+  <dt id="t-verzekeringsarts">Verzekeringsarts</dt>
   <dd>Arts die, bijvoorbeeld bij UWV, beoordeelt wat je nog kunt. <a href="../../regels-en-rechten/gesprek-uwv/">Lees meer</a></dd>
-  <dt>Verzuimprotocol</dt>
+  <dt id="t-verzuimprotocol">Verzuimprotocol</dt>
   <dd>De regels van je werkgever voor ziekmelden en contact tijdens ziekte. <a href="../../ziek-gemeld/">Lees meer</a></dd>
-  <dt>Verzuimverzekering</dt>
+  <dt id="t-verzuimverzekering">Verzuimverzekering</dt>
   <dd>Verzekering voor werkgevers voor het loon dat ze doorbetalen bij ziekte. <a href="../../werkgevers/kosten-en-verzekeringen/">Lees meer</a></dd>
 </dl>
 <h2 id="letter-w">W</h2>
 <dl>
-  <dt>Wachtdag</dt>
+  <dt id="t-wachtdag">Wachtdag</dt>
   <dd>Dag aan het begin van je ziekte waarover je geen loon krijgt. Maximaal 2. <a href="../../ziek-gemeld/loon/">Lees meer</a></dd>
-  <dt>Werkplekaanpassing</dt>
+  <dt id="t-werkplekaanpassing">Werkplekaanpassing</dt>
   <dd>Aanpassing aan je werkplek zodat je kunt werken. <a href="../../werkgevers/werkplek/">Lees meer</a></dd>
-  <dt>Wet verbetering poortwachter</dt>
+  <dt id="t-wet-verbetering-poortwachter">Wet verbetering poortwachter</dt>
   <dd>De wet die regelt wat werknemer en werkgever doen bij langdurige ziekte. <a href="../../regels-en-rechten/">Lees meer</a></dd>
-  <dt>WGA</dt>
-  <dd>Werkhervatting gedeeltelijk arbeidsongeschikten: WIA-uitkering als je nog deels kunt werken. <a href="../../regels-en-rechten/wia/">Lees meer</a></dd>
-  <dt>WIA</dt>
+  <dt id="t-wga">WGA</dt>
+  <dd>Werkhervatting gedeeltelijk arbeidsongeschikten: WIA-uitkering als je gedeeltelijk arbeidsongeschikt bent, of volledig met kans op verbetering. <a href="../../regels-en-rechten/wia/">Lees meer</a></dd>
+  <dt id="t-wia">WIA</dt>
   <dd>Wet werk en inkomen naar arbeidsvermogen: uitkering na 2 jaar ziekte. <a href="../../regels-en-rechten/wia/">Lees meer</a></dd>
 </dl>
 <h2 id="letter-z">Z</h2>
 <dl>
-  <dt>Zelfstandige</dt>
+  <dt id="t-zelfstandige">Zelfstandige</dt>
   <dd>Iemand met een eigen bedrijf, zoals een zzp'er. Krijgt geen loon doorbetaald bij ziekte. <a href="../../regels-en-rechten/zelfstandig/">Lees meer</a></dd>
-  <dt>Ziektewet</dt>
+  <dt id="t-ziektewet">Ziektewet</dt>
   <dd>Wet voor een uitkering bij ziekte als je geen werkgever hebt die je loon betaalt. <a href="../../regels-en-rechten/ziektewet/">Lees meer</a></dd>
 </dl>
 
@@ -334,7 +383,36 @@
           <li><a href="https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/arbeidsomstandigheden/waar-moet-mijn-werkgever-voor-zorgen-volgens-de-arbowet">Rijksoverheid: waar moet mijn werkgever voor zorgen volgens de Arbowet?</a></li>
         </ul>
       </div>
-      <p class="checked">Laatst gecontroleerd: [MAAND JAAR]</p>
+      <p class="checked">Laatst bijgewerkt: december 2026</p>
+    </div>
+    <aside class="page-aside" aria-label="Navigatie bij deze pagina">
+      <nav class="page-toc" aria-labelledby="toc-kop">
+        <h2 id="toc-kop">Op deze pagina</h2>
+        <ul>
+          <li><a href="#letter-0-9">0-9</a></li>
+          <li><a href="#letter-a">A</a></li>
+          <li><a href="#letter-b">B</a></li>
+          <li><a href="#letter-c">C</a></li>
+          <li><a href="#letter-d">D</a></li>
+          <li><a href="#letter-e">E</a></li>
+          <li><a href="#letter-f">F</a></li>
+          <li><a href="#letter-h">H</a></li>
+          <li><a href="#letter-i">I</a></li>
+          <li><a href="#letter-j">J</a></li>
+          <li><a href="#letter-l">L</a></li>
+          <li><a href="#letter-m">M</a></li>
+          <li><a href="#letter-n">N</a></li>
+          <li><a href="#letter-o">O</a></li>
+          <li><a href="#letter-p">P</a></li>
+          <li><a href="#letter-r">R</a></li>
+          <li><a href="#letter-s">S</a></li>
+          <li><a href="#letter-t">T</a></li>
+          <li><a href="#letter-u">U</a></li>
+          <li><a href="#letter-v">V</a></li>
+          <li><a href="#letter-w">W</a></li>
+          <li><a href="#letter-z">Z</a></li>
+        </ul>
+      </nav>
 
       <nav class="section-nav" aria-labelledby="sectie-nav">
         <h2 id="sectie-nav">Vragen en woordenlijst</h2>
@@ -343,7 +421,8 @@
         <li><span>Woordenlijst</span></li>
       </ul>
       </nav>
-    </div></div>
+    </aside>
+    </div>
   </div>
 
 </main>
@@ -352,9 +431,12 @@
   <div class="wrap">
     <p class="disclaimer">Deze site geeft algemene informatie, geen persoonlijk medisch advies. Heb je klachten? Ga naar je huisarts.</p>
     <p>Deze site verkoopt niets en biedt geen diensten aan. Je kunt hier geen afspraak maken.</p>
+    <p class="tagline">Herstelwijzer: praktische informatie over ziekte, herstel en werk.</p>
     <ul class="foot-links">
       <li><a href="../../hulp-nodig/">Nu hulp nodig?</a></li>
+      <li><a href="../../taal/">Other languages</a></li>
       <li><a href="../../over-deze-site/">Over deze site</a></li>
+      <li><a href="../../verwijzen/">Voor professionals</a></li>
       <li><a href="../../disclaimer/">Disclaimer</a></li>
       <li><a href="../../privacy/">Privacy</a></li>
       <li><a href="../../toegankelijkheid/">Toegankelijkheid</a></li>

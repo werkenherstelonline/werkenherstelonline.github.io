@@ -1,22 +1,21 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-root="../../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Werk opbouwen na ziekte: in uren en taken, met voorbeeldschema's | Herstelwijzer</title>
-<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Opbouwen in uren en taken. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste controle. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
-<meta name="description" content="Hoe bouw je je werk na ziekte rustig weer op? Met uitleg, drie voorbeeldschema's en wat arbeidstherapeutisch werken betekent.">
+<title>Werk opbouwen na ziekte: in uren en taken, met voorbeeldschema's en evaluatievragen | Herstelwijzer</title>
+<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Opbouwen in uren en taken. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste update. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
+<meta name="description" content="Hoe bouw je je werk na ziekte rustig weer op? Met drie voorbeeldschema's, opbouwen in taken, zeven vragen om samen te evalueren en wanneer een vast schema niet past.">
 <meta name="theme-color" content="#eef3f1">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<!-- [DOMEIN] invullen zodra het domein bekend is -->
-<link rel="canonical" href="https://[DOMEIN]/weer-aan-het-werk/opbouwen/">
+<link rel="canonical" href="https://werkenherstel.online/weer-aan-het-werk/opbouwen/">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:site_name" content="Herstelwijzer">
 <meta property="og:title" content="Opbouwen in uren en taken">
-<meta property="og:description" content="Hoe bouw je je werk na ziekte rustig weer op? Met uitleg, drie voorbeeldschema's en wat arbeidstherapeutisch werken betekent.">
-<meta property="og:url" content="https://[DOMEIN]/weer-aan-het-werk/opbouwen/">
-<meta property="og:image" content="https://[DOMEIN]/assets/img/deelafbeelding.png">
+<meta property="og:description" content="Hoe bouw je je werk na ziekte rustig weer op? Met drie voorbeeldschema's, opbouwen in taken, zeven vragen om samen te evalueren en wanneer een vast schema niet past.">
+<meta property="og:url" content="https://werkenherstel.online/weer-aan-het-werk/opbouwen/">
+<meta property="og:image" content="https://werkenherstel.online/assets/img/deelafbeelding.png">
 <link rel="preload" href="../../assets/fonts/source-sans-3.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="../../assets/css/site.css">
 <script type="application/ld+json">
@@ -28,24 +27,23 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://[DOMEIN]/"
+      "item": "https://werkenherstel.online/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Weer aan het werk",
-      "item": "https://[DOMEIN]/weer-aan-het-werk/"
+      "item": "https://werkenherstel.online/weer-aan-het-werk/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Opbouwen in uren en taken",
-      "item": "https://[DOMEIN]/weer-aan-het-werk/opbouwen/"
+      "item": "https://werkenherstel.online/weer-aan-het-werk/opbouwen/"
     }
   ]
 }
 </script>
-<!-- Bezoekersstatistieken zonder cookies (Cloudflare Web Analytics): code hier plakken zodra de site online staat -->
 </head>
 <body>
 
@@ -65,10 +63,30 @@
         <path d="M5 9h21l5 4.5-5 4.5H5z" fill="var(--pine)"/>
         <path d="M29 20H9l-5 4.5L9 29h20z" fill="var(--lake)"/>
       </svg>
-      Herstelwijzer
+      <span class="brand-text">Herstelwijzer<small>Praktische informatie over ziekte, herstel en werk</small></span>
     </a>
-    <a class="head-btn" href="../../#zoeken"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
+    <nav class="topnav" aria-label="Rubrieken">
+      <ul>
+        <li><a href="../../ziek-gemeld/">Ziek gemeld</a></li>
+        <li><a href="../../weer-aan-het-werk/">Weer aan het werk</a></li>
+        <li><a href="../../klachten/">Klachten A-Z</a></li>
+        <li><a href="../../regels-en-rechten/">Regels en rechten</a></li>
+        <li><a href="../../werkgevers/">Werkgevers</a></li>
+      </ul>
+    </nav>
+    <a class="head-btn" id="zoek-knop" href="../../#zoeken" aria-controls="kopzoek" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
     <button class="head-btn" type="button" id="menu-knop" aria-expanded="false" aria-controls="menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>Menu</button>
+  </div>
+  <div class="head-search" id="kopzoek" hidden>
+    <div class="wrap">
+      <form class="search-box" role="search" data-zoek>
+        <label class="visually-hidden" for="kopzoekwoord">Zoek op deze site</label>
+        <input type="search" id="kopzoekwoord" autocomplete="off" placeholder="Bijvoorbeeld: loon, rugpijn of spoor 2">
+        <button class="btn" type="submit">Zoek</button>
+      </form>
+      <p class="zoek-privacy">Zoeken gebeurt in je eigen browser. Je zoekwoorden worden niet verstuurd.</p>
+      <div aria-live="polite" class="zoek-uit"></div>
+    </div>
   </div>
   <nav class="menu" id="menu" aria-label="Hoofdmenu">
     <div class="wrap">
@@ -80,6 +98,9 @@
         <li><a href="../../regels-en-rechten/"><strong>Regels en rechten</strong><span>Poortwachter, privacy, UWV en de WIA</span></a></li>
         <li><a href="../../werkgevers/"><strong>Voor werkgevers</strong><span>Je rol en wat je wel en niet mag vragen</span></a></li>
         <li><a href="../../richtlijnen/"><strong>Richtlijnen</strong><span>Beroepsrichtlijnen in gewone taal</span></a></li>
+        <li><a href="../../gezond-werken/"><strong>Gezond werken</strong><span>Werkdruk, ongewenst gedrag en zorgverlof</span></a></li>
+        <li><a href="../../tools/"><strong>Tools</strong><span>Planner, rekenhulp, opbouwschema en meer</span></a></li>
+        <li><a href="../../uitleg/"><strong>Uitlegplaten</strong><span>Plaatjes om samen te bekijken</span></a></li>
         <li><a href="../../hulpmiddelen/"><strong>Hulpmiddelen</strong><span>Checklists en schema's om te printen</span></a></li>
         <li><a href="../../vragen/"><strong>Vragen en woordenlijst</strong><span>Korte antwoorden en moeilijke woorden</span></a></li>
       </ul>
@@ -97,64 +118,93 @@
         </ol>
       </nav>
       <h1>Opbouwen in uren en taken</h1>
+      <div class="page-tools" id="paginatools" hidden></div>
       <div class="summary">
         <h2>In het kort</h2>
         <ul>
           <li>Na ziekte bouw je je werk meestal stap voor stap weer op: in uren, in taken of allebei.</li>
-          <li>Hoe snel dat gaat, verschilt per persoon. Je spreekt het af met je werkgever en de arbo-adviseur.</li>
-          <li>Gaat het minder goed? Dan pas je het schema aan. Dat is geen falen.</li>
+          <li>Hoe snel dat kan, hangt af van wat je aankunt en hoe je herstelt. Bespreek elke stap met je werkgever en volg het advies van de bedrijfsarts.</li>
+          <li>Worden je klachten na inspanning vertraagd erger? Dan past een vast schema soms niet.</li>
         </ul>
       </div>
     </div>
   </div>
 
   <div class="band">
-    <div class="wrap"><div class="prose">
+    <div class="wrap page-grid">
+    <div class="prose">
 
-<h2>Zo werkt opbouwen</h2>
+<h2 id="zo-werkt-opbouwen">Zo werkt opbouwen</h2>
 <ul>
   <li><strong>Begin met wat lukt.</strong> Liever klein beginnen en het volhouden, dan te veel en weer uitvallen.</li>
-  <li><strong>Bouw rustig op.</strong> Bijvoorbeeld elke week of elke twee weken een stapje meer.</li>
+  <li><strong>Bouw rustig op.</strong> Bijvoorbeeld elke week of elke twee weken een stapje meer, als het goed gaat.</li>
   <li><strong>Wissel af.</strong> Zware en lichte taken, werken en pauze.</li>
   <li><strong>Kijk samen terug.</strong> Spreek vaste momenten af om te bespreken hoe het gaat.</li>
   <li><strong>Het schema is een afspraak, geen wedstrijd.</strong> Het mag sneller of langzamer, in overleg.</li>
 </ul>
 
-<h2>Drie voorbeeldschema's</h2>
-<p class="muted">Dit zijn verzonnen voorbeelden. Ze laten zien hoe het kan, niet hoe het moet. Jouw schema maak je samen met je werkgever en de arbo-adviseur.</p>
-
-<h3>Voorbeeld 1: opbouwen in uren</h3>
+<h2 id="drie-voorbeeldschema-s-in-uren">Drie voorbeeldschema's in uren</h2>
+<p class="muted">Dit zijn verzonnen voorbeelden. Ze laten zien hoe het kan, niet hoe het moet. In de tabel staat per periode: aantal dagen per week × uren per dag = uren per week.</p>
 <table>
-  <thead><tr><th>Periode</th><th>Dagen</th><th>Uren per dag</th></tr></thead>
+  <thead><tr><th>Periode</th><th>A: bestaand voorbeeld</th><th>B: voorzichtige opbouw</th><th>C: hogere start</th></tr></thead>
   <tbody>
-    <tr><td>Week 1 en 2</td><td data-label="Dagen">3 dagen</td><td data-label="Uren per dag">2 uur</td></tr>
-    <tr><td>Week 3 en 4</td><td data-label="Dagen">3 dagen</td><td data-label="Uren per dag">3 uur</td></tr>
-    <tr><td>Week 5 en 6</td><td data-label="Dagen">4 dagen</td><td data-label="Uren per dag">4 uur</td></tr>
-    <tr><td>Week 7 en 8</td><td data-label="Dagen">4 dagen</td><td data-label="Uren per dag">6 uur</td></tr>
-    <tr><td>Daarna</td><td colspan="2">Verder naar je gewone uren, als het goed gaat</td></tr>
+    <tr><td>Week 1 en 2</td><td data-label="A: bestaand voorbeeld">3 dagen × 2 uur = 6 uur</td><td data-label="B: voorzichtige opbouw">2 dagen × 2 uur = 4 uur</td><td data-label="C: hogere start">3 dagen × 4 uur = 12 uur</td></tr>
+    <tr><td>Week 3 en 4</td><td data-label="A: bestaand voorbeeld">3 dagen × 3 uur = 9 uur</td><td data-label="B: voorzichtige opbouw">3 dagen × 2 uur = 6 uur</td><td data-label="C: hogere start">4 dagen × 4 uur = 16 uur</td></tr>
+    <tr><td>Week 5 en 6</td><td data-label="A: bestaand voorbeeld">4 dagen × 4 uur = 16 uur</td><td data-label="B: voorzichtige opbouw">4 dagen × 2 uur = 8 uur</td><td data-label="C: hogere start">4 dagen × 5 uur = 20 uur</td></tr>
+    <tr><td>Week 7 en 8</td><td data-label="A: bestaand voorbeeld">4 dagen × 6 uur = 24 uur</td><td data-label="B: voorzichtige opbouw">4 dagen × 2,5 uur = 10 uur</td><td data-label="C: hogere start">4 dagen × 6 uur = 24 uur</td></tr>
+    <tr><td>Week 9 en 10</td><td data-label="A: bestaand voorbeeld">In overleg verder</td><td data-label="B: voorzichtige opbouw">4 dagen × 3 uur = 12 uur</td><td data-label="C: hogere start">4 dagen × 7 uur = 28 uur</td></tr>
+    <tr><td>Week 11 en 12</td><td data-label="A: bestaand voorbeeld">In overleg verder</td><td data-label="B: voorzichtige opbouw">In overleg verder</td><td data-label="C: hogere start">4 dagen × 8 uur = 32 uur</td></tr>
   </tbody>
 </table>
+<p>In schema A zijn de stappen in week 5 en week 7 groot. Voor iemand met weinig energie past schema B misschien beter. Schema C past bij iemand die bij de start al meer aankan.</p>
+<div class="note">
+  <p><strong>Een vast schema past niet altijd.</strong> Hoe snel je kunt uitbreiden, hangt af van wat je aankunt en hoe je herstelt. Bespreek elke stap met je werkgever en volg het advies van de <a class="term" href="../../vragen/woordenlijst/#t-bedrijfsarts" data-uitleg="Geregistreerd medisch specialist in arbeid en gezondheid. Is eindverantwoordelijk voor de begeleiding en adviseert werknemer en werkgever.">bedrijfsarts</a>. Worden je klachten na inspanning vertraagd erger, uren of dagen later? Dan is een schema waarin je elke week meer moet doen soms ongeschikt. <a href="../../klachten/long-covid/">Lees over post-exertionele malaise (PEM)</a>.</p>
+</div>
 
-<h3>Voorbeeld 2: opbouwen in taken</h3>
+<h2 id="opbouwen-in-taken">Opbouwen in taken</h2>
+<p>Vier uur aangepast werk voelt anders dan vier uur in je eigen functie. Je kunt dus ook opbouwen door de taken aan te passen. Let bijvoorbeeld op:</p>
+<ul>
+  <li>hoe zwaar de taken zijn, lichamelijk en in denkwerk;</li>
+  <li>het werktempo en de tijdsdruk;</li>
+  <li>hoeveel verantwoordelijkheid je hebt;</li>
+  <li>contact met klanten of collega's, en lastige gesprekken;</li>
+  <li>hoeveel prikkels er zijn, zoals lawaai en drukte;</li>
+  <li>de reistijd en of je op locatie moet zijn.</li>
+</ul>
+
+<h3>Voorbeeld: een winkelmedewerker</h3>
 <p>Sanne werkt in een winkel en heeft rugklachten. Ze begint met de kassa en klanten helpen. Na een paar weken komt vakken vullen met lichte dozen erbij. Zware dozen tillen komt als laatste, als dat weer gaat.</p>
 
-<h3>Voorbeeld 3: opbouwen met pauzes en prikkels</h3>
+<h3>Voorbeeld: een kantoormedewerker</h3>
 <p>Ahmed werkt op kantoor en is overspannen. Hij begint met korte dagen en vaste pauzes. Hij werkt eerst in een rustige ruimte, met taken zonder tijdsdruk. Daarna komen overleggen en drukke taken er stap voor stap bij.</p>
 
-<h2>Arbeidstherapeutisch werken</h2>
-<p>Soms begin je "op arbeidstherapeutische basis". Je blijft dan ziek gemeld en krijgt je loon zoals tijdens ziekte. Je oefent met werken, in een aantal uren dat je afspreekt met de bedrijfsarts. Het is bedoeld voor een korte periode. Daarna ga je over op echte, passende uren. <span class="check">[CHECK]</span></p>
+<h2 id="zeven-vragen-om-samen-te-evalueren">Zeven vragen om samen te evalueren</h2>
+<p>Bespreek op vaste momenten hoe het gaat. Deze vragen helpen daarbij, en bij de voorbereiding van je volgende gesprek met de bedrijfsarts:</p>
+<ol>
+  <li>Lukt het om de afgesproken werkzaamheden uit te voeren?</li>
+  <li>Hoe voel je je na afloop van een werkdag?</li>
+  <li>Ben je voldoende hersteld voor de volgende werkdag?</li>
+  <li>Is er nog genoeg energie voor wat thuis echt moet gebeuren?</li>
+  <li>Zijn er werkzaamheden die steeds te zwaar zijn?</li>
+  <li>Zijn de afgesproken aanpassingen ook echt geregeld?</li>
+  <li>Is uitbreiden nu haalbaar?</li>
+</ol>
+<p><a href="../../hulpmiddelen/">Download het evaluatieformulier werkhervatting</a> met deze vragen.</p>
 
-<h2>Als het niet gaat zoals gepland</h2>
+<h2 id="arbeidstherapeutisch-werken">Arbeidstherapeutisch werken</h2>
+<p>Soms begin je "op arbeidstherapeutische basis". Je blijft dan ziek gemeld en krijgt je loon zoals tijdens ziekte. Je oefent met werken, in een aantal uren dat je afspreekt met de bedrijfsarts. Het is bedoeld voor een korte periode. Daarna ga je over op echte, passende uren.</p>
+
+<h2 id="als-het-niet-gaat-zoals-gepland">Als het niet gaat zoals gepland</h2>
 <ul>
   <li>Merk je dat het te veel is? Wacht niet, maar bespreek het meteen.</li>
   <li>Een stap terug is soms nodig. Het hoort bij herstel.</li>
   <li>Gaat het steeds niet? Dan kijkt de bedrijfsarts opnieuw naar je mogelijkheden. <a href="../../weer-aan-het-werk/terugval/">Lees meer over terugval</a>.</li>
 </ul>
 
-<h2>Handige hulpmiddelen</h2>
+<h2 id="handige-hulpmiddelen">Handige hulpmiddelen</h2>
 <ul>
-  <li><a href="../../hulpmiddelen/">Opbouwschema om in te vullen</a></li>
-  <li><a href="../../hulpmiddelen/">Energiedagboek</a>: zie wat energie kost en wat energie geeft.</li>
+  <li><a href="../../tools/opbouwschema/">Maak een opbouwschema met data</a>, om te printen.</li>
+  <li>Een leeg <a href="../../hulpmiddelen/">opbouwschema</a> en een <a href="../../hulpmiddelen/">energiedagboek</a> om in te vullen.</li>
 </ul>
 
       <div class="sources">
@@ -163,16 +213,36 @@
           <li><a href="https://www.uwv.nl/nl/ervaringsverhalen/stappenplan-wet-verbetering-poortwachter">UWV: stappenplan Wet verbetering poortwachter</a></li>
           <li><a href="https://www.uwv.nl/nl/ervaringsverhalen/3-praktische-tips-wet-verbetering-poortwachter">UWV: 3 praktische tips Wet verbetering poortwachter</a></li>
           <li><a href="https://www.thuisarts.nl/psychische-klachten-en-werk/ik-heb-me-ziek-gemeld-met-psychische-klachten-hoe-kan-ik-weer-aan-werk">Thuisarts: ziek gemeld met psychische klachten, hoe kan ik weer aan het werk?</a></li>
+          <li><a href="https://www.nice.org.uk/guidance/ng206">NICE: richtlijn ME/CVS (NG206, Engels)</a></li>
         </ul>
       </div>
-      <p class="checked">Laatst gecontroleerd: [MAAND JAAR]</p>
+      <p class="checked">Laatst bijgewerkt: december 2026</p>
+    </div>
+    <aside class="page-aside" aria-label="Navigatie bij deze pagina">
+      <nav class="page-toc" aria-labelledby="toc-kop">
+        <h2 id="toc-kop">Op deze pagina</h2>
+        <ul>
+          <li><a href="#zo-werkt-opbouwen">Zo werkt opbouwen</a></li>
+          <li><a href="#drie-voorbeeldschema-s-in-uren">Drie voorbeeldschema's in uren</a></li>
+          <li><a href="#opbouwen-in-taken">Opbouwen in taken</a></li>
+          <li><a href="#zeven-vragen-om-samen-te-evalueren">Zeven vragen om samen te evalueren</a></li>
+          <li><a href="#arbeidstherapeutisch-werken">Arbeidstherapeutisch werken</a></li>
+          <li><a href="#als-het-niet-gaat-zoals-gepland">Als het niet gaat zoals gepland</a></li>
+          <li><a href="#handige-hulpmiddelen">Handige hulpmiddelen</a></li>
+        </ul>
+      </nav>
 
       <nav class="section-nav" aria-labelledby="sectie-nav">
         <h2 id="sectie-nav">Alles in Weer aan het werk</h2>
       <ul>
         <li><a href="../../weer-aan-het-werk/">Weer aan het werk: zo werkt re-integratie</a></li>
+        <li><a href="../../weer-aan-het-werk/belastbaarheid/">Wat bedoelt de bedrijfsarts met belastbaarheid?</a></li>
+        <li><a href="../../weer-aan-het-werk/werken-met-klachten/">Waarom werken als je nog klachten hebt?</a></li>
+        <li><a href="../../weer-aan-het-werk/behandeling-nog-niet-gestart/">Wat als je behandeling nog niet is gestart?</a></li>
         <li><a href="../../weer-aan-het-werk/plan-van-aanpak/">Probleemanalyse en plan van aanpak</a></li>
         <li><span>Opbouwen in uren en taken</span></li>
+        <li><a href="../../weer-aan-het-werk/voorbeeld-probleemanalyse/">Voorbeeld: probleemanalyse</a></li>
+        <li><a href="../../weer-aan-het-werk/voorbeeld-plan-van-aanpak/">Voorbeeld: plan van aanpak</a></li>
         <li><a href="../../weer-aan-het-werk/aangepast-werk/">Aangepast werk en je werkplek</a></li>
         <li><a href="../../weer-aan-het-werk/spoor-1-en-2/">Spoor 1 en spoor 2</a></li>
         <li><a href="../../weer-aan-het-werk/arbeidsdeskundig-onderzoek/">Arbeidsdeskundig onderzoek en je mogelijkheden</a></li>
@@ -181,7 +251,8 @@
         <li><a href="../../weer-aan-het-werk/beter-melden/">Beter melden</a></li>
       </ul>
       </nav>
-    </div></div>
+    </aside>
+    </div>
   </div>
 
 </main>
@@ -190,9 +261,12 @@
   <div class="wrap">
     <p class="disclaimer">Deze site geeft algemene informatie, geen persoonlijk medisch advies. Heb je klachten? Ga naar je huisarts.</p>
     <p>Deze site verkoopt niets en biedt geen diensten aan. Je kunt hier geen afspraak maken.</p>
+    <p class="tagline">Herstelwijzer: praktische informatie over ziekte, herstel en werk.</p>
     <ul class="foot-links">
       <li><a href="../../hulp-nodig/">Nu hulp nodig?</a></li>
+      <li><a href="../../taal/">Other languages</a></li>
       <li><a href="../../over-deze-site/">Over deze site</a></li>
+      <li><a href="../../verwijzen/">Voor professionals</a></li>
       <li><a href="../../disclaimer/">Disclaimer</a></li>
       <li><a href="../../privacy/">Privacy</a></li>
       <li><a href="../../toegankelijkheid/">Toegankelijkheid</a></li>

@@ -1,22 +1,21 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-root="../../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arbeidsdeskundig onderzoek en FML: wat kun je nog in werk? | Herstelwijzer</title>
-<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Arbeidsdeskundig onderzoek en je mogelijkheden. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste controle. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
-<meta name="description" content="Wat doet een arbeidsdeskundige, wat is een Functionele Mogelijkhedenlijst (FML) en hoe wordt beschreven wat je nog kunt in werk?">
+<title>Arbeidsdeskundig onderzoek, FML, IZP en BAR: wat kun je nog in werk? | Herstelwijzer</title>
+<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Arbeidsdeskundig onderzoek en je mogelijkheden. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste update. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
+<meta name="description" content="Wat doet een arbeidsdeskundige, en wat is het verschil tussen een FML, een inzetbaarheidsprofiel (IZP), de BAR en een arbeidsdeskundig onderzoek (ADO)?">
 <meta name="theme-color" content="#eef3f1">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<!-- [DOMEIN] invullen zodra het domein bekend is -->
-<link rel="canonical" href="https://[DOMEIN]/weer-aan-het-werk/arbeidsdeskundig-onderzoek/">
+<link rel="canonical" href="https://werkenherstel.online/weer-aan-het-werk/arbeidsdeskundig-onderzoek/">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:site_name" content="Herstelwijzer">
 <meta property="og:title" content="Arbeidsdeskundig onderzoek en je mogelijkheden">
-<meta property="og:description" content="Wat doet een arbeidsdeskundige, wat is een Functionele Mogelijkhedenlijst (FML) en hoe wordt beschreven wat je nog kunt in werk?">
-<meta property="og:url" content="https://[DOMEIN]/weer-aan-het-werk/arbeidsdeskundig-onderzoek/">
-<meta property="og:image" content="https://[DOMEIN]/assets/img/deelafbeelding.png">
+<meta property="og:description" content="Wat doet een arbeidsdeskundige, en wat is het verschil tussen een FML, een inzetbaarheidsprofiel (IZP), de BAR en een arbeidsdeskundig onderzoek (ADO)?">
+<meta property="og:url" content="https://werkenherstel.online/weer-aan-het-werk/arbeidsdeskundig-onderzoek/">
+<meta property="og:image" content="https://werkenherstel.online/assets/img/deelafbeelding.png">
 <link rel="preload" href="../../assets/fonts/source-sans-3.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="../../assets/css/site.css">
 <script type="application/ld+json">
@@ -28,24 +27,23 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://[DOMEIN]/"
+      "item": "https://werkenherstel.online/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Weer aan het werk",
-      "item": "https://[DOMEIN]/weer-aan-het-werk/"
+      "item": "https://werkenherstel.online/weer-aan-het-werk/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arbeidsdeskundig onderzoek en je mogelijkheden",
-      "item": "https://[DOMEIN]/weer-aan-het-werk/arbeidsdeskundig-onderzoek/"
+      "item": "https://werkenherstel.online/weer-aan-het-werk/arbeidsdeskundig-onderzoek/"
     }
   ]
 }
 </script>
-<!-- Bezoekersstatistieken zonder cookies (Cloudflare Web Analytics): code hier plakken zodra de site online staat -->
 </head>
 <body>
 
@@ -65,10 +63,30 @@
         <path d="M5 9h21l5 4.5-5 4.5H5z" fill="var(--pine)"/>
         <path d="M29 20H9l-5 4.5L9 29h20z" fill="var(--lake)"/>
       </svg>
-      Herstelwijzer
+      <span class="brand-text">Herstelwijzer<small>Praktische informatie over ziekte, herstel en werk</small></span>
     </a>
-    <a class="head-btn" href="../../#zoeken"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
+    <nav class="topnav" aria-label="Rubrieken">
+      <ul>
+        <li><a href="../../ziek-gemeld/">Ziek gemeld</a></li>
+        <li><a href="../../weer-aan-het-werk/">Weer aan het werk</a></li>
+        <li><a href="../../klachten/">Klachten A-Z</a></li>
+        <li><a href="../../regels-en-rechten/">Regels en rechten</a></li>
+        <li><a href="../../werkgevers/">Werkgevers</a></li>
+      </ul>
+    </nav>
+    <a class="head-btn" id="zoek-knop" href="../../#zoeken" aria-controls="kopzoek" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
     <button class="head-btn" type="button" id="menu-knop" aria-expanded="false" aria-controls="menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>Menu</button>
+  </div>
+  <div class="head-search" id="kopzoek" hidden>
+    <div class="wrap">
+      <form class="search-box" role="search" data-zoek>
+        <label class="visually-hidden" for="kopzoekwoord">Zoek op deze site</label>
+        <input type="search" id="kopzoekwoord" autocomplete="off" placeholder="Bijvoorbeeld: loon, rugpijn of spoor 2">
+        <button class="btn" type="submit">Zoek</button>
+      </form>
+      <p class="zoek-privacy">Zoeken gebeurt in je eigen browser. Je zoekwoorden worden niet verstuurd.</p>
+      <div aria-live="polite" class="zoek-uit"></div>
+    </div>
   </div>
   <nav class="menu" id="menu" aria-label="Hoofdmenu">
     <div class="wrap">
@@ -80,6 +98,9 @@
         <li><a href="../../regels-en-rechten/"><strong>Regels en rechten</strong><span>Poortwachter, privacy, UWV en de WIA</span></a></li>
         <li><a href="../../werkgevers/"><strong>Voor werkgevers</strong><span>Je rol en wat je wel en niet mag vragen</span></a></li>
         <li><a href="../../richtlijnen/"><strong>Richtlijnen</strong><span>Beroepsrichtlijnen in gewone taal</span></a></li>
+        <li><a href="../../gezond-werken/"><strong>Gezond werken</strong><span>Werkdruk, ongewenst gedrag en zorgverlof</span></a></li>
+        <li><a href="../../tools/"><strong>Tools</strong><span>Planner, rekenhulp, opbouwschema en meer</span></a></li>
+        <li><a href="../../uitleg/"><strong>Uitlegplaten</strong><span>Plaatjes om samen te bekijken</span></a></li>
         <li><a href="../../hulpmiddelen/"><strong>Hulpmiddelen</strong><span>Checklists en schema's om te printen</span></a></li>
         <li><a href="../../vragen/"><strong>Vragen en woordenlijst</strong><span>Korte antwoorden en moeilijke woorden</span></a></li>
       </ul>
@@ -97,6 +118,7 @@
         </ol>
       </nav>
       <h1>Arbeidsdeskundig onderzoek en je mogelijkheden</h1>
+      <div class="page-tools" id="paginatools" hidden></div>
       <div class="summary">
         <h2>In het kort</h2>
         <ul>
@@ -109,13 +131,14 @@
   </div>
 
   <div class="band">
-    <div class="wrap"><div class="prose">
+    <div class="wrap page-grid">
+    <div class="prose">
 
-<h2>Wat doet een arbeidsdeskundige?</h2>
-<p>Een arbeidsdeskundige is een specialist in werk. Die kijkt naar jouw werk en naar wat jij nog kunt. De vraag is: kun je je eigen werk (aangepast) weer doen? En zo niet, welk ander werk past dan?</p>
-<p>Zo'n onderzoek gebeurt vaak rond het eerste ziektejaar. Het advies helpt om te kiezen tussen spoor 1 en spoor 2.</p>
+<h2 id="wat-doet-een-arbeidsdeskundige">Wat doet een arbeidsdeskundige?</h2>
+<p>Een <a class="term" href="../../vragen/woordenlijst/#t-arbeidsdeskundige" data-uitleg="Specialist in werk. Kijkt welk werk past bij wat je kunt.">arbeidsdeskundige</a> is een specialist in werk. Die kijkt naar jouw werk en naar wat jij nog kunt. De vraag is: kun je je eigen werk (aangepast) weer doen? En zo niet, welk ander werk past dan?</p>
+<p>Zo'n onderzoek gebeurt vaak rond het eerste ziektejaar. Het advies helpt om te kiezen tussen <a class="term" href="../../vragen/woordenlijst/#t-spoor-1" data-uitleg="Terugkeer naar werk bij je eigen werkgever.">spoor 1</a> en spoor 2.</p>
 
-<h2>Hoe gaat het onderzoek?</h2>
+<h2 id="hoe-gaat-het-onderzoek">Hoe gaat het onderzoek?</h2>
 <ul>
   <li>Je hebt een gesprek over je werk, je opleiding en je ervaring.</li>
   <li>Soms kijkt de arbeidsdeskundige op je werkplek mee.</li>
@@ -123,34 +146,65 @@
   <li>Je krijgt een rapport met een advies.</li>
 </ul>
 
-<h2>Wat je kunt: de belastbaarheid</h2>
-<p>De bedrijfsarts beschrijft wat je lichamelijk en psychisch aankunt. Bijvoorbeeld hoe lang je kunt zitten of staan, of je kunt tillen, en hoeveel drukte of stress je aankunt. Dat heet je belastbaarheid.</p>
-<p>Vaak gebeurt dat met een vaste lijst: de <strong>Functionele Mogelijkhedenlijst (FML)</strong>. De verzekeringsartsen hebben ook een nieuwere manier beschreven: de <strong>Beschrijving van Arbeidsbelastbaarheid en Re-integratie (BAR)</strong>. <span class="check">[CHECK: in hoeverre BAR al gebruikt wordt]</span></p>
+<h2 id="wat-je-kunt-de-belastbaarheid">Wat je kunt: de belastbaarheid</h2>
+<p>De bedrijfsarts beschrijft wat je op dit moment lichamelijk en psychisch aankunt. Dat heet je <a class="term" href="../../vragen/woordenlijst/#t-belastbaarheid" data-uitleg="Wat je op dit moment aankunt, lichamelijk en psychisch. Dat beschrijft de bedrijfsarts.">belastbaarheid</a>. De arbeidsdeskundige vergelijkt dat met wat je werk van je vraagt. <a href="../../weer-aan-het-werk/belastbaarheid/">Lees wat de bedrijfsarts bedoelt met belastbaarheid</a>.</p>
 
-<h2>Wat kun je zelf doen?</h2>
+<h2 id="fml-izp-bar-en-ado-wat-is-het-verschil">FML, IZP, BAR en ADO: wat is het verschil?</h2>
+<table>
+  <thead><tr><th>Afkorting</th><th>Wat is het?</th><th>Wie maakt het?</th></tr></thead>
+  <tbody>
+    <tr><td>FML: Functionele Mogelijkhedenlijst</td><td data-label="Wat is het?">Een vaste lijst die beschrijft wat je wel en niet kunt, bijvoorbeeld zitten, tillen, concentreren of omgaan met conflicten.</td><td data-label="Wie maakt het?">Een arts: de bedrijfsarts, of bij UWV de <a class="term" href="../../vragen/woordenlijst/#t-verzekeringsarts" data-uitleg="Arts die, bijvoorbeeld bij UWV, beoordeelt wat je nog kunt.">verzekeringsarts</a></td></tr>
+    <tr><td>IZP: inzetbaarheidsprofiel</td><td data-label="Wat is het?">Een beschrijving van waarvoor je inzetbaar bent in werk, als basis voor <a class="term" href="../../vragen/woordenlijst/#t-re-integratie" data-uitleg="Terugkeer naar werk na ziekte.">re-integratie</a> en een arbeidsdeskundig onderzoek.</td><td data-label="Wie maakt het?">De <a class="term" href="../../vragen/woordenlijst/#t-bedrijfsarts" data-uitleg="Geregistreerd medisch specialist in arbeid en gezondheid. Is eindverantwoordelijk voor de begeleiding en adviseert werknemer en werkgever.">bedrijfsarts</a></td></tr>
+    <tr><td>BAR: Beschrijving Arbeidsbelastbaarheid en Re-integratiemogelijkheden</td><td data-label="Wat is het?">Een hulpmiddel om je belastbaarheid en je mogelijkheden voor terugkeer op een vaste manier te beschrijven en over te dragen aan anderen, zoals de arbeidsdeskundige en UWV.</td><td data-label="Wie maakt het?">De bedrijfsarts</td></tr>
+    <tr><td>ADO: arbeidsdeskundig onderzoek</td><td data-label="Wat is het?">Een onderzoek dat je belastbaarheid vergelijkt met wat je werk vraagt, en onderzoekt welk werk past.</td><td data-label="Wie maakt het?">De arbeidsdeskundige</td></tr>
+  </tbody>
+</table>
+<p>Welke beschrijving de bedrijfsarts gebruikt, kan per <a class="term" href="../../vragen/woordenlijst/#t-arbodienst" data-uitleg="Organisatie met bedrijfsartsen en andere deskundigen die werkgevers helpt bij verzuim en gezond werken.">arbodienst</a> verschillen. In 2026 hebben UWV en de beroepsverenigingen afgesproken de BAR breder te gaan gebruiken.</p>
+
+<h2 id="wat-kun-je-zelf-doen">Wat kun je zelf doen?</h2>
 <ul>
   <li>Vertel eerlijk wat je werk inhoudt en wat lukt.</li>
   <li>Neem een korte beschrijving van je taken mee.</li>
   <li>Lees het rapport. Klopt er iets niet? Laat het weten en vraag om een correctie.</li>
   <li>Ben je het oneens met het advies? <a href="../../regels-en-rechten/niet-eens/">Lees wat je kunt doen</a>.</li>
 </ul>
+<p><a href="../../hulpmiddelen/">Download het voorbereidingsformulier arbeidsdeskundig onderzoek</a>.</p>
 
       <div class="sources">
         <h3>Bronnen</h3>
         <ul>
           <li><a href="https://www.uwv.nl/assets-kai/files/85451d37-d750-4ec7-9d4b-5cf175714aed/re-integratie-in-het-tweede-spoor.pdf">UWV: Re-integratie in het tweede spoor (onderzoek)</a></li>
-          <li><a href="https://www.nvvg.nl/files/17333/Beschrijving%20van%20Arbeidsbelastbaarheid.pdf">NVVG: Beschrijving van Arbeidsbelastbaarheid en Re-integratie (BAR, 2023)</a></li>
+          <li><a href="https://www.bar-project.nl/wp-content/uploads/2024/02/BAR-leidraad-3.0.pdf">BAR-project: Leidraad Beschrijving Arbeidsbelastbaarheid en Re-integratiemogelijkheden (BAR 3.0)</a></li>
+          <li><a href="https://www.uwv.nl/nl/nieuws/samen-werken-aan-succesvolle-verzuimbegeleiding-en-re-integratie">UWV: intentieverklaring over het gebruik van de BAR (2026)</a></li>
+          <li><a href="https://nvab-online.nl/app/uploads/2024/08/Inzetbaarheidsprofiel_NVAB.pdf">NVAB: Inzetbaarheidsprofiel</a></li>
           <li><a href="https://www.uwv.nl/nl/ervaringsverhalen/stappenplan-wet-verbetering-poortwachter">UWV: stappenplan Wet verbetering poortwachter</a></li>
         </ul>
       </div>
-      <p class="checked">Laatst gecontroleerd: [MAAND JAAR]</p>
+      <p class="checked">Laatst bijgewerkt: december 2026</p>
+    </div>
+    <aside class="page-aside" aria-label="Navigatie bij deze pagina">
+      <nav class="page-toc" aria-labelledby="toc-kop">
+        <h2 id="toc-kop">Op deze pagina</h2>
+        <ul>
+          <li><a href="#wat-doet-een-arbeidsdeskundige">Wat doet een arbeidsdeskundige?</a></li>
+          <li><a href="#hoe-gaat-het-onderzoek">Hoe gaat het onderzoek?</a></li>
+          <li><a href="#wat-je-kunt-de-belastbaarheid">Wat je kunt: de belastbaarheid</a></li>
+          <li><a href="#fml-izp-bar-en-ado-wat-is-het-verschil">FML, IZP, BAR en ADO: wat is het verschil?</a></li>
+          <li><a href="#wat-kun-je-zelf-doen">Wat kun je zelf doen?</a></li>
+        </ul>
+      </nav>
 
       <nav class="section-nav" aria-labelledby="sectie-nav">
         <h2 id="sectie-nav">Alles in Weer aan het werk</h2>
       <ul>
         <li><a href="../../weer-aan-het-werk/">Weer aan het werk: zo werkt re-integratie</a></li>
+        <li><a href="../../weer-aan-het-werk/belastbaarheid/">Wat bedoelt de bedrijfsarts met belastbaarheid?</a></li>
+        <li><a href="../../weer-aan-het-werk/werken-met-klachten/">Waarom werken als je nog klachten hebt?</a></li>
+        <li><a href="../../weer-aan-het-werk/behandeling-nog-niet-gestart/">Wat als je behandeling nog niet is gestart?</a></li>
         <li><a href="../../weer-aan-het-werk/plan-van-aanpak/">Probleemanalyse en plan van aanpak</a></li>
         <li><a href="../../weer-aan-het-werk/opbouwen/">Opbouwen in uren en taken</a></li>
+        <li><a href="../../weer-aan-het-werk/voorbeeld-probleemanalyse/">Voorbeeld: probleemanalyse</a></li>
+        <li><a href="../../weer-aan-het-werk/voorbeeld-plan-van-aanpak/">Voorbeeld: plan van aanpak</a></li>
         <li><a href="../../weer-aan-het-werk/aangepast-werk/">Aangepast werk en je werkplek</a></li>
         <li><a href="../../weer-aan-het-werk/spoor-1-en-2/">Spoor 1 en spoor 2</a></li>
         <li><span>Arbeidsdeskundig onderzoek en je mogelijkheden</span></li>
@@ -159,7 +213,8 @@
         <li><a href="../../weer-aan-het-werk/beter-melden/">Beter melden</a></li>
       </ul>
       </nav>
-    </div></div>
+    </aside>
+    </div>
   </div>
 
 </main>
@@ -168,9 +223,12 @@
   <div class="wrap">
     <p class="disclaimer">Deze site geeft algemene informatie, geen persoonlijk medisch advies. Heb je klachten? Ga naar je huisarts.</p>
     <p>Deze site verkoopt niets en biedt geen diensten aan. Je kunt hier geen afspraak maken.</p>
+    <p class="tagline">Herstelwijzer: praktische informatie over ziekte, herstel en werk.</p>
     <ul class="foot-links">
       <li><a href="../../hulp-nodig/">Nu hulp nodig?</a></li>
+      <li><a href="../../taal/">Other languages</a></li>
       <li><a href="../../over-deze-site/">Over deze site</a></li>
+      <li><a href="../../verwijzen/">Voor professionals</a></li>
       <li><a href="../../disclaimer/">Disclaimer</a></li>
       <li><a href="../../privacy/">Privacy</a></li>
       <li><a href="../../toegankelijkheid/">Toegankelijkheid</a></li>

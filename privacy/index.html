@@ -1,22 +1,21 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-root="../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacyverklaring | Herstelwijzer</title>
-<meta name="claude:search" content="Privacyverklaring van een Nederlandse informatiesite over ziekte en werk, in eenvoudige taal. Legt uit dat de site geen cookies, formulieren of tracking gebruikt, wat de hosting en de statistieken zonder cookies wel verwerken, en welke rechten bezoekers hebben. Rustige tekstpagina met kruimelpad, samenvatting en bronnen.">
-<meta name="description" content="Herstelwijzer gebruikt geen cookies, geen formulieren en volgt je niet. Lees welke technische gegevens er wel verwerkt worden en wat je rechten zijn.">
+<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Privacyverklaring. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste update. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
+<meta name="description" content="Wat er met gegevens gebeurt als je Herstelwijzer bezoekt: geen cookies, formulieren, statistieken of contactadres. Wat de hosting (GitHub Pages) bijhoudt, en wat we hebben nagelopen.">
 <meta name="theme-color" content="#eef3f1">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<!-- [DOMEIN] invullen zodra het domein bekend is -->
-<link rel="canonical" href="https://[DOMEIN]/privacy/">
+<link rel="canonical" href="https://werkenherstel.online/privacy/">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:site_name" content="Herstelwijzer">
 <meta property="og:title" content="Privacyverklaring">
-<meta property="og:description" content="Herstelwijzer gebruikt geen cookies, geen formulieren en volgt je niet. Lees welke technische gegevens er wel verwerkt worden en wat je rechten zijn.">
-<meta property="og:url" content="https://[DOMEIN]/privacy/">
-<meta property="og:image" content="https://[DOMEIN]/assets/img/deelafbeelding.png">
+<meta property="og:description" content="Wat er met gegevens gebeurt als je Herstelwijzer bezoekt: geen cookies, formulieren, statistieken of contactadres. Wat de hosting (GitHub Pages) bijhoudt, en wat we hebben nagelopen.">
+<meta property="og:url" content="https://werkenherstel.online/privacy/">
+<meta property="og:image" content="https://werkenherstel.online/assets/img/deelafbeelding.png">
 <link rel="preload" href="../assets/fonts/source-sans-3.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="../assets/css/site.css">
 <script type="application/ld+json">
@@ -28,18 +27,17 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://[DOMEIN]/"
+      "item": "https://werkenherstel.online/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Privacyverklaring",
-      "item": "https://[DOMEIN]/privacy/"
+      "item": "https://werkenherstel.online/privacy/"
     }
   ]
 }
 </script>
-<!-- Bezoekersstatistieken zonder cookies (Cloudflare Web Analytics): code hier plakken zodra de site online staat -->
 </head>
 <body>
 
@@ -59,10 +57,30 @@
         <path d="M5 9h21l5 4.5-5 4.5H5z" fill="var(--pine)"/>
         <path d="M29 20H9l-5 4.5L9 29h20z" fill="var(--lake)"/>
       </svg>
-      Herstelwijzer
+      <span class="brand-text">Herstelwijzer<small>Praktische informatie over ziekte, herstel en werk</small></span>
     </a>
-    <a class="head-btn" href="../#zoeken"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
+    <nav class="topnav" aria-label="Rubrieken">
+      <ul>
+        <li><a href="../ziek-gemeld/">Ziek gemeld</a></li>
+        <li><a href="../weer-aan-het-werk/">Weer aan het werk</a></li>
+        <li><a href="../klachten/">Klachten A-Z</a></li>
+        <li><a href="../regels-en-rechten/">Regels en rechten</a></li>
+        <li><a href="../werkgevers/">Werkgevers</a></li>
+      </ul>
+    </nav>
+    <a class="head-btn" id="zoek-knop" href="../#zoeken" aria-controls="kopzoek" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
     <button class="head-btn" type="button" id="menu-knop" aria-expanded="false" aria-controls="menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>Menu</button>
+  </div>
+  <div class="head-search" id="kopzoek" hidden>
+    <div class="wrap">
+      <form class="search-box" role="search" data-zoek>
+        <label class="visually-hidden" for="kopzoekwoord">Zoek op deze site</label>
+        <input type="search" id="kopzoekwoord" autocomplete="off" placeholder="Bijvoorbeeld: loon, rugpijn of spoor 2">
+        <button class="btn" type="submit">Zoek</button>
+      </form>
+      <p class="zoek-privacy">Zoeken gebeurt in je eigen browser. Je zoekwoorden worden niet verstuurd.</p>
+      <div aria-live="polite" class="zoek-uit"></div>
+    </div>
   </div>
   <nav class="menu" id="menu" aria-label="Hoofdmenu">
     <div class="wrap">
@@ -74,6 +92,9 @@
         <li><a href="../regels-en-rechten/"><strong>Regels en rechten</strong><span>Poortwachter, privacy, UWV en de WIA</span></a></li>
         <li><a href="../werkgevers/"><strong>Voor werkgevers</strong><span>Je rol en wat je wel en niet mag vragen</span></a></li>
         <li><a href="../richtlijnen/"><strong>Richtlijnen</strong><span>Beroepsrichtlijnen in gewone taal</span></a></li>
+        <li><a href="../gezond-werken/"><strong>Gezond werken</strong><span>Werkdruk, ongewenst gedrag en zorgverlof</span></a></li>
+        <li><a href="../tools/"><strong>Tools</strong><span>Planner, rekenhulp, opbouwschema en meer</span></a></li>
+        <li><a href="../uitleg/"><strong>Uitlegplaten</strong><span>Plaatjes om samen te bekijken</span></a></li>
         <li><a href="../hulpmiddelen/"><strong>Hulpmiddelen</strong><span>Checklists en schema's om te printen</span></a></li>
         <li><a href="../vragen/"><strong>Vragen en woordenlijst</strong><span>Korte antwoorden en moeilijke woorden</span></a></li>
       </ul>
@@ -91,71 +112,97 @@
         </ol>
       </nav>
       <h1>Privacyverklaring</h1>
+      <div class="page-tools" id="paginatools" hidden></div>
       <div class="summary">
         <h2>In het kort</h2>
         <ul>
-          <li>Je hoeft op deze site niets in te vullen. Er zijn geen formulieren en geen accounts.</li>
-          <li>We gebruiken geen cookies en volgen je niet.</li>
-          <li>We tellen alleen hoe vaak pagina's bekeken worden. Daarbij weten we niet wie je bent.</li>
+          <li>De beheerder van deze site ontvangt en bewaart geen gegevens van bezoekers. Er zijn geen formulieren, cookies, statistieken of accounts.</li>
+          <li>De site staat bij GitHub Pages. GitHub houdt zelf, voor de beveiliging, een logboek bij met IP-adressen.</li>
+          <li>De rekenhulpen en planners werken alleen in je eigen browser. Wat je invult, verlaat je apparaat niet.</li>
         </ul>
       </div>
     </div>
   </div>
 
   <div class="band">
-    <div class="wrap"><div class="prose">
+    <div class="wrap page-grid">
+    <div class="prose">
 
-<h2>Wat we niet doen</h2>
+<h2 id="wat-wij-niet-doen">Wat wij niet doen</h2>
 <ul>
-  <li>We vragen je niet om je naam, e-mailadres of andere gegevens. Er is geen formulier, geen inlog en geen nieuwsbrief.</li>
+  <li>We vragen je niet om je naam, e-mailadres of andere gegevens. Er is geen formulier, geen inlog, geen nieuwsbrief en geen contactadres.</li>
   <li>We plaatsen geen cookies. Daarom zie je ook geen cookiemelding.</li>
-  <li>We tonen geen advertenties en gebruiken geen knoppen van Facebook, Google of andere sociale media.</li>
-  <li>We verkopen en delen geen gegevens.</li>
+  <li>We houden geen bezoekersstatistieken bij en gebruiken geen meetcodes van anderen.</li>
+  <li>We tonen geen advertenties, video's van anderen of knoppen van sociale media.</li>
+  <li>Lettertypes en afbeeldingen staan op deze site zelf. Je browser haalt niets op bij andere bedrijven.</li>
 </ul>
 
-<h2>Wat er wel gebeurt als je de site bezoekt</h2>
+<h2 id="wat-er-technisch-gebeurt">Wat er technisch gebeurt</h2>
+<h3>De pagina wordt naar je toe gestuurd</h3>
+<p>Elke website gebruikt je IP-adres, het nummer van je internetverbinding, om een pagina naar je toe te sturen. Zonder dat nummer kun je geen enkele website bekijken.</p>
+<p>Deze site staat bij GitHub Pages, een dienst van GitHub. GitHub schrijft dat het bij een bezoek het IP-adres vastlegt voor de beveiliging van zijn dienst. GitHub doet dat voor zichzelf en is daarvoor zelf verantwoordelijk. Wij krijgen die gegevens niet te zien. Lees de privacyverklaring van GitHub (in het Engels) bij de bronnen hieronder.</p>
 
-<h3>De server stuurt de pagina naar je toe</h3>
-<p>Elke website moet weten waar hij een pagina naartoe moet sturen. Daarvoor gebruikt hij je IP-adres: het nummer van je internetverbinding. Zonder dat nummer kun je geen enkele website bekijken.</p>
-<p>Deze site staat bij het bedrijf Netlify. Netlify houdt bij elk bezoek een logboek bij, met onder meer je IP-adres. Volgens Netlify blijven die gegevens korter dan 30 dagen bewaard. <span class="check">[CHECK]</span></p>
+<h3>Rekenhulpen, planners en invulhulpen</h3>
+<p>Wat je invult in de tools op deze site, wordt alleen in je eigen browser verwerkt. Het wordt niet naar ons of naar iemand anders gestuurd en niet bewaard. Sluit je de pagina, dan is het weg. Download je een agendabestand of print je iets? Dan staat dat alleen op je eigen apparaat.</p>
 
-<h3>We tellen bezoeken, zonder te weten wie je bent</h3>
-<p>We willen weten welke pagina's gelezen worden, zodat we de site beter kunnen maken. Daarvoor gebruiken we Cloudflare Web Analytics. Dat werkt zonder cookies en slaat niets op je telefoon of computer op. Het herkent je ook niet aan je IP-adres of je apparaat.</p>
-<p>We zien alleen totalen, bijvoorbeeld hoe vaak een pagina is bekeken. We kunnen niet zien wie dat was.</p>
+<h3>Tekst groter en voorlezen</h3>
+<p>Kies je voor grotere tekst, dan onthoudt je browser die keuze op je eigen apparaat. Dat is nodig voor de functie waar je zelf om vraagt. Wij kunnen die keuze niet zien. Je wist hem door de gegevens van deze site in je browser te verwijderen.</p>
+<p>De knop Voorlezen gebruikt de voorleesfunctie van je eigen browser. Sommige browsers gebruiken daarvoor een online stem van de maker van de browser. Dan gaat de tekst van de pagina naar die maker, niet naar ons. Wil je dat niet, gebruik de knop dan niet.</p>
+
+<h3>GitHub is een Amerikaans bedrijf</h3>
+<p>Daardoor kunnen de IP-adressen die GitHub vastlegt ook buiten de Europese Unie worden verwerkt. Hoe lang GitHub ze bewaart en hoe GitHub de doorgifte buiten Europa regelt, staat in de privacyverklaring van GitHub.</p>
 
 <h3>Links naar andere websites</h3>
 <p>We linken naar andere sites, zoals die van de Rijksoverheid, UWV en Thuisarts. Klik je op zo'n link, dan gelden de privacyregels van die andere site.</p>
 
-<h2>Gegevens buiten Europa</h2>
-<p>Netlify en Cloudflare zijn Amerikaanse bedrijven. Allebei doen ze mee aan het EU-VS Data Privacy Framework. Dat is een afspraak tussen de Europese Unie en de Verenigde Staten over hoe persoonsgegevens beschermd worden.</p>
+<h2 id="wat-we-hebben-nagelopen">Wat we hebben nagelopen</h2>
+<p>In december 2026 hebben we de werkende site technisch nagelopen:</p>
+<ul>
+  <li><strong>Zoeken</strong> gebeurt helemaal in je eigen browser. Je zoekwoorden worden niet verstuurd en komen niet in het webadres.</li>
+  <li><strong>De tools</strong>, zoals de planner, de rekenhulp en het opbouwschema, rekenen in je eigen browser. Wat je invult, wordt niet verstuurd, niet in het webadres gezet en niet bewaard.</li>
+  <li><strong>Lettertypes, scripts en afbeeldingen</strong> staan op deze site zelf. Er worden geen bestanden van andere bedrijven geladen.</li>
+  <li><strong>De pdf's</strong> download je van deze site. Wat je erin schrijft, blijft op papier of op je eigen apparaat.</li>
+  <li>Er zijn <strong>geen formulieren</strong> die iets versturen, <strong>geen meetcodes</strong> en <strong>geen cookies</strong>.</li>
+</ul>
+<p>Er is geen mogelijkheid om medische stukken te uploaden of medische informatie op een server op te slaan.</p>
 
-<h2>Je rechten</h2>
-<p>Volgens de privacywet (de AVG) mag je vragen welke gegevens een organisatie van je heeft. Ook mag je vragen om gegevens aan te passen of te verwijderen.</p>
-<p>Wij bewaren zelf geen gegevens waarmee we jou kunnen herkennen. Daarom kunnen we je ook geen gegevens laten zien of verwijderen. Wil je weten wat Netlify of Cloudflare doen? Lees dan hun eigen privacyverklaringen (in het Engels, zie de bronnen hieronder).</p>
+<h2 id="waarom-staat-hier-geen-naam">Waarom staat hier geen naam?</h2>
+<p>De privacywet (AVG, artikel 13) verplicht een organisatie om haar naam en contactgegevens te noemen als zij persoonsgegevens verwerkt. De beheerder van deze site ontvangt en bewaart geen persoonsgegevens van bezoekers: er zijn geen formulieren, geen statistieken en geen e-mailadres. Er zijn dus ook geen gegevens over jou die we je kunnen laten zien of verwijderen. Het logboek van de hosting houdt GitHub voor zichzelf bij, zoals hierboven staat.</p>
+<p>Wil je weten wat GitHub over je bewaart, of wil je dat laten verwijderen? Neem dan contact op met GitHub via hun privacyverklaring.</p>
 <p>Heb je een klacht over privacy? Dan kun je terecht bij de <a href="https://www.autoriteitpersoonsgegevens.nl">Autoriteit Persoonsgegevens</a>.</p>
 
-<h2>Wie maakt deze site?</h2>
-<p>Deze site geeft alleen algemene informatie. We noemen geen namen en bieden geen persoonlijk contact. <span class="check">[CHECK: laten toetsen door een jurist. Volgens de AVG staat er normaal in wie verantwoordelijk is en hoe je diegene bereikt.]</span></p>
 <div class="note">
-  <p>Heb je een vraag over je eigen situatie? Stel die aan je arbo-adviseur, je bedrijfsarts of je huisarts.</p>
+  <p>Heb je een vraag over je eigen situatie? Stel die aan je <a class="term" href="../vragen/woordenlijst/#t-bedrijfsarts" data-uitleg="Geregistreerd medisch specialist in arbeid en gezondheid. Is eindverantwoordelijk voor de begeleiding en adviseert werknemer en werkgever.">bedrijfsarts</a> of je huisarts. Stuur medische gegevens nooit naar een website.</p>
 </div>
 
-<h2>Als er iets verandert</h2>
-<p>Gaan we iets anders doen, bijvoorbeeld een andere dienst gebruiken voor de statistieken? Dan passen we deze verklaring aan. Onderaan zie je wanneer de tekst voor het laatst is gecontroleerd.</p>
+<h2 id="als-er-iets-verandert">Als er iets verandert</h2>
+<p>Gaat de site ooit wel gegevens verwerken, bijvoorbeeld met een contactformulier? Dan passen we deze verklaring eerst aan en noemen we wie verantwoordelijk is.</p>
 
       <div class="sources">
         <h3>Bronnen</h3>
         <ul>
-          <li><a href="https://www.netlify.com/privacy/">Netlify: privacyverklaring</a></li>
-          <li><a href="https://www.netlify.com/trust-center/">Netlify: Trust Center</a></li>
-          <li><a href="https://www.cloudflare.com/web-analytics/">Cloudflare: Web Analytics</a></li>
-          <li><a href="https://www.cloudflare.com/trust-hub/gdpr/">Cloudflare: AVG en doorgifte van gegevens</a></li>
+          <li><a href="https://docs.github.com/en/articles/about-github-pages">GitHub Docs: over GitHub Pages (IP-adressen van bezoekers)</a></li>
+          <li><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub: General Privacy Statement</a></li>
+          <li><a href="https://ondernemersplein.overheid.nl/wetten-en-regels/privacyverklaring-opstellen/">Ondernemersplein: privacyverklaring opstellen</a></li>
           <li><a href="https://www.autoriteitpersoonsgegevens.nl">Autoriteit Persoonsgegevens</a></li>
         </ul>
       </div>
-      <p class="checked">Laatst gecontroleerd: [MAAND JAAR]</p>
+      <p class="checked">Laatst bijgewerkt: december 2026</p>
+    </div>
+    <aside class="page-aside" aria-label="Navigatie bij deze pagina">
+      <nav class="page-toc" aria-labelledby="toc-kop">
+        <h2 id="toc-kop">Op deze pagina</h2>
+        <ul>
+          <li><a href="#wat-wij-niet-doen">Wat wij niet doen</a></li>
+          <li><a href="#wat-er-technisch-gebeurt">Wat er technisch gebeurt</a></li>
+          <li><a href="#wat-we-hebben-nagelopen">Wat we hebben nagelopen</a></li>
+          <li><a href="#waarom-staat-hier-geen-naam">Waarom staat hier geen naam?</a></li>
+          <li><a href="#als-er-iets-verandert">Als er iets verandert</a></li>
+        </ul>
+      </nav>
 
-    </div></div>
+    </aside>
+    </div>
   </div>
 
 </main>
@@ -164,9 +211,12 @@
   <div class="wrap">
     <p class="disclaimer">Deze site geeft algemene informatie, geen persoonlijk medisch advies. Heb je klachten? Ga naar je huisarts.</p>
     <p>Deze site verkoopt niets en biedt geen diensten aan. Je kunt hier geen afspraak maken.</p>
+    <p class="tagline">Herstelwijzer: praktische informatie over ziekte, herstel en werk.</p>
     <ul class="foot-links">
       <li><a href="../hulp-nodig/">Nu hulp nodig?</a></li>
+      <li><a href="../taal/">Other languages</a></li>
       <li><a href="../over-deze-site/">Over deze site</a></li>
+      <li><a href="../verwijzen/">Voor professionals</a></li>
       <li><a href="../disclaimer/">Disclaimer</a></li>
       <li><a href="../privacy/">Privacy</a></li>
       <li><a href="../toegankelijkheid/">Toegankelijkheid</a></li>

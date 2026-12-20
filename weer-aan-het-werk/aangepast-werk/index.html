@@ -1,22 +1,21 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-root="../../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aangepast werk, werkplekaanpassing en jobcoach na ziekte | Herstelwijzer</title>
-<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Aangepast werk en je werkplek. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste controle. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
+<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Aangepast werk en je werkplek. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste update. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
 <meta name="description" content="Welke aanpassingen in je werk kunnen helpen bij je terugkeer? Over andere taken, uren, thuiswerken, hulpmiddelen en voorzieningen via UWV, zoals een jobcoach.">
 <meta name="theme-color" content="#eef3f1">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<!-- [DOMEIN] invullen zodra het domein bekend is -->
-<link rel="canonical" href="https://[DOMEIN]/weer-aan-het-werk/aangepast-werk/">
+<link rel="canonical" href="https://werkenherstel.online/weer-aan-het-werk/aangepast-werk/">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:site_name" content="Herstelwijzer">
 <meta property="og:title" content="Aangepast werk en je werkplek">
 <meta property="og:description" content="Welke aanpassingen in je werk kunnen helpen bij je terugkeer? Over andere taken, uren, thuiswerken, hulpmiddelen en voorzieningen via UWV, zoals een jobcoach.">
-<meta property="og:url" content="https://[DOMEIN]/weer-aan-het-werk/aangepast-werk/">
-<meta property="og:image" content="https://[DOMEIN]/assets/img/deelafbeelding.png">
+<meta property="og:url" content="https://werkenherstel.online/weer-aan-het-werk/aangepast-werk/">
+<meta property="og:image" content="https://werkenherstel.online/assets/img/deelafbeelding.png">
 <link rel="preload" href="../../assets/fonts/source-sans-3.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="../../assets/css/site.css">
 <script type="application/ld+json">
@@ -28,24 +27,23 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://[DOMEIN]/"
+      "item": "https://werkenherstel.online/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Weer aan het werk",
-      "item": "https://[DOMEIN]/weer-aan-het-werk/"
+      "item": "https://werkenherstel.online/weer-aan-het-werk/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Aangepast werk en je werkplek",
-      "item": "https://[DOMEIN]/weer-aan-het-werk/aangepast-werk/"
+      "item": "https://werkenherstel.online/weer-aan-het-werk/aangepast-werk/"
     }
   ]
 }
 </script>
-<!-- Bezoekersstatistieken zonder cookies (Cloudflare Web Analytics): code hier plakken zodra de site online staat -->
 </head>
 <body>
 
@@ -65,10 +63,30 @@
         <path d="M5 9h21l5 4.5-5 4.5H5z" fill="var(--pine)"/>
         <path d="M29 20H9l-5 4.5L9 29h20z" fill="var(--lake)"/>
       </svg>
-      Herstelwijzer
+      <span class="brand-text">Herstelwijzer<small>Praktische informatie over ziekte, herstel en werk</small></span>
     </a>
-    <a class="head-btn" href="../../#zoeken"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
+    <nav class="topnav" aria-label="Rubrieken">
+      <ul>
+        <li><a href="../../ziek-gemeld/">Ziek gemeld</a></li>
+        <li><a href="../../weer-aan-het-werk/">Weer aan het werk</a></li>
+        <li><a href="../../klachten/">Klachten A-Z</a></li>
+        <li><a href="../../regels-en-rechten/">Regels en rechten</a></li>
+        <li><a href="../../werkgevers/">Werkgevers</a></li>
+      </ul>
+    </nav>
+    <a class="head-btn" id="zoek-knop" href="../../#zoeken" aria-controls="kopzoek" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
     <button class="head-btn" type="button" id="menu-knop" aria-expanded="false" aria-controls="menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>Menu</button>
+  </div>
+  <div class="head-search" id="kopzoek" hidden>
+    <div class="wrap">
+      <form class="search-box" role="search" data-zoek>
+        <label class="visually-hidden" for="kopzoekwoord">Zoek op deze site</label>
+        <input type="search" id="kopzoekwoord" autocomplete="off" placeholder="Bijvoorbeeld: loon, rugpijn of spoor 2">
+        <button class="btn" type="submit">Zoek</button>
+      </form>
+      <p class="zoek-privacy">Zoeken gebeurt in je eigen browser. Je zoekwoorden worden niet verstuurd.</p>
+      <div aria-live="polite" class="zoek-uit"></div>
+    </div>
   </div>
   <nav class="menu" id="menu" aria-label="Hoofdmenu">
     <div class="wrap">
@@ -80,6 +98,9 @@
         <li><a href="../../regels-en-rechten/"><strong>Regels en rechten</strong><span>Poortwachter, privacy, UWV en de WIA</span></a></li>
         <li><a href="../../werkgevers/"><strong>Voor werkgevers</strong><span>Je rol en wat je wel en niet mag vragen</span></a></li>
         <li><a href="../../richtlijnen/"><strong>Richtlijnen</strong><span>Beroepsrichtlijnen in gewone taal</span></a></li>
+        <li><a href="../../gezond-werken/"><strong>Gezond werken</strong><span>Werkdruk, ongewenst gedrag en zorgverlof</span></a></li>
+        <li><a href="../../tools/"><strong>Tools</strong><span>Planner, rekenhulp, opbouwschema en meer</span></a></li>
+        <li><a href="../../uitleg/"><strong>Uitlegplaten</strong><span>Plaatjes om samen te bekijken</span></a></li>
         <li><a href="../../hulpmiddelen/"><strong>Hulpmiddelen</strong><span>Checklists en schema's om te printen</span></a></li>
         <li><a href="../../vragen/"><strong>Vragen en woordenlijst</strong><span>Korte antwoorden en moeilijke woorden</span></a></li>
       </ul>
@@ -97,6 +118,7 @@
         </ol>
       </nav>
       <h1>Aangepast werk en je werkplek</h1>
+      <div class="page-tools" id="paginatools" hidden></div>
       <div class="summary">
         <h2>In het kort</h2>
         <ul>
@@ -109,9 +131,10 @@
   </div>
 
   <div class="band">
-    <div class="wrap"><div class="prose">
+    <div class="wrap page-grid">
+    <div class="prose">
 
-<h2>Wat kan er worden aangepast?</h2>
+<h2 id="wat-kan-er-worden-aangepast">Wat kan er worden aangepast?</h2>
 <ul>
   <li><strong>Taken:</strong> tijdelijk andere of lichtere taken.</li>
   <li><strong>Uren:</strong> minder uren, of je uren anders verdelen over de week.</li>
@@ -121,9 +144,9 @@
   <li><strong>Hulpmiddelen:</strong> zoals een aangepaste stoel, een sta-bureau of tilhulpmiddelen.</li>
   <li><strong>Ander werk:</strong> een andere functie bij je eigen werkgever.</li>
 </ul>
-<p>Welke aanpassing past, hangt af van jouw situatie en je werk. De arbo-adviseur of bedrijfsarts kan je werkgever daarover adviseren.</p>
+<p>Welke aanpassing past, hangt af van jouw situatie en je werk. De <a class="term" href="../../vragen/woordenlijst/#t-bedrijfsarts" data-uitleg="Geregistreerd medisch specialist in arbeid en gezondheid. Is eindverantwoordelijk voor de begeleiding en adviseert werknemer en werkgever.">bedrijfsarts</a> kan je werkgever daarover adviseren.</p>
 
-<h2>Wie regelt en betaalt het?</h2>
+<h2 id="wie-regelt-en-betaalt-het">Wie regelt en betaalt het?</h2>
 <p>In de eerste 2 jaar van je ziekte zijn jij en je werkgever samen verantwoordelijk voor je terugkeer. Meestal regelt je werkgever de aanpassingen. Soms kan UWV helpen.</p>
 
 <h3>Vergoeding voor een aangepaste werkplek</h3>
@@ -135,12 +158,12 @@
 </ul>
 
 <h3>Voorzieningen die je zelf aanvraagt</h3>
-<p>Sommige voorzieningen vraag je zelf aan bij UWV. Bijvoorbeeld hulp bij vervoer naar je werk, of een jobcoach. Die kun je vaak meenemen naar een volgende baan. UWV kijkt of je aan de voorwaarden voldoet.</p>
+<p>Sommige voorzieningen vraag je zelf aan bij UWV. Bijvoorbeeld hulp bij vervoer naar je werk, of een <a class="term" href="../../vragen/woordenlijst/#t-jobcoach" data-uitleg="Iemand die je op je werk begeleidt.">jobcoach</a>. Die kun je vaak meenemen naar een volgende baan. UWV kijkt of je aan de voorwaarden voldoet.</p>
 
 <h3>Een jobcoach</h3>
 <p>Een jobcoach helpt je op je werk. Bijvoorbeeld bij het inwerken, bij lastige situaties of in gesprekken met je leidinggevende. Om een jobcoach via UWV te krijgen, heb je onder meer een contract nodig van minstens 3 maanden en minstens 8 uur per week.</p>
 
-<h2>Tips voor een goede werkplek</h2>
+<h2 id="tips-voor-een-goede-werkplek">Tips voor een goede werkplek</h2>
 <ul>
   <li>Wissel zitten, staan en lopen af.</li>
   <li>Stel je stoel, bureau en scherm goed in. Vraag hulp als je niet weet hoe.</li>
@@ -157,14 +180,29 @@
           <li><a href="https://www.rijksoverheid.nl/wetten-en-regelingen/productbeschrijvingen/voorzieningen-voor-werknemer-bij-ziekte-of-handicap">Rijksoverheid: voorzieningen voor werknemer bij ziekte of handicap</a></li>
         </ul>
       </div>
-      <p class="checked">Laatst gecontroleerd: [MAAND JAAR]</p>
+      <p class="checked">Laatst bijgewerkt: december 2026</p>
+    </div>
+    <aside class="page-aside" aria-label="Navigatie bij deze pagina">
+      <nav class="page-toc" aria-labelledby="toc-kop">
+        <h2 id="toc-kop">Op deze pagina</h2>
+        <ul>
+          <li><a href="#wat-kan-er-worden-aangepast">Wat kan er worden aangepast?</a></li>
+          <li><a href="#wie-regelt-en-betaalt-het">Wie regelt en betaalt het?</a></li>
+          <li><a href="#tips-voor-een-goede-werkplek">Tips voor een goede werkplek</a></li>
+        </ul>
+      </nav>
 
       <nav class="section-nav" aria-labelledby="sectie-nav">
         <h2 id="sectie-nav">Alles in Weer aan het werk</h2>
       <ul>
         <li><a href="../../weer-aan-het-werk/">Weer aan het werk: zo werkt re-integratie</a></li>
+        <li><a href="../../weer-aan-het-werk/belastbaarheid/">Wat bedoelt de bedrijfsarts met belastbaarheid?</a></li>
+        <li><a href="../../weer-aan-het-werk/werken-met-klachten/">Waarom werken als je nog klachten hebt?</a></li>
+        <li><a href="../../weer-aan-het-werk/behandeling-nog-niet-gestart/">Wat als je behandeling nog niet is gestart?</a></li>
         <li><a href="../../weer-aan-het-werk/plan-van-aanpak/">Probleemanalyse en plan van aanpak</a></li>
         <li><a href="../../weer-aan-het-werk/opbouwen/">Opbouwen in uren en taken</a></li>
+        <li><a href="../../weer-aan-het-werk/voorbeeld-probleemanalyse/">Voorbeeld: probleemanalyse</a></li>
+        <li><a href="../../weer-aan-het-werk/voorbeeld-plan-van-aanpak/">Voorbeeld: plan van aanpak</a></li>
         <li><span>Aangepast werk en je werkplek</span></li>
         <li><a href="../../weer-aan-het-werk/spoor-1-en-2/">Spoor 1 en spoor 2</a></li>
         <li><a href="../../weer-aan-het-werk/arbeidsdeskundig-onderzoek/">Arbeidsdeskundig onderzoek en je mogelijkheden</a></li>
@@ -173,7 +211,8 @@
         <li><a href="../../weer-aan-het-werk/beter-melden/">Beter melden</a></li>
       </ul>
       </nav>
-    </div></div>
+    </aside>
+    </div>
   </div>
 
 </main>
@@ -182,9 +221,12 @@
   <div class="wrap">
     <p class="disclaimer">Deze site geeft algemene informatie, geen persoonlijk medisch advies. Heb je klachten? Ga naar je huisarts.</p>
     <p>Deze site verkoopt niets en biedt geen diensten aan. Je kunt hier geen afspraak maken.</p>
+    <p class="tagline">Herstelwijzer: praktische informatie over ziekte, herstel en werk.</p>
     <ul class="foot-links">
       <li><a href="../../hulp-nodig/">Nu hulp nodig?</a></li>
+      <li><a href="../../taal/">Other languages</a></li>
       <li><a href="../../over-deze-site/">Over deze site</a></li>
+      <li><a href="../../verwijzen/">Voor professionals</a></li>
       <li><a href="../../disclaimer/">Disclaimer</a></li>
       <li><a href="../../privacy/">Privacy</a></li>
       <li><a href="../../toegankelijkheid/">Toegankelijkheid</a></li>

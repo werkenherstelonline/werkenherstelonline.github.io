@@ -1,22 +1,21 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-root="../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Re-integratie: weer aan het werk na ziekte | Herstelwijzer</title>
-<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Weer aan het werk: zo werkt re-integratie. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste controle. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
+<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Weer aan het werk: zo werkt re-integratie. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste update. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
 <meta name="description" content="Wat is re-integratie, wie doet wat en waarom helpt het vaak om stap voor stap weer aan het werk te gaan? Uitleg in gewone taal.">
 <meta name="theme-color" content="#eef3f1">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<!-- [DOMEIN] invullen zodra het domein bekend is -->
-<link rel="canonical" href="https://[DOMEIN]/weer-aan-het-werk/">
+<link rel="canonical" href="https://werkenherstel.online/weer-aan-het-werk/">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:site_name" content="Herstelwijzer">
 <meta property="og:title" content="Weer aan het werk: zo werkt re-integratie">
 <meta property="og:description" content="Wat is re-integratie, wie doet wat en waarom helpt het vaak om stap voor stap weer aan het werk te gaan? Uitleg in gewone taal.">
-<meta property="og:url" content="https://[DOMEIN]/weer-aan-het-werk/">
-<meta property="og:image" content="https://[DOMEIN]/assets/img/deelafbeelding.png">
+<meta property="og:url" content="https://werkenherstel.online/weer-aan-het-werk/">
+<meta property="og:image" content="https://werkenherstel.online/assets/img/deelafbeelding.png">
 <link rel="preload" href="../assets/fonts/source-sans-3.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="../assets/css/site.css">
 <script type="application/ld+json">
@@ -28,18 +27,17 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://[DOMEIN]/"
+      "item": "https://werkenherstel.online/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Weer aan het werk: zo werkt re-integratie",
-      "item": "https://[DOMEIN]/weer-aan-het-werk/"
+      "item": "https://werkenherstel.online/weer-aan-het-werk/"
     }
   ]
 }
 </script>
-<!-- Bezoekersstatistieken zonder cookies (Cloudflare Web Analytics): code hier plakken zodra de site online staat -->
 </head>
 <body>
 
@@ -59,10 +57,30 @@
         <path d="M5 9h21l5 4.5-5 4.5H5z" fill="var(--pine)"/>
         <path d="M29 20H9l-5 4.5L9 29h20z" fill="var(--lake)"/>
       </svg>
-      Herstelwijzer
+      <span class="brand-text">Herstelwijzer<small>Praktische informatie over ziekte, herstel en werk</small></span>
     </a>
-    <a class="head-btn" href="../#zoeken"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
+    <nav class="topnav" aria-label="Rubrieken">
+      <ul>
+        <li><a href="../ziek-gemeld/">Ziek gemeld</a></li>
+        <li><a href="../weer-aan-het-werk/">Weer aan het werk</a></li>
+        <li><a href="../klachten/">Klachten A-Z</a></li>
+        <li><a href="../regels-en-rechten/">Regels en rechten</a></li>
+        <li><a href="../werkgevers/">Werkgevers</a></li>
+      </ul>
+    </nav>
+    <a class="head-btn" id="zoek-knop" href="../#zoeken" aria-controls="kopzoek" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
     <button class="head-btn" type="button" id="menu-knop" aria-expanded="false" aria-controls="menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>Menu</button>
+  </div>
+  <div class="head-search" id="kopzoek" hidden>
+    <div class="wrap">
+      <form class="search-box" role="search" data-zoek>
+        <label class="visually-hidden" for="kopzoekwoord">Zoek op deze site</label>
+        <input type="search" id="kopzoekwoord" autocomplete="off" placeholder="Bijvoorbeeld: loon, rugpijn of spoor 2">
+        <button class="btn" type="submit">Zoek</button>
+      </form>
+      <p class="zoek-privacy">Zoeken gebeurt in je eigen browser. Je zoekwoorden worden niet verstuurd.</p>
+      <div aria-live="polite" class="zoek-uit"></div>
+    </div>
   </div>
   <nav class="menu" id="menu" aria-label="Hoofdmenu">
     <div class="wrap">
@@ -74,6 +92,9 @@
         <li><a href="../regels-en-rechten/"><strong>Regels en rechten</strong><span>Poortwachter, privacy, UWV en de WIA</span></a></li>
         <li><a href="../werkgevers/"><strong>Voor werkgevers</strong><span>Je rol en wat je wel en niet mag vragen</span></a></li>
         <li><a href="../richtlijnen/"><strong>Richtlijnen</strong><span>Beroepsrichtlijnen in gewone taal</span></a></li>
+        <li><a href="../gezond-werken/"><strong>Gezond werken</strong><span>Werkdruk, ongewenst gedrag en zorgverlof</span></a></li>
+        <li><a href="../tools/"><strong>Tools</strong><span>Planner, rekenhulp, opbouwschema en meer</span></a></li>
+        <li><a href="../uitleg/"><strong>Uitlegplaten</strong><span>Plaatjes om samen te bekijken</span></a></li>
         <li><a href="../hulpmiddelen/"><strong>Hulpmiddelen</strong><span>Checklists en schema's om te printen</span></a></li>
         <li><a href="../vragen/"><strong>Vragen en woordenlijst</strong><span>Korte antwoorden en moeilijke woorden</span></a></li>
       </ul>
@@ -91,11 +112,12 @@
         </ol>
       </nav>
       <h1>Weer aan het werk: zo werkt re-integratie</h1>
+      <div class="page-tools" id="paginatools" hidden></div>
       <div class="summary">
         <h2>In het kort</h2>
         <ul>
           <li>Re-integratie betekent: na ziekte weer (een deel van) je werk gaan doen.</li>
-          <li>Jij en je werkgever zijn daar samen verantwoordelijk voor. De arbo-adviseur en de bedrijfsarts adviseren.</li>
+          <li>Jij en je werkgever zijn daar samen verantwoordelijk voor. De bedrijfsarts en de arbodienst adviseren.</li>
           <li>Vaak gaat het stap voor stap. Werk kan je herstel juist helpen.</li>
         </ul>
       </div>
@@ -103,16 +125,17 @@
   </div>
 
   <div class="band">
-    <div class="wrap"><div class="prose">
+    <div class="wrap page-grid">
+    <div class="prose">
 
-<h2>Wat is re-integratie?</h2>
-<p>Re-integratie betekent dat je na ziekte weer aan het werk gaat. Soms in je eigen werk, soms in aangepast werk of in ander werk. In de eerste 2 jaar van je ziekte zijn jij en je werkgever daar samen verantwoordelijk voor. De arbo-adviseur en de bedrijfsarts geven advies.</p>
+<h2 id="wat-is-re-integratie">Wat is re-integratie?</h2>
+<p><a class="term" href="../vragen/woordenlijst/#t-re-integratie" data-uitleg="Terugkeer naar werk na ziekte.">Re-integratie</a> betekent dat je na ziekte weer aan het werk gaat. Soms in je eigen werk, soms in aangepast werk of in ander werk. In de eerste 2 jaar van je ziekte zijn jij en je werkgever daar samen verantwoordelijk voor. De bedrijfsarts en de arbodienst geven advies.</p>
 
-<h2>Waarom niet wachten tot je helemaal beter bent?</h2>
+<h2 id="waarom-niet-wachten-tot-je-helemaal-beter-bent">Waarom niet wachten tot je helemaal beter bent?</h2>
 <p>Bij veel klachten helpt het om niet te lang thuis te zitten. Werk geeft ritme, contact met anderen en het gevoel dat je iets kunt. Voor mensen met psychische klachten is er zelfs een speciale standaard over: <em>Arbeid als medicijn</em>.</p>
-<p>Dat betekent niet dat je meteen alles weer moet doen. Je begint met wat lukt, en bouwt rustig op. De bedrijfsarts kijkt wat verantwoord is.</p>
+<p>Dat betekent niet dat je meteen alles weer moet doen. Je begint met wat lukt, en bouwt rustig op. De <a class="term" href="../vragen/woordenlijst/#t-bedrijfsarts" data-uitleg="Geregistreerd medisch specialist in arbeid en gezondheid. Is eindverantwoordelijk voor de begeleiding en adviseert werknemer en werkgever.">bedrijfsarts</a> kijkt wat verantwoord is. Soms is werken voorlopig te belastend. <a href="../weer-aan-het-werk/werken-met-klachten/">Lees waarom werken soms kan, ook met klachten</a>.</p>
 
-<h2>Zo verloopt het meestal</h2>
+<h2 id="zo-verloopt-het-meestal">Zo verloopt het meestal</h2>
 <ol>
   <li><strong>Probleemanalyse.</strong> De bedrijfsarts beschrijft wat je wel en niet kunt.</li>
   <li><strong>Plan van aanpak.</strong> Jij en je werkgever spreken af hoe je teruggaat.</li>
@@ -121,24 +144,29 @@
   <li><strong>Ander werk zoeken als het nodig is.</strong> Lukt je eigen werk niet meer? Dan kijken jullie naar ander werk, eerst bij je eigen werkgever en daarna eventueel bij een andere werkgever.</li>
 </ol>
 
-<h2>Alle onderwerpen over weer aan het werk</h2>
+<h2 id="alle-onderwerpen-over-weer-aan-het-werk">Alle onderwerpen over weer aan het werk</h2>
 <ul class="hub-list">
+  <li><a href="../weer-aan-het-werk/belastbaarheid/"><strong>Wat bedoelt de bedrijfsarts met belastbaarheid?</strong><span>Belastbaarheid is wat je op dit moment aankunt. Uitleg over benutbare mogelijkheden, klachten en beperkingen, tijdelijk of blijvend, en waarom het per functie verschilt.</span></a></li>
+  <li><a href="../weer-aan-het-werk/werken-met-klachten/"><strong>Waarom werken als je nog klachten hebt?</strong><span>Klachten betekenen niet automatisch dat je niet kunt werken. Wanneer werken kan helpen, wanneer het te belastend is en wat de bedrijfsarts daarbij bekijkt.</span></a></li>
+  <li><a href="../weer-aan-het-werk/behandeling-nog-niet-gestart/"><strong>Wat als je behandeling nog niet is gestart?</strong><span>Op een wachtlijst, wachten op een operatie of nog geen diagnose? Wat dat betekent voor je werk en wat je met de bedrijfsarts bespreekt.</span></a></li>
   <li><a href="../weer-aan-het-werk/plan-van-aanpak/"><strong>Probleemanalyse en plan van aanpak</strong><span>Wat staat er in de probleemanalyse van de bedrijfsarts en in het plan van aanpak? Wanneer maak je ze, wie tekent en wat doe je als je het oneens bent?</span></a></li>
-  <li><a href="../weer-aan-het-werk/opbouwen/"><strong>Opbouwen in uren en taken</strong><span>Hoe bouw je je werk na ziekte rustig weer op? Met uitleg, drie voorbeeldschema's en wat arbeidstherapeutisch werken betekent.</span></a></li>
+  <li><a href="../weer-aan-het-werk/opbouwen/"><strong>Opbouwen in uren en taken</strong><span>Hoe bouw je je werk na ziekte rustig weer op? Met drie voorbeeldschema's, opbouwen in taken, zeven vragen om samen te evalueren en wanneer een vast schema niet past.</span></a></li>
+  <li><a href="../weer-aan-het-werk/voorbeeld-probleemanalyse/"><strong>Voorbeeld: probleemanalyse</strong><span>Hoe ziet een probleemanalyse van de bedrijfsarts eruit? Een verzonnen voorbeeld, met per onderdeel uitleg wat er staat en waarom.</span></a></li>
+  <li><a href="../weer-aan-het-werk/voorbeeld-plan-van-aanpak/"><strong>Voorbeeld: plan van aanpak</strong><span>Hoe ziet een plan van aanpak eruit? Een verzonnen voorbeeld met doel, afspraken, acties, casemanager en evaluatie, met uitleg per onderdeel.</span></a></li>
   <li><a href="../weer-aan-het-werk/aangepast-werk/"><strong>Aangepast werk en je werkplek</strong><span>Welke aanpassingen in je werk kunnen helpen bij je terugkeer? Over andere taken, uren, thuiswerken, hulpmiddelen en voorzieningen via UWV, zoals een jobcoach.</span></a></li>
   <li><a href="../weer-aan-het-werk/spoor-1-en-2/"><strong>Spoor 1 en spoor 2</strong><span>Wat betekenen spoor 1 en spoor 2 bij re-integratie? Wanneer begint spoor 2, wat doet een re-integratiebureau en wat wordt er van jou verwacht?</span></a></li>
-  <li><a href="../weer-aan-het-werk/arbeidsdeskundig-onderzoek/"><strong>Arbeidsdeskundig onderzoek en je mogelijkheden</strong><span>Wat doet een arbeidsdeskundige, wat is een Functionele Mogelijkhedenlijst (FML) en hoe wordt beschreven wat je nog kunt in werk?</span></a></li>
+  <li><a href="../weer-aan-het-werk/arbeidsdeskundig-onderzoek/"><strong>Arbeidsdeskundig onderzoek en je mogelijkheden</strong><span>Wat doet een arbeidsdeskundige, en wat is het verschil tussen een FML, een inzetbaarheidsprofiel (IZP), de BAR en een arbeidsdeskundig onderzoek (ADO)?</span></a></li>
   <li><a href="../weer-aan-het-werk/eerste-werkdag/"><strong>Je eerste werkdag terug</strong><span>Hoe bereid je je eerste werkdag na ziekte voor? Over het gesprek vooraf, wat je collega's vertelt en hoe je grenzen aangeeft.</span></a></li>
   <li><a href="../weer-aan-het-werk/terugval/"><strong>Terugval: wat nu?</strong><span>Wat doe je als het na een goede periode weer minder gaat? Over signalen herkennen, je schema aanpassen en opnieuw ziekmelden.</span></a></li>
   <li><a href="../weer-aan-het-werk/beter-melden/"><strong>Beter melden</strong><span>Wanneer en hoe meld je je beter? Wat is het verschil tussen helemaal beter en gedeeltelijk beter, en wat gebeurt er daarna?</span></a></li>
 </ul>
 
 
-<h2>Wanneer vraag je hulp?</h2>
+<h2 id="wanneer-vraag-je-hulp">Wanneer vraag je hulp?</h2>
 <ul>
-  <li>Lukt het opbouwen niet, of worden je klachten erger? Bespreek het meteen met de arbo-adviseur.</li>
+  <li>Lukt het opbouwen niet, of worden je klachten erger? Bespreek het meteen met de bedrijfsarts.</li>
   <li>Ben je het niet eens met je werkgever over je terugkeer? <a href="../regels-en-rechten/niet-eens/">Lees wat je kunt doen</a>.</li>
-  <li>Heb je klachten? Ga naar je huisarts.</li>
+  <li>Heb je klachten? Ga naar je <a class="term" href="../vragen/woordenlijst/#t-huisarts" data-uitleg="Je eigen dokter. Er voor je behandeling.">huisarts</a>.</li>
 </ul>
 
       <div class="sources">
@@ -151,9 +179,22 @@
           <li><a href="https://www.thuisarts.nl/psychische-klachten-en-werk/ik-heb-me-ziek-gemeld-met-psychische-klachten-hoe-kan-ik-weer-aan-werk">Thuisarts: ziek gemeld met psychische klachten, hoe kan ik weer aan het werk?</a></li>
         </ul>
       </div>
-      <p class="checked">Laatst gecontroleerd: [MAAND JAAR]</p>
+      <p class="checked">Laatst bijgewerkt: december 2026</p>
+    </div>
+    <aside class="page-aside" aria-label="Navigatie bij deze pagina">
+      <nav class="page-toc" aria-labelledby="toc-kop">
+        <h2 id="toc-kop">Op deze pagina</h2>
+        <ul>
+          <li><a href="#wat-is-re-integratie">Wat is re-integratie?</a></li>
+          <li><a href="#waarom-niet-wachten-tot-je-helemaal-beter-bent">Waarom niet wachten tot je helemaal beter bent?</a></li>
+          <li><a href="#zo-verloopt-het-meestal">Zo verloopt het meestal</a></li>
+          <li><a href="#alle-onderwerpen-over-weer-aan-het-werk">Alle onderwerpen over weer aan het werk</a></li>
+          <li><a href="#wanneer-vraag-je-hulp">Wanneer vraag je hulp?</a></li>
+        </ul>
+      </nav>
 
-    </div></div>
+    </aside>
+    </div>
   </div>
 
 </main>
@@ -162,9 +203,12 @@
   <div class="wrap">
     <p class="disclaimer">Deze site geeft algemene informatie, geen persoonlijk medisch advies. Heb je klachten? Ga naar je huisarts.</p>
     <p>Deze site verkoopt niets en biedt geen diensten aan. Je kunt hier geen afspraak maken.</p>
+    <p class="tagline">Herstelwijzer: praktische informatie over ziekte, herstel en werk.</p>
     <ul class="foot-links">
       <li><a href="../hulp-nodig/">Nu hulp nodig?</a></li>
+      <li><a href="../taal/">Other languages</a></li>
       <li><a href="../over-deze-site/">Over deze site</a></li>
+      <li><a href="../verwijzen/">Voor professionals</a></li>
       <li><a href="../disclaimer/">Disclaimer</a></li>
       <li><a href="../privacy/">Privacy</a></li>
       <li><a href="../toegankelijkheid/">Toegankelijkheid</a></li>

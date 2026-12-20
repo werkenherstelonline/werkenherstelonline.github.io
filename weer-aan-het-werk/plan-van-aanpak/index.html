@@ -1,22 +1,21 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-root="../../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Probleemanalyse en plan van aanpak bij ziekte: wat staat erin? | Herstelwijzer</title>
-<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Probleemanalyse en plan van aanpak. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste controle. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
+<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Probleemanalyse en plan van aanpak. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste update. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
 <meta name="description" content="Wat staat er in de probleemanalyse van de bedrijfsarts en in het plan van aanpak? Wanneer maak je ze, wie tekent en wat doe je als je het oneens bent?">
 <meta name="theme-color" content="#eef3f1">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<!-- [DOMEIN] invullen zodra het domein bekend is -->
-<link rel="canonical" href="https://[DOMEIN]/weer-aan-het-werk/plan-van-aanpak/">
+<link rel="canonical" href="https://werkenherstel.online/weer-aan-het-werk/plan-van-aanpak/">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:site_name" content="Herstelwijzer">
 <meta property="og:title" content="Probleemanalyse en plan van aanpak">
 <meta property="og:description" content="Wat staat er in de probleemanalyse van de bedrijfsarts en in het plan van aanpak? Wanneer maak je ze, wie tekent en wat doe je als je het oneens bent?">
-<meta property="og:url" content="https://[DOMEIN]/weer-aan-het-werk/plan-van-aanpak/">
-<meta property="og:image" content="https://[DOMEIN]/assets/img/deelafbeelding.png">
+<meta property="og:url" content="https://werkenherstel.online/weer-aan-het-werk/plan-van-aanpak/">
+<meta property="og:image" content="https://werkenherstel.online/assets/img/deelafbeelding.png">
 <link rel="preload" href="../../assets/fonts/source-sans-3.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="../../assets/css/site.css">
 <script type="application/ld+json">
@@ -28,24 +27,23 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://[DOMEIN]/"
+      "item": "https://werkenherstel.online/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Weer aan het werk",
-      "item": "https://[DOMEIN]/weer-aan-het-werk/"
+      "item": "https://werkenherstel.online/weer-aan-het-werk/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Probleemanalyse en plan van aanpak",
-      "item": "https://[DOMEIN]/weer-aan-het-werk/plan-van-aanpak/"
+      "item": "https://werkenherstel.online/weer-aan-het-werk/plan-van-aanpak/"
     }
   ]
 }
 </script>
-<!-- Bezoekersstatistieken zonder cookies (Cloudflare Web Analytics): code hier plakken zodra de site online staat -->
 </head>
 <body>
 
@@ -65,10 +63,30 @@
         <path d="M5 9h21l5 4.5-5 4.5H5z" fill="var(--pine)"/>
         <path d="M29 20H9l-5 4.5L9 29h20z" fill="var(--lake)"/>
       </svg>
-      Herstelwijzer
+      <span class="brand-text">Herstelwijzer<small>Praktische informatie over ziekte, herstel en werk</small></span>
     </a>
-    <a class="head-btn" href="../../#zoeken"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
+    <nav class="topnav" aria-label="Rubrieken">
+      <ul>
+        <li><a href="../../ziek-gemeld/">Ziek gemeld</a></li>
+        <li><a href="../../weer-aan-het-werk/">Weer aan het werk</a></li>
+        <li><a href="../../klachten/">Klachten A-Z</a></li>
+        <li><a href="../../regels-en-rechten/">Regels en rechten</a></li>
+        <li><a href="../../werkgevers/">Werkgevers</a></li>
+      </ul>
+    </nav>
+    <a class="head-btn" id="zoek-knop" href="../../#zoeken" aria-controls="kopzoek" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
     <button class="head-btn" type="button" id="menu-knop" aria-expanded="false" aria-controls="menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>Menu</button>
+  </div>
+  <div class="head-search" id="kopzoek" hidden>
+    <div class="wrap">
+      <form class="search-box" role="search" data-zoek>
+        <label class="visually-hidden" for="kopzoekwoord">Zoek op deze site</label>
+        <input type="search" id="kopzoekwoord" autocomplete="off" placeholder="Bijvoorbeeld: loon, rugpijn of spoor 2">
+        <button class="btn" type="submit">Zoek</button>
+      </form>
+      <p class="zoek-privacy">Zoeken gebeurt in je eigen browser. Je zoekwoorden worden niet verstuurd.</p>
+      <div aria-live="polite" class="zoek-uit"></div>
+    </div>
   </div>
   <nav class="menu" id="menu" aria-label="Hoofdmenu">
     <div class="wrap">
@@ -80,6 +98,9 @@
         <li><a href="../../regels-en-rechten/"><strong>Regels en rechten</strong><span>Poortwachter, privacy, UWV en de WIA</span></a></li>
         <li><a href="../../werkgevers/"><strong>Voor werkgevers</strong><span>Je rol en wat je wel en niet mag vragen</span></a></li>
         <li><a href="../../richtlijnen/"><strong>Richtlijnen</strong><span>Beroepsrichtlijnen in gewone taal</span></a></li>
+        <li><a href="../../gezond-werken/"><strong>Gezond werken</strong><span>Werkdruk, ongewenst gedrag en zorgverlof</span></a></li>
+        <li><a href="../../tools/"><strong>Tools</strong><span>Planner, rekenhulp, opbouwschema en meer</span></a></li>
+        <li><a href="../../uitleg/"><strong>Uitlegplaten</strong><span>Plaatjes om samen te bekijken</span></a></li>
         <li><a href="../../hulpmiddelen/"><strong>Hulpmiddelen</strong><span>Checklists en schema's om te printen</span></a></li>
         <li><a href="../../vragen/"><strong>Vragen en woordenlijst</strong><span>Korte antwoorden en moeilijke woorden</span></a></li>
       </ul>
@@ -97,6 +118,7 @@
         </ol>
       </nav>
       <h1>Probleemanalyse en plan van aanpak</h1>
+      <div class="page-tools" id="paginatools" hidden></div>
       <div class="summary">
         <h2>In het kort</h2>
         <ul>
@@ -109,40 +131,41 @@
   </div>
 
   <div class="band">
-    <div class="wrap"><div class="prose">
+    <div class="wrap page-grid">
+    <div class="prose">
 
-<h2>De probleemanalyse</h2>
-<p>Ben je bijna 6 weken ziek? Dan maakt de bedrijfsarts een probleemanalyse. Daarin staat:</p>
+<h2 id="de-probleemanalyse">De probleemanalyse</h2>
+<p>Ben je bijna 6 weken ziek? Dan maakt de bedrijfsarts een <a class="term" href="../../vragen/woordenlijst/#t-probleemanalyse" data-uitleg="Advies van de bedrijfsarts over wat je wel en niet kunt, uiterlijk rond week 6.">probleemanalyse</a>. Daarin staat:</p>
 <ul>
   <li>waarom je niet of minder kunt werken. Niet wat je hebt, maar wat je wel en niet kunt;</li>
   <li>wat de mogelijkheden zijn om te herstellen;</li>
   <li>wanneer je naar verwachting weer (een deel van je) werk kunt doen;</li>
-  <li>wat de bedrijfsarts adviseert.</li>
+  <li>wat de <a class="term" href="../../vragen/woordenlijst/#t-bedrijfsarts" data-uitleg="Geregistreerd medisch specialist in arbeid en gezondheid. Is eindverantwoordelijk voor de begeleiding en adviseert werknemer en werkgever.">bedrijfsarts</a> adviseert.</li>
 </ul>
 <p>Jij en je werkgever krijgen allebei het advies.</p>
 
-<h2>Het plan van aanpak</h2>
-<p>Binnen 2 weken na de probleemanalyse, uiterlijk in week 8, maken jij en je werkgever samen een plan van aanpak. Daarin staat bijvoorbeeld:</p>
+<h2 id="het-plan-van-aanpak">Het plan van aanpak</h2>
+<p>Binnen 2 weken na de probleemanalyse, uiterlijk in week 8, maken jij en je werkgever samen een <a class="term" href="../../vragen/woordenlijst/#t-plan-van-aanpak" data-uitleg="Het plan van werknemer en werkgever voor terugkeer naar werk, uiterlijk in week 8.">plan van aanpak</a>. Daarin staat bijvoorbeeld:</p>
 <ul>
   <li>wat het doel is: terug in je eigen werk, in aangepast werk of in ander werk;</li>
   <li>wat jullie gaan doen en wanneer;</li>
   <li>wie wat doet;</li>
-  <li>wie je vaste contactpersoon is: de casemanager;</li>
+  <li>wie je vaste contactpersoon is: de <a class="term" href="../../vragen/woordenlijst/#t-casemanager" data-uitleg="Je vaste contactpersoon die je re-integratie regelt en bewaakt.">casemanager</a>;</li>
   <li>wanneer jullie bekijken hoe het gaat.</li>
 </ul>
 
-<h2>Ben je het er niet mee eens?</h2>
+<h2 id="ben-je-het-er-niet-mee-eens">Ben je het er niet mee eens?</h2>
 <ul>
   <li>Zeg het, en leg uit waarom. Vaak kan het plan worden aangepast.</li>
-  <li>Laat je mening in het plan of in een bijlage opschrijven. <span class="check">[CHECK]</span></li>
-  <li>Komen jullie er niet uit? Dan kun je een second opinion vragen of een deskundigenoordeel bij UWV. <a href="../../regels-en-rechten/niet-eens/">Lees meer</a>.</li>
+  <li>Laat je mening in het plan of in een bijlage opschrijven. Werknemer en werkgever mogen allebei hun visie op de <a class="term" href="../../vragen/woordenlijst/#t-re-integratie" data-uitleg="Terugkeer naar werk na ziekte.">re-integratie</a> op papier zetten.</li>
+  <li>Komen jullie er niet uit? Dan kun je een second opinion vragen of een <a class="term" href="../../vragen/woordenlijst/#t-deskundigenoordeel" data-uitleg="Onafhankelijk advies van UWV over arbeidsgeschiktheid, passend werk of re-integratie. Kost de werknemer € 100.">deskundigenoordeel</a> bij UWV. <a href="../../regels-en-rechten/niet-eens/">Lees meer</a>.</li>
 </ul>
 
-<h2>Bijstellen</h2>
-<p>Gaat het beter of slechter dan verwacht? Dan passen jullie het plan aan. De bedrijfsarts geeft dan een nieuw advies: een actueel oordeel.</p>
+<h2 id="bijstellen">Bijstellen</h2>
+<p>Gaat het beter of slechter dan verwacht? Dan passen jullie het plan aan. De bedrijfsarts geeft dan een nieuw advies: een <a class="term" href="../../vragen/woordenlijst/#t-actueel-oordeel" data-uitleg="Het nieuwste advies van de bedrijfsarts over wat je kunt.">actueel oordeel</a>.</p>
 
-<h2>Het re-integratieverslag</h2>
-<p>Alle stukken samen vormen later het re-integratieverslag. Dat heb je nodig als je een WIA-uitkering aanvraagt. Daarin zitten onder meer:</p>
+<h2 id="het-re-integratieverslag">Het re-integratieverslag</h2>
+<p>Alle stukken samen vormen later het <a class="term" href="../../vragen/woordenlijst/#t-re-integratieverslag" data-uitleg="Alle documenten over je re-integratie samen. Nodig voor de WIA-aanvraag.">re-integratieverslag</a>. Dat heb je nodig als je een WIA-uitkering aanvraagt. Daarin zitten onder meer:</p>
 <ul>
   <li>de probleemanalyse;</li>
   <li>het plan van aanpak en de aanpassingen daarvan;</li>
@@ -151,7 +174,7 @@
   <li>de eindevaluatie, die je samen met je werkgever invult.</li>
 </ul>
 
-<h2>Wat kun je zelf doen?</h2>
+<h2 id="wat-kun-je-zelf-doen">Wat kun je zelf doen?</h2>
 <ul>
   <li>Vraag van elk stuk een kopie en bewaar alles op één plek.</li>
   <li>Lees het plan rustig door voordat je tekent. Je mag er een nacht over slapen.</li>
@@ -167,14 +190,32 @@
           <li><a href="https://www.rijksoverheid.nl/onderwerpen/ziekteverzuim-van-het-werk/vraag-en-antwoord/wordt-mijn-loon-doorbetaald-als-ik-ziek-word">Rijksoverheid: wordt mijn loon doorbetaald als ik ziek word?</a></li>
         </ul>
       </div>
-      <p class="checked">Laatst gecontroleerd: [MAAND JAAR]</p>
+      <p class="checked">Laatst bijgewerkt: december 2026</p>
+    </div>
+    <aside class="page-aside" aria-label="Navigatie bij deze pagina">
+      <nav class="page-toc" aria-labelledby="toc-kop">
+        <h2 id="toc-kop">Op deze pagina</h2>
+        <ul>
+          <li><a href="#de-probleemanalyse">De probleemanalyse</a></li>
+          <li><a href="#het-plan-van-aanpak">Het plan van aanpak</a></li>
+          <li><a href="#ben-je-het-er-niet-mee-eens">Ben je het er niet mee eens?</a></li>
+          <li><a href="#bijstellen">Bijstellen</a></li>
+          <li><a href="#het-re-integratieverslag">Het re-integratieverslag</a></li>
+          <li><a href="#wat-kun-je-zelf-doen">Wat kun je zelf doen?</a></li>
+        </ul>
+      </nav>
 
       <nav class="section-nav" aria-labelledby="sectie-nav">
         <h2 id="sectie-nav">Alles in Weer aan het werk</h2>
       <ul>
         <li><a href="../../weer-aan-het-werk/">Weer aan het werk: zo werkt re-integratie</a></li>
+        <li><a href="../../weer-aan-het-werk/belastbaarheid/">Wat bedoelt de bedrijfsarts met belastbaarheid?</a></li>
+        <li><a href="../../weer-aan-het-werk/werken-met-klachten/">Waarom werken als je nog klachten hebt?</a></li>
+        <li><a href="../../weer-aan-het-werk/behandeling-nog-niet-gestart/">Wat als je behandeling nog niet is gestart?</a></li>
         <li><span>Probleemanalyse en plan van aanpak</span></li>
         <li><a href="../../weer-aan-het-werk/opbouwen/">Opbouwen in uren en taken</a></li>
+        <li><a href="../../weer-aan-het-werk/voorbeeld-probleemanalyse/">Voorbeeld: probleemanalyse</a></li>
+        <li><a href="../../weer-aan-het-werk/voorbeeld-plan-van-aanpak/">Voorbeeld: plan van aanpak</a></li>
         <li><a href="../../weer-aan-het-werk/aangepast-werk/">Aangepast werk en je werkplek</a></li>
         <li><a href="../../weer-aan-het-werk/spoor-1-en-2/">Spoor 1 en spoor 2</a></li>
         <li><a href="../../weer-aan-het-werk/arbeidsdeskundig-onderzoek/">Arbeidsdeskundig onderzoek en je mogelijkheden</a></li>
@@ -183,7 +224,8 @@
         <li><a href="../../weer-aan-het-werk/beter-melden/">Beter melden</a></li>
       </ul>
       </nav>
-    </div></div>
+    </aside>
+    </div>
   </div>
 
 </main>
@@ -192,9 +234,12 @@
   <div class="wrap">
     <p class="disclaimer">Deze site geeft algemene informatie, geen persoonlijk medisch advies. Heb je klachten? Ga naar je huisarts.</p>
     <p>Deze site verkoopt niets en biedt geen diensten aan. Je kunt hier geen afspraak maken.</p>
+    <p class="tagline">Herstelwijzer: praktische informatie over ziekte, herstel en werk.</p>
     <ul class="foot-links">
       <li><a href="../../hulp-nodig/">Nu hulp nodig?</a></li>
+      <li><a href="../../taal/">Other languages</a></li>
       <li><a href="../../over-deze-site/">Over deze site</a></li>
+      <li><a href="../../verwijzen/">Voor professionals</a></li>
       <li><a href="../../disclaimer/">Disclaimer</a></li>
       <li><a href="../../privacy/">Privacy</a></li>
       <li><a href="../../toegankelijkheid/">Toegankelijkheid</a></li>
