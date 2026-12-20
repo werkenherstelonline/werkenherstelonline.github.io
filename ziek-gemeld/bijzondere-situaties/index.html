@@ -1,22 +1,21 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-root="../../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ziek als uitzendkracht, oproepkracht, zwangere of met WW | Herstelwijzer</title>
-<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Bijzondere situaties. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste controle. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
+<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Bijzondere situaties. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste update. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
 <meta name="description" content="Ziek als uitzendkracht, oproepkracht, met een aflopend contract, met WW, door zwangerschap of door een ongeluk: wat is er anders?">
 <meta name="theme-color" content="#eef3f1">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<!-- [DOMEIN] invullen zodra het domein bekend is -->
-<link rel="canonical" href="https://[DOMEIN]/ziek-gemeld/bijzondere-situaties/">
+<link rel="canonical" href="https://werkenherstel.online/ziek-gemeld/bijzondere-situaties/">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:site_name" content="Herstelwijzer">
 <meta property="og:title" content="Bijzondere situaties">
 <meta property="og:description" content="Ziek als uitzendkracht, oproepkracht, met een aflopend contract, met WW, door zwangerschap of door een ongeluk: wat is er anders?">
-<meta property="og:url" content="https://[DOMEIN]/ziek-gemeld/bijzondere-situaties/">
-<meta property="og:image" content="https://[DOMEIN]/assets/img/deelafbeelding.png">
+<meta property="og:url" content="https://werkenherstel.online/ziek-gemeld/bijzondere-situaties/">
+<meta property="og:image" content="https://werkenherstel.online/assets/img/deelafbeelding.png">
 <link rel="preload" href="../../assets/fonts/source-sans-3.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="../../assets/css/site.css">
 <script type="application/ld+json">
@@ -28,24 +27,23 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://[DOMEIN]/"
+      "item": "https://werkenherstel.online/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Ik ben ziek gemeld",
-      "item": "https://[DOMEIN]/ziek-gemeld/"
+      "item": "https://werkenherstel.online/ziek-gemeld/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Bijzondere situaties",
-      "item": "https://[DOMEIN]/ziek-gemeld/bijzondere-situaties/"
+      "item": "https://werkenherstel.online/ziek-gemeld/bijzondere-situaties/"
     }
   ]
 }
 </script>
-<!-- Bezoekersstatistieken zonder cookies (Cloudflare Web Analytics): code hier plakken zodra de site online staat -->
 </head>
 <body>
 
@@ -65,10 +63,30 @@
         <path d="M5 9h21l5 4.5-5 4.5H5z" fill="var(--pine)"/>
         <path d="M29 20H9l-5 4.5L9 29h20z" fill="var(--lake)"/>
       </svg>
-      Herstelwijzer
+      <span class="brand-text">Herstelwijzer<small>Praktische informatie over ziekte, herstel en werk</small></span>
     </a>
-    <a class="head-btn" href="../../#zoeken"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
+    <nav class="topnav" aria-label="Rubrieken">
+      <ul>
+        <li><a href="../../ziek-gemeld/">Ziek gemeld</a></li>
+        <li><a href="../../weer-aan-het-werk/">Weer aan het werk</a></li>
+        <li><a href="../../klachten/">Klachten A-Z</a></li>
+        <li><a href="../../regels-en-rechten/">Regels en rechten</a></li>
+        <li><a href="../../werkgevers/">Werkgevers</a></li>
+      </ul>
+    </nav>
+    <a class="head-btn" id="zoek-knop" href="../../#zoeken" aria-controls="kopzoek" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
     <button class="head-btn" type="button" id="menu-knop" aria-expanded="false" aria-controls="menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>Menu</button>
+  </div>
+  <div class="head-search" id="kopzoek" hidden>
+    <div class="wrap">
+      <form class="search-box" role="search" data-zoek>
+        <label class="visually-hidden" for="kopzoekwoord">Zoek op deze site</label>
+        <input type="search" id="kopzoekwoord" autocomplete="off" placeholder="Bijvoorbeeld: loon, rugpijn of spoor 2">
+        <button class="btn" type="submit">Zoek</button>
+      </form>
+      <p class="zoek-privacy">Zoeken gebeurt in je eigen browser. Je zoekwoorden worden niet verstuurd.</p>
+      <div aria-live="polite" class="zoek-uit"></div>
+    </div>
   </div>
   <nav class="menu" id="menu" aria-label="Hoofdmenu">
     <div class="wrap">
@@ -80,6 +98,9 @@
         <li><a href="../../regels-en-rechten/"><strong>Regels en rechten</strong><span>Poortwachter, privacy, UWV en de WIA</span></a></li>
         <li><a href="../../werkgevers/"><strong>Voor werkgevers</strong><span>Je rol en wat je wel en niet mag vragen</span></a></li>
         <li><a href="../../richtlijnen/"><strong>Richtlijnen</strong><span>Beroepsrichtlijnen in gewone taal</span></a></li>
+        <li><a href="../../gezond-werken/"><strong>Gezond werken</strong><span>Werkdruk, ongewenst gedrag en zorgverlof</span></a></li>
+        <li><a href="../../tools/"><strong>Tools</strong><span>Planner, rekenhulp, opbouwschema en meer</span></a></li>
+        <li><a href="../../uitleg/"><strong>Uitlegplaten</strong><span>Plaatjes om samen te bekijken</span></a></li>
         <li><a href="../../hulpmiddelen/"><strong>Hulpmiddelen</strong><span>Checklists en schema's om te printen</span></a></li>
         <li><a href="../../vragen/"><strong>Vragen en woordenlijst</strong><span>Korte antwoorden en moeilijke woorden</span></a></li>
       </ul>
@@ -97,21 +118,23 @@
         </ol>
       </nav>
       <h1>Bijzondere situaties</h1>
+      <div class="page-tools" id="paginatools" hidden></div>
       <div class="summary">
         <h2>In het kort</h2>
         <ul>
           <li>Ben je uitzendkracht of oproepkracht, dan hangt het van je contract af wie je loon betaalt.</li>
           <li>Heb je geen werkgever meer, of loopt je contract af? Dan neemt UWV het vaak over.</li>
-          <li>Ziek door zwangerschap, bevalling of orgaandonatie? Dan krijg je 100% van je loon.</li>
+          <li>Ziek door zwangerschap, bevalling of orgaandonatie? Dan kan er recht zijn op een Ziektewet-uitkering van 100% van het dagloon.</li>
         </ul>
       </div>
     </div>
   </div>
 
   <div class="band">
-    <div class="wrap"><div class="prose">
+    <div class="wrap page-grid">
+    <div class="prose">
 
-<h2>Uitzendkracht</h2>
+<h2 id="uitzendkracht">Uitzendkracht</h2>
 <ul>
   <li>Meld je ziek bij het uitzendbureau <strong>én</strong> bij het bedrijf waar je werkt.</li>
   <li>Of je loon krijgt of een Ziektewet-uitkering, hangt af van je contract en van de cao.</li>
@@ -119,34 +142,35 @@
   <li>Stopt je contract wel? Dan meldt het uitzendbureau je ziek bij UWV. UWV kijkt dan of je een Ziektewet-uitkering krijgt.</li>
 </ul>
 
-<h2>Oproepkracht</h2>
+<h2 id="oproepkracht">Oproepkracht</h2>
 <p>Je contract bepaalt of je werkgever je loon doorbetaalt. Soms krijg je in plaats daarvan een Ziektewet-uitkering van UWV.</p>
 
-<h2>Je contract loopt af</h2>
+<h2 id="je-contract-loopt-af">Je contract loopt af</h2>
 <p>Loopt je tijdelijke contract af terwijl je ziek bent? Dan ga je ziek uit dienst. Je krijgt dan misschien een Ziektewet-uitkering van UWV, tot maximaal 2 jaar na je eerste ziektedag. <a href="../../ziek-gemeld/contract/">Lees meer over ziek en je contract</a>.</p>
 
-<h2>Ziek met een WW-uitkering</h2>
+<h2 id="ziek-met-een-ww-uitkering">Ziek met een WW-uitkering</h2>
 <p>Word je ziek terwijl je een WW-uitkering hebt? Meld je dan ziek bij UWV. UWV kijkt of je een Ziektewet-uitkering krijgt, en of je nog moet blijven solliciteren.</p>
 
-<h2>Zwanger of net bevallen</h2>
+<h2 id="zwanger-of-net-bevallen">Zwanger of net bevallen</h2>
 <ul>
-  <li>Ben je ziek door je zwangerschap of bevalling? Dan krijg je 100% van je loon.</li>
+  <li>Kun je door je zwangerschap of bevalling niet werken? Dan kan er recht bestaan op een Ziektewet-uitkering van 100% van het dagloon, tot het wettelijke maximumdagloon. De precieze regeling hangt onder meer af van wanneer je ziek wordt en waardoor. Je werkgever kan hierover contact opnemen met UWV.</li>
+  <li>Ziek door zwangerschap is iets anders dan zwangerschaps- en bevallingsverlof. Tijdens dat verlof krijg je een verlofuitkering, geen ziekte-uitkering.</li>
   <li>Ziek voor en na je verlof door dezelfde oorzaak? Dan tellen de periodes soms bij elkaar op. Ben je na je verlof ziek door een andere oorzaak? Dan begint er een nieuwe periode.</li>
   <li>Je werkgever mag je niet ontslaan tijdens je zwangerschap, je verlof en de 6 weken daarna.</li>
 </ul>
 
-<h2>Orgaandonor</h2>
-<p>Ben je ziek omdat je een orgaan hebt gedoneerd? Dan krijg je 100% van je loon.</p>
+<h2 id="orgaandonor">Orgaandonor</h2>
+<p>Ben je ziek omdat je een orgaan hebt gedoneerd? Dan kan er ook recht zijn op een Ziektewet-uitkering van 100% van het dagloon, tot het maximumdagloon.</p>
 
-<h2>Ziek door een ongeluk</h2>
+<h2 id="ziek-door-een-ongeluk">Ziek door een ongeluk</h2>
 <ul>
   <li>Je werkgever mag vragen of je ziekte komt door een ongeluk op het werk.</li>
   <li>Je werkgever mag ook vragen of het komt door een verkeersongeluk waarbij een ander misschien aansprakelijk is. Je werkgever kan de kosten dan soms terugvragen.</li>
   <li>Heb je zelf schade door een ongeluk dat een ander veroorzaakte? Vraag dan advies, bijvoorbeeld bij het Juridisch Loket of je rechtsbijstandsverzekering.</li>
 </ul>
 
-<h2>Zelfstandige of zzp'er</h2>
-<p>Als zelfstandige heb je geen werkgever die je loon doorbetaalt. Of je een uitkering krijgt, hangt af van een eigen verzekering. Deze site gaat vooral over mensen in loondienst. <span class="check">[CHECK: pagina Zelfstandig en ziek volgt in sectie Regels en rechten]</span></p>
+<h2 id="zelfstandige-of-zzp-er">Zelfstandige of zzp'er</h2>
+<p>Als <a class="term" href="../../vragen/woordenlijst/#t-zelfstandige" data-uitleg="Iemand met een eigen bedrijf, zoals een zzp'er. Krijgt geen loon doorbetaald bij ziekte.">zelfstandige</a> heb je geen werkgever die je loon doorbetaalt. Of je een uitkering krijgt, hangt af van een eigen verzekering. Deze site gaat vooral over mensen in loondienst. <a href="../../regels-en-rechten/zelfstandig/">Lees wat je als zelfstandige kunt doen</a>.</p>
 
       <div class="sources">
         <h3>Bronnen</h3>
@@ -160,14 +184,31 @@
           <li><a href="https://zoek.officielebekendmakingen.nl/stcrt-2016-21703.pdf">Autoriteit Persoonsgegevens: beleidsregels De zieke werknemer (Staatscourant 2016)</a></li>
         </ul>
       </div>
-      <p class="checked">Laatst gecontroleerd: [MAAND JAAR]</p>
+      <p class="checked">Laatst bijgewerkt: december 2026</p>
+    </div>
+    <aside class="page-aside" aria-label="Navigatie bij deze pagina">
+      <nav class="page-toc" aria-labelledby="toc-kop">
+        <h2 id="toc-kop">Op deze pagina</h2>
+        <ul>
+          <li><a href="#uitzendkracht">Uitzendkracht</a></li>
+          <li><a href="#oproepkracht">Oproepkracht</a></li>
+          <li><a href="#je-contract-loopt-af">Je contract loopt af</a></li>
+          <li><a href="#ziek-met-een-ww-uitkering">Ziek met een WW-uitkering</a></li>
+          <li><a href="#zwanger-of-net-bevallen">Zwanger of net bevallen</a></li>
+          <li><a href="#orgaandonor">Orgaandonor</a></li>
+          <li><a href="#ziek-door-een-ongeluk">Ziek door een ongeluk</a></li>
+          <li><a href="#zelfstandige-of-zzp-er">Zelfstandige of zzp'er</a></li>
+        </ul>
+      </nav>
 
       <nav class="section-nav" aria-labelledby="sectie-nav">
         <h2 id="sectie-nav">Alles in Ik ben ziek gemeld</h2>
       <ul>
         <li><a href="../../ziek-gemeld/">Ik ben ziek gemeld: wat nu?</a></li>
         <li><a href="../../ziek-gemeld/tijdlijn-104-weken/">De 104 weken stap voor stap</a></li>
-        <li><a href="../../ziek-gemeld/gesprek-arbo-adviseur/">Het gesprek met de arbo-adviseur</a></li>
+        <li><a href="../../ziek-gemeld/gesprek-bedrijfsarts/">Het gesprek met de bedrijfsarts of arbodienst</a></li>
+        <li><a href="../../ziek-gemeld/wie-geeft-welk-advies/">Huisarts, specialist of bedrijfsarts: wie adviseert waarover?</a></li>
+        <li><a href="../../ziek-gemeld/vertellen/">Wel of niet vertellen wat je hebt?</a></li>
         <li><a href="../../ziek-gemeld/wat-mag-je-werkgever-weten/">Wat je werkgever wel en niet mag weten</a></li>
         <li><a href="../../ziek-gemeld/rechten-en-plichten/">Je rechten en plichten</a></li>
         <li><a href="../../ziek-gemeld/loon/">Loon en geld tijdens ziekte</a></li>
@@ -177,7 +218,8 @@
         <li><span>Bijzondere situaties</span></li>
       </ul>
       </nav>
-    </div></div>
+    </aside>
+    </div>
   </div>
 
 </main>
@@ -186,9 +228,12 @@
   <div class="wrap">
     <p class="disclaimer">Deze site geeft algemene informatie, geen persoonlijk medisch advies. Heb je klachten? Ga naar je huisarts.</p>
     <p>Deze site verkoopt niets en biedt geen diensten aan. Je kunt hier geen afspraak maken.</p>
+    <p class="tagline">Herstelwijzer: praktische informatie over ziekte, herstel en werk.</p>
     <ul class="foot-links">
       <li><a href="../../hulp-nodig/">Nu hulp nodig?</a></li>
+      <li><a href="../../taal/">Other languages</a></li>
       <li><a href="../../over-deze-site/">Over deze site</a></li>
+      <li><a href="../../verwijzen/">Voor professionals</a></li>
       <li><a href="../../disclaimer/">Disclaimer</a></li>
       <li><a href="../../privacy/">Privacy</a></li>
       <li><a href="../../toegankelijkheid/">Toegankelijkheid</a></li>

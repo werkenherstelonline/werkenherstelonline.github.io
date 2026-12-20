@@ -1,22 +1,21 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-root="../../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Niet eens met de bedrijfsarts of je werkgever: second opinion en deskundigenoordeel | Herstelwijzer</title>
-<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Niet eens met het advies. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste controle. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
-<meta name="description" content="Ben je het niet eens met de bedrijfsarts of met je werkgever? Over praten, een second opinion, een deskundigenoordeel bij UWV, een klacht en juridische hulp.">
+<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Niet eens met het advies. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste update. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
+<meta name="description" content="Ben je het niet eens met de bedrijfsarts of met je werkgever? Een keuzehulp: wanneer kies je een second opinion, een deskundigenoordeel bij UWV, een klacht of juridische hulp?">
 <meta name="theme-color" content="#eef3f1">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<!-- [DOMEIN] invullen zodra het domein bekend is -->
-<link rel="canonical" href="https://[DOMEIN]/regels-en-rechten/niet-eens/">
+<link rel="canonical" href="https://werkenherstel.online/regels-en-rechten/niet-eens/">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:site_name" content="Herstelwijzer">
 <meta property="og:title" content="Niet eens met het advies">
-<meta property="og:description" content="Ben je het niet eens met de bedrijfsarts of met je werkgever? Over praten, een second opinion, een deskundigenoordeel bij UWV, een klacht en juridische hulp.">
-<meta property="og:url" content="https://[DOMEIN]/regels-en-rechten/niet-eens/">
-<meta property="og:image" content="https://[DOMEIN]/assets/img/deelafbeelding.png">
+<meta property="og:description" content="Ben je het niet eens met de bedrijfsarts of met je werkgever? Een keuzehulp: wanneer kies je een second opinion, een deskundigenoordeel bij UWV, een klacht of juridische hulp?">
+<meta property="og:url" content="https://werkenherstel.online/regels-en-rechten/niet-eens/">
+<meta property="og:image" content="https://werkenherstel.online/assets/img/deelafbeelding.png">
 <link rel="preload" href="../../assets/fonts/source-sans-3.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="../../assets/css/site.css">
 <script type="application/ld+json">
@@ -28,24 +27,23 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://[DOMEIN]/"
+      "item": "https://werkenherstel.online/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Regels en rechten",
-      "item": "https://[DOMEIN]/regels-en-rechten/"
+      "item": "https://werkenherstel.online/regels-en-rechten/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Niet eens met het advies",
-      "item": "https://[DOMEIN]/regels-en-rechten/niet-eens/"
+      "item": "https://werkenherstel.online/regels-en-rechten/niet-eens/"
     }
   ]
 }
 </script>
-<!-- Bezoekersstatistieken zonder cookies (Cloudflare Web Analytics): code hier plakken zodra de site online staat -->
 </head>
 <body>
 
@@ -65,10 +63,30 @@
         <path d="M5 9h21l5 4.5-5 4.5H5z" fill="var(--pine)"/>
         <path d="M29 20H9l-5 4.5L9 29h20z" fill="var(--lake)"/>
       </svg>
-      Herstelwijzer
+      <span class="brand-text">Herstelwijzer<small>Praktische informatie over ziekte, herstel en werk</small></span>
     </a>
-    <a class="head-btn" href="../../#zoeken"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
+    <nav class="topnav" aria-label="Rubrieken">
+      <ul>
+        <li><a href="../../ziek-gemeld/">Ziek gemeld</a></li>
+        <li><a href="../../weer-aan-het-werk/">Weer aan het werk</a></li>
+        <li><a href="../../klachten/">Klachten A-Z</a></li>
+        <li><a href="../../regels-en-rechten/">Regels en rechten</a></li>
+        <li><a href="../../werkgevers/">Werkgevers</a></li>
+      </ul>
+    </nav>
+    <a class="head-btn" id="zoek-knop" href="../../#zoeken" aria-controls="kopzoek" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
     <button class="head-btn" type="button" id="menu-knop" aria-expanded="false" aria-controls="menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>Menu</button>
+  </div>
+  <div class="head-search" id="kopzoek" hidden>
+    <div class="wrap">
+      <form class="search-box" role="search" data-zoek>
+        <label class="visually-hidden" for="kopzoekwoord">Zoek op deze site</label>
+        <input type="search" id="kopzoekwoord" autocomplete="off" placeholder="Bijvoorbeeld: loon, rugpijn of spoor 2">
+        <button class="btn" type="submit">Zoek</button>
+      </form>
+      <p class="zoek-privacy">Zoeken gebeurt in je eigen browser. Je zoekwoorden worden niet verstuurd.</p>
+      <div aria-live="polite" class="zoek-uit"></div>
+    </div>
   </div>
   <nav class="menu" id="menu" aria-label="Hoofdmenu">
     <div class="wrap">
@@ -80,6 +98,9 @@
         <li><a href="../../regels-en-rechten/"><strong>Regels en rechten</strong><span>Poortwachter, privacy, UWV en de WIA</span></a></li>
         <li><a href="../../werkgevers/"><strong>Voor werkgevers</strong><span>Je rol en wat je wel en niet mag vragen</span></a></li>
         <li><a href="../../richtlijnen/"><strong>Richtlijnen</strong><span>Beroepsrichtlijnen in gewone taal</span></a></li>
+        <li><a href="../../gezond-werken/"><strong>Gezond werken</strong><span>Werkdruk, ongewenst gedrag en zorgverlof</span></a></li>
+        <li><a href="../../tools/"><strong>Tools</strong><span>Planner, rekenhulp, opbouwschema en meer</span></a></li>
+        <li><a href="../../uitleg/"><strong>Uitlegplaten</strong><span>Plaatjes om samen te bekijken</span></a></li>
         <li><a href="../../hulpmiddelen/"><strong>Hulpmiddelen</strong><span>Checklists en schema's om te printen</span></a></li>
         <li><a href="../../vragen/"><strong>Vragen en woordenlijst</strong><span>Korte antwoorden en moeilijke woorden</span></a></li>
       </ul>
@@ -97,64 +118,86 @@
         </ol>
       </nav>
       <h1>Niet eens met het advies</h1>
+      <div class="page-tools" id="paginatools" hidden></div>
       <div class="summary">
         <h2>In het kort</h2>
         <ul>
           <li>Begin met een gesprek. Veel onenigheid is daarmee op te lossen.</li>
           <li>Je kunt een second opinion vragen bij een andere bedrijfsarts, en een deskundigenoordeel bij UWV.</li>
-          <li>Een deskundigenoordeel kost € 100. Een second opinion betaalt je werkgever.</li>
+          <li>Twijfel over het advies van de bedrijfsarts: second opinion. Een vraag over werken of re-integratie: deskundigenoordeel bij UWV.</li>
         </ul>
       </div>
     </div>
   </div>
 
   <div class="band">
-    <div class="wrap"><div class="prose">
+    <div class="wrap page-grid">
+    <div class="prose">
 
-<h2>Stap 1: praat erover</h2>
-<p>Bespreek eerst met je werkgever, de casemanager of de arbo-adviseur waarom je het er niet mee eens bent. Leg uit wat je wel denkt dat kan. Vaak komen jullie er samen uit.</p>
+<h2 id="begin-met-een-gesprek">Begin met een gesprek</h2>
+<p>Bespreek een verschil van inzicht zo mogelijk eerst met de persoon om wie het gaat: je werkgever, de casemanager of de <a class="term" href="../../vragen/woordenlijst/#t-bedrijfsarts" data-uitleg="Geregistreerd medisch specialist in arbeid en gezondheid. Is eindverantwoordelijk voor de begeleiding en adviseert werknemer en werkgever.">bedrijfsarts</a>. Leg uit waarom je het er niet mee eens bent en wat je wel denkt dat kan. Vaak komen jullie er samen uit.</p>
 
-<h2>Stap 2: een second opinion</h2>
-<p>Ben je het niet eens met het advies van de bedrijfsarts? Dan mag je een second opinion vragen bij een andere bedrijfsarts. Die werkt niet bij dezelfde arbodienst.</p>
-<ul>
-  <li>Je vraagt de second opinion aan via je eigen bedrijfsarts.</li>
-  <li>In het contract tussen je werkgever en de arbodienst staat bij wie dat kan.</li>
-  <li>Je werkgever betaalt de kosten.</li>
-  <li>Daarna gaat je eigen bedrijfsarts weer verder met je begeleiding.</li>
-</ul>
+<h2 id="keuzehulp-welke-route-past-bij-jouw-vraag">Keuzehulp: welke route past bij jouw vraag?</h2>
+<p>Klik op de situatie die het best past.</p>
+<div class="faq">
+<details>
+  <summary>Ik twijfel aan het advies van de bedrijfsarts</summary>
+  <p>Vraag een <strong>second opinion</strong>: een tweede mening van een andere bedrijfsarts, van een andere <a class="term" href="../../vragen/woordenlijst/#t-arbodienst" data-uitleg="Organisatie met bedrijfsartsen en andere deskundigen die werkgevers helpt bij verzuim en gezond werken.">arbodienst</a>. Je vraagt die aan via je eigen bedrijfsarts. In het contract tussen je werkgever en de arbodienst staat bij wie dat kan. De kosten zijn meestal voor je werkgever. Daarna gaat je eigen bedrijfsarts verder met je begeleiding.</p>
+</details>
+<details>
+  <summary>We zijn het niet eens over of ik kan werken, over passend werk of over de re-integratie</summary>
+  <p>Vraag een <strong>deskundigenoordeel</strong> bij UWV. UWV geeft dan een onafhankelijk advies. Een second opinion is daarvoor geen voorwaarde. Je werkgever kan ook een <a class="term" href="../../vragen/woordenlijst/#t-deskundigenoordeel" data-uitleg="Onafhankelijk advies van UWV over arbeidsgeschiktheid, passend werk of re-integratie. Kost de werknemer € 100.">deskundigenoordeel</a> aanvragen. UWV heeft weinig capaciteit, dus houd rekening met een lange wachttijd.</p>
+</details>
+<details>
+  <summary>Ik krijg geen loon en wil naar de rechter</summary>
+  <p>Vraag eerst een deskundigenoordeel aan. Dat is meestal nodig voordat de rechter je zaak behandelt. Vraag daarnaast juridisch advies.</p>
+</details>
+<details>
+  <summary>Ik ben ontevreden over hoe ik ben behandeld</summary>
+  <p>Gebruik de <strong>klachtenregeling</strong> van de arbodienst of de bedrijfsarts. Gaat het om privacy? Dan kun je ook terecht bij de <a href="https://www.autoriteitpersoonsgegevens.nl">Autoriteit Persoonsgegevens</a>.</p>
+</details>
+<details>
+  <summary>Ik wil weten wat mijn rechten zijn</summary>
+  <p>Vraag juridisch advies. Het <a href="https://www.juridischloket.nl">Juridisch Loket</a> heeft gratis informatie en voorbeeldbrieven. Heb je een laag inkomen en weinig spaargeld, dan krijg je er ook gratis persoonlijk advies. Ben je lid van een vakbond, of heb je een rechtsbijstandsverzekering? Vraag daar hulp. In veel cao's staat ook een geschillenregeling.</p>
+</details>
+</div>
 
-<h2>Stap 3: een deskundigenoordeel bij UWV</h2>
-<p>UWV kan een onafhankelijk oordeel geven als jij en je werkgever het niet eens zijn. Bijvoorbeeld over:</p>
-<ul>
-  <li>of je kunt werken;</li>
-  <li>of het werk dat je werkgever aanbiedt passend is;</li>
-  <li>of jij of je werkgever genoeg doet aan je terugkeer naar werk.</li>
-</ul>
-<p>Een deskundigenoordeel kost € 100. Je werkgever kan het ook aanvragen. Je kunt zowel een second opinion als een deskundigenoordeel vragen.</p>
-
-<h2>Stap 4: de cao of een klacht</h2>
-<ul>
-  <li>In veel cao's staat een geschillenregeling.</li>
-  <li>Ben je ontevreden over hoe de bedrijfsarts of arbodienst met je omgaat? Gebruik de klachtenregeling van de arbodienst.</li>
-</ul>
-
-<h2>Stap 5: juridische hulp</h2>
-<ul>
-  <li>Het <a href="https://www.juridischloket.nl">Juridisch Loket</a> heeft gratis informatie en voorbeeldbrieven. Heb je een laag inkomen en weinig spaargeld, dan krijg je er ook gratis persoonlijk advies.</li>
-  <li>Ben je lid van een vakbond, of heb je een rechtsbijstandsverzekering? Vraag daar hulp.</li>
-  <li>Wil je naar de rechter omdat je geen loon krijgt? Dan moet je meestal eerst een deskundigenoordeel aanvragen.</li>
-</ul>
+<h2 id="second-opinion-en-deskundigenoordeel-naast-elkaar">Second opinion en deskundigenoordeel naast elkaar</h2>
+<table>
+  <thead><tr><th>Kenmerk</th><th>Second opinion</th><th>Deskundigenoordeel</th></tr></thead>
+  <tbody>
+    <tr><td>Wie voert het uit?</td><td data-label="Second opinion">Een andere bedrijfsarts</td><td data-label="Deskundigenoordeel">UWV</td></tr>
+    <tr><td>Wie vraagt het aan?</td><td data-label="Second opinion">De werknemer, via de eigen bedrijfsarts</td><td data-label="Deskundigenoordeel">De werknemer of de werkgever</td></tr>
+    <tr><td>Wanneer?</td><td data-label="Second opinion">Bij twijfel over het advies van de bedrijfsarts</td><td data-label="Deskundigenoordeel">Bij een concrete vraag over arbeidsgeschiktheid, passend werk of <a class="term" href="../../vragen/woordenlijst/#t-re-integratie" data-uitleg="Terugkeer naar werk na ziekte.">re-integratie</a></td></tr>
+    <tr><td>Kosten voor de werknemer</td><td data-label="Second opinion">Meestal geen: volgens de gewone regeling betaalt de werkgever</td><td data-label="Deskundigenoordeel">€ 100 per aanvraag</td></tr>
+    <tr><td>Kosten voor de werkgever</td><td data-label="Second opinion">Volgens de afspraken met de arbodienst</td><td data-label="Deskundigenoordeel">€ 400 per aanvraag. Gratis als het gaat om ontslag omdat de werknemer onvoldoende meewerkt aan re-integratie, of om ontslag bij veelvuldig ziekteverzuim.</td></tr>
+    <tr><td>Moet je het advies volgen?</td><td data-label="Second opinion">Nee</td><td data-label="Deskundigenoordeel">Nee, het is een advies</td></tr>
+  </tbody>
+</table>
+<p class="muted">Bedragen volgens UWV in december 2026. Kijk bij UWV of ze nog kloppen.</p>
 
       <div class="sources">
         <h3>Bronnen</h3>
         <ul>
           <li><a href="https://www.uwv.nl/nl/deskundigenoordeel">UWV: deskundigenoordeel</a></li>
+          <li><a href="https://www.uwv.nl/assets-kai/files/ebff3841-8e9c-4f28-919e-57a8f00d1ca8/bijlage-2-handreiking-deskundigenoordelen-uwv.pdf">UWV: handreiking deskundigenoordelen</a></li>
+          <li><a href="https://www.rijksoverheid.nl/themas/werk/werken-met-arbeidsbeperking/vraag-en-antwoord/arbeidsovereenkomst-en-cao/wat-als-mijn-werkgever-en-ik-het-niet-eens-zijn-over-mijn-ziekte-of-re-integratie">Rijksoverheid: wat als mijn werkgever en ik het niet eens zijn over mijn ziekte of re-integratie?</a></li>
           <li><a href="https://ondernemersplein.overheid.nl/wetten-en-regels/arbodienstverlening-regelen/">Ondernemersplein: arbodienstverlening regelen</a></li>
           <li><a href="https://www.rijksoverheid.nl/onderwerpen/ziekteverzuim-van-het-werk/regels-en-verplichtingen-bij-ziekte">Rijksoverheid: regels en verplichtingen bij ziekte</a></li>
           <li><a href="https://www.juridischloket.nl/werk-en-inkomen/ziekte-en-zwangerschap/loondoorbetaling-bij-ziekte/">Juridisch Loket: krijg ik loon als ik ziek ben?</a></li>
         </ul>
       </div>
-      <p class="checked">Laatst gecontroleerd: [MAAND JAAR]</p>
+      <p class="checked">Laatst bijgewerkt: december 2026</p>
+    </div>
+    <aside class="page-aside" aria-label="Navigatie bij deze pagina">
+      <nav class="page-toc" aria-labelledby="toc-kop">
+        <h2 id="toc-kop">Op deze pagina</h2>
+        <ul>
+          <li><a href="#begin-met-een-gesprek">Begin met een gesprek</a></li>
+          <li><a href="#keuzehulp-welke-route-past-bij-jouw-vraag">Keuzehulp: welke route past bij jouw vraag?</a></li>
+          <li><a href="#second-opinion-en-deskundigenoordeel-naast-elkaar">Second opinion en deskundigenoordeel naast elkaar</a></li>
+        </ul>
+      </nav>
 
       <nav class="section-nav" aria-labelledby="sectie-nav">
         <h2 id="sectie-nav">Alles in Regels en rechten</h2>
@@ -164,6 +207,7 @@
         <li><a href="../../regels-en-rechten/wie-doet-wat/">Wie doet wat?</a></li>
         <li><a href="../../regels-en-rechten/privacy/">Je medische gegevens en privacy</a></li>
         <li><span>Niet eens met het advies</span></li>
+        <li><a href="../../regels-en-rechten/voorbeeldbrieven/">Voorbeeldbrieven</a></li>
         <li><a href="../../regels-en-rechten/loonsanctie/">Loonsanctie en langer loon</a></li>
         <li><a href="../../regels-en-rechten/ziektewet/">Ziektewet en het vangnet</a></li>
         <li><a href="../../regels-en-rechten/wia/">Na 104 weken: de WIA</a></li>
@@ -173,7 +217,8 @@
         <li><a href="../../regels-en-rechten/ziek-door-werk/">Ziek door je werk</a></li>
       </ul>
       </nav>
-    </div></div>
+    </aside>
+    </div>
   </div>
 
 </main>
@@ -182,9 +227,12 @@
   <div class="wrap">
     <p class="disclaimer">Deze site geeft algemene informatie, geen persoonlijk medisch advies. Heb je klachten? Ga naar je huisarts.</p>
     <p>Deze site verkoopt niets en biedt geen diensten aan. Je kunt hier geen afspraak maken.</p>
+    <p class="tagline">Herstelwijzer: praktische informatie over ziekte, herstel en werk.</p>
     <ul class="foot-links">
       <li><a href="../../hulp-nodig/">Nu hulp nodig?</a></li>
+      <li><a href="../../taal/">Other languages</a></li>
       <li><a href="../../over-deze-site/">Over deze site</a></li>
+      <li><a href="../../verwijzen/">Voor professionals</a></li>
       <li><a href="../../disclaimer/">Disclaimer</a></li>
       <li><a href="../../privacy/">Privacy</a></li>
       <li><a href="../../toegankelijkheid/">Toegankelijkheid</a></li>

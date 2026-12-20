@@ -1,22 +1,21 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-root="../../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Re-integratie organiseren als werkgever: spoor 1, spoor 2 en het plan van aanpak | Herstelwijzer</title>
-<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Re-integratie organiseren. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste controle. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
+<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Re-integratie organiseren. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste update. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
 <meta name="description" content="Hoe organiseer je als werkgever de re-integratie van een zieke werknemer? Over casemanager, plan van aanpak, passend werk en spoor 2.">
 <meta name="theme-color" content="#eef3f1">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<!-- [DOMEIN] invullen zodra het domein bekend is -->
-<link rel="canonical" href="https://[DOMEIN]/werkgevers/re-integratie/">
+<link rel="canonical" href="https://werkenherstel.online/werkgevers/re-integratie/">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:site_name" content="Herstelwijzer">
 <meta property="og:title" content="Re-integratie organiseren">
 <meta property="og:description" content="Hoe organiseer je als werkgever de re-integratie van een zieke werknemer? Over casemanager, plan van aanpak, passend werk en spoor 2.">
-<meta property="og:url" content="https://[DOMEIN]/werkgevers/re-integratie/">
-<meta property="og:image" content="https://[DOMEIN]/assets/img/deelafbeelding.png">
+<meta property="og:url" content="https://werkenherstel.online/werkgevers/re-integratie/">
+<meta property="og:image" content="https://werkenherstel.online/assets/img/deelafbeelding.png">
 <link rel="preload" href="../../assets/fonts/source-sans-3.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="../../assets/css/site.css">
 <script type="application/ld+json">
@@ -28,24 +27,23 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://[DOMEIN]/"
+      "item": "https://werkenherstel.online/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Voor werkgevers",
-      "item": "https://[DOMEIN]/werkgevers/"
+      "item": "https://werkenherstel.online/werkgevers/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Re-integratie organiseren",
-      "item": "https://[DOMEIN]/werkgevers/re-integratie/"
+      "item": "https://werkenherstel.online/werkgevers/re-integratie/"
     }
   ]
 }
 </script>
-<!-- Bezoekersstatistieken zonder cookies (Cloudflare Web Analytics): code hier plakken zodra de site online staat -->
 </head>
 <body>
 
@@ -65,10 +63,30 @@
         <path d="M5 9h21l5 4.5-5 4.5H5z" fill="var(--pine)"/>
         <path d="M29 20H9l-5 4.5L9 29h20z" fill="var(--lake)"/>
       </svg>
-      Herstelwijzer
+      <span class="brand-text">Herstelwijzer<small>Praktische informatie over ziekte, herstel en werk</small></span>
     </a>
-    <a class="head-btn" href="../../#zoeken"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
+    <nav class="topnav" aria-label="Rubrieken">
+      <ul>
+        <li><a href="../../ziek-gemeld/">Ziek gemeld</a></li>
+        <li><a href="../../weer-aan-het-werk/">Weer aan het werk</a></li>
+        <li><a href="../../klachten/">Klachten A-Z</a></li>
+        <li><a href="../../regels-en-rechten/">Regels en rechten</a></li>
+        <li><a href="../../werkgevers/">Werkgevers</a></li>
+      </ul>
+    </nav>
+    <a class="head-btn" id="zoek-knop" href="../../#zoeken" aria-controls="kopzoek" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
     <button class="head-btn" type="button" id="menu-knop" aria-expanded="false" aria-controls="menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>Menu</button>
+  </div>
+  <div class="head-search" id="kopzoek" hidden>
+    <div class="wrap">
+      <form class="search-box" role="search" data-zoek>
+        <label class="visually-hidden" for="kopzoekwoord">Zoek op deze site</label>
+        <input type="search" id="kopzoekwoord" autocomplete="off" placeholder="Bijvoorbeeld: loon, rugpijn of spoor 2">
+        <button class="btn" type="submit">Zoek</button>
+      </form>
+      <p class="zoek-privacy">Zoeken gebeurt in je eigen browser. Je zoekwoorden worden niet verstuurd.</p>
+      <div aria-live="polite" class="zoek-uit"></div>
+    </div>
   </div>
   <nav class="menu" id="menu" aria-label="Hoofdmenu">
     <div class="wrap">
@@ -80,6 +98,9 @@
         <li><a href="../../regels-en-rechten/"><strong>Regels en rechten</strong><span>Poortwachter, privacy, UWV en de WIA</span></a></li>
         <li><a href="../../werkgevers/"><strong>Voor werkgevers</strong><span>Je rol en wat je wel en niet mag vragen</span></a></li>
         <li><a href="../../richtlijnen/"><strong>Richtlijnen</strong><span>Beroepsrichtlijnen in gewone taal</span></a></li>
+        <li><a href="../../gezond-werken/"><strong>Gezond werken</strong><span>Werkdruk, ongewenst gedrag en zorgverlof</span></a></li>
+        <li><a href="../../tools/"><strong>Tools</strong><span>Planner, rekenhulp, opbouwschema en meer</span></a></li>
+        <li><a href="../../uitleg/"><strong>Uitlegplaten</strong><span>Plaatjes om samen te bekijken</span></a></li>
         <li><a href="../../hulpmiddelen/"><strong>Hulpmiddelen</strong><span>Checklists en schema's om te printen</span></a></li>
         <li><a href="../../vragen/"><strong>Vragen en woordenlijst</strong><span>Korte antwoorden en moeilijke woorden</span></a></li>
       </ul>
@@ -97,53 +118,59 @@
         </ol>
       </nav>
       <h1>Re-integratie organiseren</h1>
+      <div class="page-tools" id="paginatools" hidden></div>
       <div class="summary">
         <h2>In het kort</h2>
         <ul>
           <li>Wijs een casemanager aan en maak samen met je werknemer een plan van aanpak.</li>
           <li>Zoek eerst passend werk in je eigen bedrijf (spoor 1).</li>
-          <li>Lukt dat niet? Begin uiterlijk na 1 jaar met re-integratie bij een andere werkgever (spoor 2).</li>
+          <li>Is duurzame terugkeer in je bedrijf waarschijnlijk niet haalbaar? Start dan spoor 2. Dat kan al in het eerste ziektejaar.</li>
         </ul>
       </div>
     </div>
   </div>
 
   <div class="band">
-    <div class="wrap"><div class="prose">
+    <div class="wrap page-grid">
+    <div class="prose">
 
-<h2>De stappen</h2>
+<h2 id="de-stappen">De stappen</h2>
 <ol>
-  <li><strong>Probleemanalyse</strong> door de bedrijfsarts, uiterlijk rond week 6.</li>
-  <li><strong>Plan van aanpak</strong> samen met je werknemer, uiterlijk in week 8. Wijs daarin een casemanager aan.</li>
+  <li><strong>Probleemanalyse</strong> door de <a class="term" href="../../vragen/woordenlijst/#t-bedrijfsarts" data-uitleg="Geregistreerd medisch specialist in arbeid en gezondheid. Is eindverantwoordelijk voor de begeleiding en adviseert werknemer en werkgever.">bedrijfsarts</a>, uiterlijk rond week 6.</li>
+  <li><strong>Plan van aanpak</strong> samen met je werknemer, uiterlijk in week 8. Wijs daarin een <a class="term" href="../../vragen/woordenlijst/#t-casemanager" data-uitleg="Je vaste contactpersoon die je re-integratie regelt en bewaakt.">casemanager</a> aan.</li>
   <li><strong>Regelmatig evalueren</strong> en het plan bijstellen.</li>
   <li><strong>Melding bij UWV</strong> in week 42.</li>
   <li><strong>Eerstejaarsevaluatie</strong> uiterlijk in week 52.</li>
 </ol>
 
-<h2>Spoor 1: in je eigen bedrijf</h2>
-<p>Kijk eerst of je werknemer het eigen werk weer kan doen, eventueel aangepast. Lukt dat niet? Zoek dan ander passend werk in je bedrijf. De bedrijfsarts helpt je daarbij.</p>
+<h2 id="spoor-1-in-je-eigen-bedrijf">Spoor 1: in je eigen bedrijf</h2>
+<p>Kijk eerst of je werknemer het eigen werk weer kan doen, eventueel aangepast. Lukt dat niet? Zoek dan ander <a class="term" href="../../vragen/woordenlijst/#t-passend-werk" data-uitleg="Werk dat past bij wat je nog kunt, ook als het ander werk is.">passend werk</a> in je bedrijf. De bedrijfsarts helpt je daarbij.</p>
 
-<h2>Spoor 2: bij een andere werkgever</h2>
+<h2 id="spoor-2-bij-een-andere-werkgever">Spoor 2: bij een andere werkgever</h2>
 <ul>
-  <li>Begin hier uiterlijk 1 jaar na de ziekmelding mee, als terugkeer in je eigen bedrijf niet (volledig) lukt.</li>
-  <li>Een arbeidsdeskundig onderzoek helpt om die keuze te maken.</li>
-  <li>Een re-integratiebureau kan helpen. Je werknemer kan ook via detachering bij een andere werkgever werken.</li>
-  <li>UWV raadt aan om niet te lang te wachten. Losse klusjes zijn geen blijvende terugkeer.</li>
+  <li>Beoordeel eerder dan na een jaar of structurele werkhervatting in je eigen organisatie haalbaar is. Houd rekening met de mogelijkheden die je werknemer nu en straks heeft.</li>
+  <li>Is duurzame terugkeer in je eigen organisatie waarschijnlijk niet haalbaar? Dan start je <a class="term" href="../../vragen/woordenlijst/#t-spoor-2" data-uitleg="Terugkeer naar werk bij een andere werkgever.">spoor 2</a>. Dat kan al in het eerste ziektejaar.</li>
+  <li>De <a class="term" href="../../vragen/woordenlijst/#t-eerstejaarsevaluatie" data-uitleg="Terugblik op het eerste ziektejaar, uiterlijk in week 52.">eerstejaarsevaluatie</a> is een belangrijk beslismoment. Is spoor 2 dan nodig? Start het traject in principe uiterlijk binnen 6 weken na de eerstejaarsevaluatie.</li>
+  <li>Soms kan spoor 2 voorlopig achterwege blijven, bijvoorbeeld als er binnen 3 maanden concreet uitzicht is op structurele terugkeer in je eigen organisatie.</li>
+  <li>Leg je overwegingen vast. Tijdens spoor 2 blijf je meestal ook kijken naar mogelijkheden in je eigen organisatie.</li>
+  <li>Een arbeidsdeskundig onderzoek helpt om de keuze te maken. Een <a class="term" href="../../vragen/woordenlijst/#t-re-integratiebureau" data-uitleg="Bureau dat helpt bij het vinden van werk, vaak bij spoor 2.">re-integratiebureau</a> kan helpen met oriënterende, activerende en sollicitatiegerichte activiteiten, afgestemd op wat je werknemer aankan.</li>
 </ul>
 
-<h2>Er komt mogelijk iets te veranderen</h2>
-<p>Er ligt een wetsvoorstel dat de regels in het tweede ziektejaar voor kleine werkgevers verandert. Wanneer dat ingaat, is nog niet bekend. <span class="check">[CHECK: stand wetsvoorstel]</span></p>
+<div class="note">
+  <p><strong>Wetsvoorstel, nog geen wet.</strong> Sinds april 2026 ligt er een wetsvoorstel bij de Tweede Kamer: werkgevers met maximaal 100 werknemers zouden zich dan onder voorwaarden vanaf het tweede ziektejaar alleen nog mogen richten op spoor 2, en de functie opnieuw invullen. De <a class="term" href="../../vragen/woordenlijst/#t-loondoorbetaling" data-uitleg="Je werkgever betaalt je loon door als je ziek bent, maximaal 2 jaar.">loondoorbetaling</a> van 104 weken blijft. Het voorstel is nog niet aangenomen (stand december 2026). Tot die tijd gelden de regels hierboven.</p>
+</div>
 
-<h2>Tips</h2>
+<h2 id="tips">Tips</h2>
 <ul>
   <li>Volg de adviezen van de bedrijfsarts op, of leg uit waarom niet.</li>
   <li>Leg alles vast: afspraken, evaluaties en wat je hebt gedaan.</li>
-  <li>Houd je werknemer betrokken. Re-integratie doe je samen.</li>
+  <li>Houd je werknemer betrokken. <a class="term" href="../../vragen/woordenlijst/#t-re-integratie" data-uitleg="Terugkeer naar werk na ziekte.">Re-integratie</a> doe je samen.</li>
 </ul>
 
       <div class="sources">
         <h3>Bronnen</h3>
         <ul>
+          <li><a href="https://uwv.nl/imagesdxa/werkwijzer-poortwachter_tcm94-458696.pdf">UWV: Werkwijzer Poortwachter</a></li>
           <li><a href="https://ondernemersplein.overheid.nl/personeel/arbo-en-gezondheid/re-integratie-bij-ziekte-en-arbeidsongeschiktheid/">Ondernemersplein: re-integratie bij ziekte en arbeidsongeschiktheid</a></li>
           <li><a href="https://www.uwv.nl/nl/ziek/re-integratie/spoor-1-2-andere-functie">UWV: re-integreren in een andere functie (spoor 1 en 2)</a></li>
           <li><a href="https://www.uwv.nl/nl/ervaringsverhalen/3-praktische-tips-wet-verbetering-poortwachter">UWV: 3 praktische tips Wet verbetering poortwachter</a></li>
@@ -152,7 +179,18 @@
           <li><a href="https://zoek.officielebekendmakingen.nl/dossier/kst-36926-3.pdf">Tweede Kamer: wetsvoorstel re-integratie tweede ziektejaar (36 926)</a></li>
         </ul>
       </div>
-      <p class="checked">Laatst gecontroleerd: [MAAND JAAR]</p>
+      <p class="checked">Laatst bijgewerkt: december 2026</p>
+    </div>
+    <aside class="page-aside" aria-label="Navigatie bij deze pagina">
+      <nav class="page-toc" aria-labelledby="toc-kop">
+        <h2 id="toc-kop">Op deze pagina</h2>
+        <ul>
+          <li><a href="#de-stappen">De stappen</a></li>
+          <li><a href="#spoor-1-in-je-eigen-bedrijf">Spoor 1: in je eigen bedrijf</a></li>
+          <li><a href="#spoor-2-bij-een-andere-werkgever">Spoor 2: bij een andere werkgever</a></li>
+          <li><a href="#tips">Tips</a></li>
+        </ul>
+      </nav>
 
       <nav class="section-nav" aria-labelledby="sectie-nav">
         <h2 id="sectie-nav">Alles voor werkgevers</h2>
@@ -161,6 +199,8 @@
         <li><a href="../../werkgevers/eerste-week/">De eerste week</a></li>
         <li><a href="../../werkgevers/wat-mag-je-vragen/">Wat je wel en niet mag vragen</a></li>
         <li><a href="../../werkgevers/verzuimgesprek/">Het verzuimgesprek</a></li>
+        <li><a href="../../werkgevers/verzuimprotocol/">Verzuimprotocol opstellen</a></li>
+        <li><a href="../../werkgevers/terugkeergesprek/">Het terugkeergesprek</a></li>
         <li><a href="../../werkgevers/contact-houden/">Contact houden</a></li>
         <li><span>Re-integratie organiseren</span></li>
         <li><a href="../../werkgevers/loonsanctie/">Loonsanctie voorkomen</a></li>
@@ -171,7 +211,8 @@
         <li><a href="../../werkgevers/na-104-weken/">Na 104 weken</a></li>
       </ul>
       </nav>
-    </div></div>
+    </aside>
+    </div>
   </div>
 
 </main>
@@ -180,9 +221,12 @@
   <div class="wrap">
     <p class="disclaimer">Deze site geeft algemene informatie, geen persoonlijk medisch advies. Heb je klachten? Ga naar je huisarts.</p>
     <p>Deze site verkoopt niets en biedt geen diensten aan. Je kunt hier geen afspraak maken.</p>
+    <p class="tagline">Herstelwijzer: praktische informatie over ziekte, herstel en werk.</p>
     <ul class="foot-links">
       <li><a href="../../hulp-nodig/">Nu hulp nodig?</a></li>
+      <li><a href="../../taal/">Other languages</a></li>
       <li><a href="../../over-deze-site/">Over deze site</a></li>
+      <li><a href="../../verwijzen/">Voor professionals</a></li>
       <li><a href="../../disclaimer/">Disclaimer</a></li>
       <li><a href="../../privacy/">Privacy</a></li>
       <li><a href="../../toegankelijkheid/">Toegankelijkheid</a></li>

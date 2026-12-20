@@ -1,22 +1,21 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-root="../../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Op vakantie als je ziek bent, of ziek op vakantie: hoe zit het? | Herstelwijzer</title>
-<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Ziek en op vakantie. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste controle. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
+<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Ziek en op vakantie. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste update. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
 <meta name="description" content="Mag je op vakantie als je ziek bent? Wat gebeurt er met je vakantiedagen? En wat doe je als je ziek wordt tijdens je vakantie?">
 <meta name="theme-color" content="#eef3f1">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<!-- [DOMEIN] invullen zodra het domein bekend is -->
-<link rel="canonical" href="https://[DOMEIN]/ziek-gemeld/vakantie/">
+<link rel="canonical" href="https://werkenherstel.online/ziek-gemeld/vakantie/">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:site_name" content="Herstelwijzer">
 <meta property="og:title" content="Ziek en op vakantie">
 <meta property="og:description" content="Mag je op vakantie als je ziek bent? Wat gebeurt er met je vakantiedagen? En wat doe je als je ziek wordt tijdens je vakantie?">
-<meta property="og:url" content="https://[DOMEIN]/ziek-gemeld/vakantie/">
-<meta property="og:image" content="https://[DOMEIN]/assets/img/deelafbeelding.png">
+<meta property="og:url" content="https://werkenherstel.online/ziek-gemeld/vakantie/">
+<meta property="og:image" content="https://werkenherstel.online/assets/img/deelafbeelding.png">
 <link rel="preload" href="../../assets/fonts/source-sans-3.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="../../assets/css/site.css">
 <script type="application/ld+json">
@@ -28,24 +27,23 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://[DOMEIN]/"
+      "item": "https://werkenherstel.online/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Ik ben ziek gemeld",
-      "item": "https://[DOMEIN]/ziek-gemeld/"
+      "item": "https://werkenherstel.online/ziek-gemeld/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Ziek en op vakantie",
-      "item": "https://[DOMEIN]/ziek-gemeld/vakantie/"
+      "item": "https://werkenherstel.online/ziek-gemeld/vakantie/"
     }
   ]
 }
 </script>
-<!-- Bezoekersstatistieken zonder cookies (Cloudflare Web Analytics): code hier plakken zodra de site online staat -->
 </head>
 <body>
 
@@ -65,10 +63,30 @@
         <path d="M5 9h21l5 4.5-5 4.5H5z" fill="var(--pine)"/>
         <path d="M29 20H9l-5 4.5L9 29h20z" fill="var(--lake)"/>
       </svg>
-      Herstelwijzer
+      <span class="brand-text">Herstelwijzer<small>Praktische informatie over ziekte, herstel en werk</small></span>
     </a>
-    <a class="head-btn" href="../../#zoeken"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
+    <nav class="topnav" aria-label="Rubrieken">
+      <ul>
+        <li><a href="../../ziek-gemeld/">Ziek gemeld</a></li>
+        <li><a href="../../weer-aan-het-werk/">Weer aan het werk</a></li>
+        <li><a href="../../klachten/">Klachten A-Z</a></li>
+        <li><a href="../../regels-en-rechten/">Regels en rechten</a></li>
+        <li><a href="../../werkgevers/">Werkgevers</a></li>
+      </ul>
+    </nav>
+    <a class="head-btn" id="zoek-knop" href="../../#zoeken" aria-controls="kopzoek" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
     <button class="head-btn" type="button" id="menu-knop" aria-expanded="false" aria-controls="menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>Menu</button>
+  </div>
+  <div class="head-search" id="kopzoek" hidden>
+    <div class="wrap">
+      <form class="search-box" role="search" data-zoek>
+        <label class="visually-hidden" for="kopzoekwoord">Zoek op deze site</label>
+        <input type="search" id="kopzoekwoord" autocomplete="off" placeholder="Bijvoorbeeld: loon, rugpijn of spoor 2">
+        <button class="btn" type="submit">Zoek</button>
+      </form>
+      <p class="zoek-privacy">Zoeken gebeurt in je eigen browser. Je zoekwoorden worden niet verstuurd.</p>
+      <div aria-live="polite" class="zoek-uit"></div>
+    </div>
   </div>
   <nav class="menu" id="menu" aria-label="Hoofdmenu">
     <div class="wrap">
@@ -80,6 +98,9 @@
         <li><a href="../../regels-en-rechten/"><strong>Regels en rechten</strong><span>Poortwachter, privacy, UWV en de WIA</span></a></li>
         <li><a href="../../werkgevers/"><strong>Voor werkgevers</strong><span>Je rol en wat je wel en niet mag vragen</span></a></li>
         <li><a href="../../richtlijnen/"><strong>Richtlijnen</strong><span>Beroepsrichtlijnen in gewone taal</span></a></li>
+        <li><a href="../../gezond-werken/"><strong>Gezond werken</strong><span>Werkdruk, ongewenst gedrag en zorgverlof</span></a></li>
+        <li><a href="../../tools/"><strong>Tools</strong><span>Planner, rekenhulp, opbouwschema en meer</span></a></li>
+        <li><a href="../../uitleg/"><strong>Uitlegplaten</strong><span>Plaatjes om samen te bekijken</span></a></li>
         <li><a href="../../hulpmiddelen/"><strong>Hulpmiddelen</strong><span>Checklists en schema's om te printen</span></a></li>
         <li><a href="../../vragen/"><strong>Vragen en woordenlijst</strong><span>Korte antwoorden en moeilijke woorden</span></a></li>
       </ul>
@@ -97,6 +118,7 @@
         </ol>
       </nav>
       <h1>Ziek en op vakantie</h1>
+      <div class="page-tools" id="paginatools" hidden></div>
       <div class="summary">
         <h2>In het kort</h2>
         <ul>
@@ -109,24 +131,25 @@
   </div>
 
   <div class="band">
-    <div class="wrap"><div class="prose">
+    <div class="wrap page-grid">
+    <div class="prose">
 
-<h2>Op vakantie terwijl je ziek bent</h2>
+<h2 id="op-vakantie-terwijl-je-ziek-bent">Op vakantie terwijl je ziek bent</h2>
 <ul>
   <li>Ook als je ziek bent, heb je recht op vakantie.</li>
-  <li>Vraag je werkgever wel eerst om toestemming. Je werkgever overlegt soms met de bedrijfsarts of de vakantie past bij je herstel.</li>
+  <li>Vraag je werkgever wel eerst om toestemming. Je werkgever overlegt soms met de <a class="term" href="../../vragen/woordenlijst/#t-bedrijfsarts" data-uitleg="Geregistreerd medisch specialist in arbeid en gezondheid. Is eindverantwoordelijk voor de begeleiding en adviseert werknemer en werkgever.">bedrijfsarts</a> of de vakantie past bij je herstel.</li>
   <li>Een vakantie kan goed zijn voor je herstel. Bespreek het daarom gewoon.</li>
 </ul>
 
-<h2>Je vakantiedagen</h2>
+<h2 id="je-vakantiedagen">Je vakantiedagen</h2>
 <ul>
   <li>Over de vakantiedagen die je opneemt, krijg je 100% van je loon. Ook als je op dat moment 70% krijgt.</li>
   <li>Je neemt vakantie op volgens je gewone contracturen. Ook als je door je herstel nu minder uren werkt.</li>
   <li>Tijdens je vakantie hoef je geen afspraken voor je terugkeer naar werk te doen.</li>
-  <li>Tijdens je ziekte bouw je gewoon vakantiedagen op. Voor extra dagen bovenop het wettelijke minimum kan je cao andere afspraken hebben. <span class="check">[CHECK]</span></li>
+  <li>Tijdens je ziekte bouw je gewoon vakantiedagen op. Voor extra dagen bovenop het wettelijke minimum kan je cao andere afspraken hebben, bijvoorbeeld over hoe lang ze geldig blijven.</li>
 </ul>
 
-<h2>Ziek worden tijdens je vakantie</h2>
+<h2 id="ziek-worden-tijdens-je-vakantie">Ziek worden tijdens je vakantie</h2>
 <ul>
   <li>Meld je meteen ziek bij je werkgever, ook als je in het buitenland bent. Neem daarom het telefoonnummer van je werk mee.</li>
   <li>Ga je in het buitenland naar een dokter? Vraag dan om een verklaring en bewaar die.</li>
@@ -134,7 +157,7 @@
   <li>Extra (bovenwettelijke) vakantiedagen mag je werkgever soms wel afschrijven. Bijvoorbeeld als dat schriftelijk is afgesproken.</li>
 </ul>
 
-<h2>Wat kun je zelf doen?</h2>
+<h2 id="wat-kun-je-zelf-doen">Wat kun je zelf doen?</h2>
 <ul>
   <li>Vraag op tijd toestemming, liefst schriftelijk.</li>
   <li>Spreek af wanneer je weer bereikbaar bent en wat er na je vakantie gebeurt.</li>
@@ -149,14 +172,27 @@
           <li><a href="https://www.cnv.nl/themas/verlof/ziek-tijdens-je-verlof/">CNV: ziek tijdens je verlof</a></li>
         </ul>
       </div>
-      <p class="checked">Laatst gecontroleerd: [MAAND JAAR]</p>
+      <p class="checked">Laatst bijgewerkt: december 2026</p>
+    </div>
+    <aside class="page-aside" aria-label="Navigatie bij deze pagina">
+      <nav class="page-toc" aria-labelledby="toc-kop">
+        <h2 id="toc-kop">Op deze pagina</h2>
+        <ul>
+          <li><a href="#op-vakantie-terwijl-je-ziek-bent">Op vakantie terwijl je ziek bent</a></li>
+          <li><a href="#je-vakantiedagen">Je vakantiedagen</a></li>
+          <li><a href="#ziek-worden-tijdens-je-vakantie">Ziek worden tijdens je vakantie</a></li>
+          <li><a href="#wat-kun-je-zelf-doen">Wat kun je zelf doen?</a></li>
+        </ul>
+      </nav>
 
       <nav class="section-nav" aria-labelledby="sectie-nav">
         <h2 id="sectie-nav">Alles in Ik ben ziek gemeld</h2>
       <ul>
         <li><a href="../../ziek-gemeld/">Ik ben ziek gemeld: wat nu?</a></li>
         <li><a href="../../ziek-gemeld/tijdlijn-104-weken/">De 104 weken stap voor stap</a></li>
-        <li><a href="../../ziek-gemeld/gesprek-arbo-adviseur/">Het gesprek met de arbo-adviseur</a></li>
+        <li><a href="../../ziek-gemeld/gesprek-bedrijfsarts/">Het gesprek met de bedrijfsarts of arbodienst</a></li>
+        <li><a href="../../ziek-gemeld/wie-geeft-welk-advies/">Huisarts, specialist of bedrijfsarts: wie adviseert waarover?</a></li>
+        <li><a href="../../ziek-gemeld/vertellen/">Wel of niet vertellen wat je hebt?</a></li>
         <li><a href="../../ziek-gemeld/wat-mag-je-werkgever-weten/">Wat je werkgever wel en niet mag weten</a></li>
         <li><a href="../../ziek-gemeld/rechten-en-plichten/">Je rechten en plichten</a></li>
         <li><a href="../../ziek-gemeld/loon/">Loon en geld tijdens ziekte</a></li>
@@ -166,7 +202,8 @@
         <li><a href="../../ziek-gemeld/bijzondere-situaties/">Bijzondere situaties</a></li>
       </ul>
       </nav>
-    </div></div>
+    </aside>
+    </div>
   </div>
 
 </main>
@@ -175,9 +212,12 @@
   <div class="wrap">
     <p class="disclaimer">Deze site geeft algemene informatie, geen persoonlijk medisch advies. Heb je klachten? Ga naar je huisarts.</p>
     <p>Deze site verkoopt niets en biedt geen diensten aan. Je kunt hier geen afspraak maken.</p>
+    <p class="tagline">Herstelwijzer: praktische informatie over ziekte, herstel en werk.</p>
     <ul class="foot-links">
       <li><a href="../../hulp-nodig/">Nu hulp nodig?</a></li>
+      <li><a href="../../taal/">Other languages</a></li>
       <li><a href="../../over-deze-site/">Over deze site</a></li>
+      <li><a href="../../verwijzen/">Voor professionals</a></li>
       <li><a href="../../disclaimer/">Disclaimer</a></li>
       <li><a href="../../privacy/">Privacy</a></li>
       <li><a href="../../toegankelijkheid/">Toegankelijkheid</a></li>

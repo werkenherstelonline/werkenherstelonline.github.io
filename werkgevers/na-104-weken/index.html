@@ -1,22 +1,21 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-root="../../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Na 2 jaar ziekte: WIA, ontslag en transitievergoeding voor werkgevers | Herstelwijzer</title>
-<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Na 104 weken. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste controle. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
+<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Na 104 weken. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste update. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
 <meta name="description" content="Wat gebeurt er na 104 weken ziekte voor jou als werkgever? Over de WIA-aanvraag, de toets van UWV, ontslag en de transitievergoeding.">
 <meta name="theme-color" content="#eef3f1">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<!-- [DOMEIN] invullen zodra het domein bekend is -->
-<link rel="canonical" href="https://[DOMEIN]/werkgevers/na-104-weken/">
+<link rel="canonical" href="https://werkenherstel.online/werkgevers/na-104-weken/">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:site_name" content="Herstelwijzer">
 <meta property="og:title" content="Na 104 weken">
 <meta property="og:description" content="Wat gebeurt er na 104 weken ziekte voor jou als werkgever? Over de WIA-aanvraag, de toets van UWV, ontslag en de transitievergoeding.">
-<meta property="og:url" content="https://[DOMEIN]/werkgevers/na-104-weken/">
-<meta property="og:image" content="https://[DOMEIN]/assets/img/deelafbeelding.png">
+<meta property="og:url" content="https://werkenherstel.online/werkgevers/na-104-weken/">
+<meta property="og:image" content="https://werkenherstel.online/assets/img/deelafbeelding.png">
 <link rel="preload" href="../../assets/fonts/source-sans-3.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="../../assets/css/site.css">
 <script type="application/ld+json">
@@ -28,24 +27,23 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://[DOMEIN]/"
+      "item": "https://werkenherstel.online/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Voor werkgevers",
-      "item": "https://[DOMEIN]/werkgevers/"
+      "item": "https://werkenherstel.online/werkgevers/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Na 104 weken",
-      "item": "https://[DOMEIN]/werkgevers/na-104-weken/"
+      "item": "https://werkenherstel.online/werkgevers/na-104-weken/"
     }
   ]
 }
 </script>
-<!-- Bezoekersstatistieken zonder cookies (Cloudflare Web Analytics): code hier plakken zodra de site online staat -->
 </head>
 <body>
 
@@ -65,10 +63,30 @@
         <path d="M5 9h21l5 4.5-5 4.5H5z" fill="var(--pine)"/>
         <path d="M29 20H9l-5 4.5L9 29h20z" fill="var(--lake)"/>
       </svg>
-      Herstelwijzer
+      <span class="brand-text">Herstelwijzer<small>Praktische informatie over ziekte, herstel en werk</small></span>
     </a>
-    <a class="head-btn" href="../../#zoeken"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
+    <nav class="topnav" aria-label="Rubrieken">
+      <ul>
+        <li><a href="../../ziek-gemeld/">Ziek gemeld</a></li>
+        <li><a href="../../weer-aan-het-werk/">Weer aan het werk</a></li>
+        <li><a href="../../klachten/">Klachten A-Z</a></li>
+        <li><a href="../../regels-en-rechten/">Regels en rechten</a></li>
+        <li><a href="../../werkgevers/">Werkgevers</a></li>
+      </ul>
+    </nav>
+    <a class="head-btn" id="zoek-knop" href="../../#zoeken" aria-controls="kopzoek" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
     <button class="head-btn" type="button" id="menu-knop" aria-expanded="false" aria-controls="menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>Menu</button>
+  </div>
+  <div class="head-search" id="kopzoek" hidden>
+    <div class="wrap">
+      <form class="search-box" role="search" data-zoek>
+        <label class="visually-hidden" for="kopzoekwoord">Zoek op deze site</label>
+        <input type="search" id="kopzoekwoord" autocomplete="off" placeholder="Bijvoorbeeld: loon, rugpijn of spoor 2">
+        <button class="btn" type="submit">Zoek</button>
+      </form>
+      <p class="zoek-privacy">Zoeken gebeurt in je eigen browser. Je zoekwoorden worden niet verstuurd.</p>
+      <div aria-live="polite" class="zoek-uit"></div>
+    </div>
   </div>
   <nav class="menu" id="menu" aria-label="Hoofdmenu">
     <div class="wrap">
@@ -80,6 +98,9 @@
         <li><a href="../../regels-en-rechten/"><strong>Regels en rechten</strong><span>Poortwachter, privacy, UWV en de WIA</span></a></li>
         <li><a href="../../werkgevers/"><strong>Voor werkgevers</strong><span>Je rol en wat je wel en niet mag vragen</span></a></li>
         <li><a href="../../richtlijnen/"><strong>Richtlijnen</strong><span>Beroepsrichtlijnen in gewone taal</span></a></li>
+        <li><a href="../../gezond-werken/"><strong>Gezond werken</strong><span>Werkdruk, ongewenst gedrag en zorgverlof</span></a></li>
+        <li><a href="../../tools/"><strong>Tools</strong><span>Planner, rekenhulp, opbouwschema en meer</span></a></li>
+        <li><a href="../../uitleg/"><strong>Uitlegplaten</strong><span>Plaatjes om samen te bekijken</span></a></li>
         <li><a href="../../hulpmiddelen/"><strong>Hulpmiddelen</strong><span>Checklists en schema's om te printen</span></a></li>
         <li><a href="../../vragen/"><strong>Vragen en woordenlijst</strong><span>Korte antwoorden en moeilijke woorden</span></a></li>
       </ul>
@@ -97,6 +118,7 @@
         </ol>
       </nav>
       <h1>Na 104 weken</h1>
+      <div class="page-tools" id="paginatools" hidden></div>
       <div class="summary">
         <h2>In het kort</h2>
         <ul>
@@ -109,22 +131,26 @@
   </div>
 
   <div class="band">
-    <div class="wrap"><div class="prose">
+    <div class="wrap page-grid">
+    <div class="prose">
 
-<h2>De WIA-aanvraag</h2>
-<p>In week 88 krijgt je werknemer een brief van UWV. Je werknemer vraagt de WIA uiterlijk in week 93 aan, met het re-integratieverslag. Jij zorgt voor dat verslag.</p>
+<h2 id="de-wia-aanvraag">De WIA-aanvraag</h2>
+<p>In week 88 krijgt je werknemer een brief van UWV. Je werknemer vraagt de WIA uiterlijk in week 93 aan, met het <a class="term" href="../../vragen/woordenlijst/#t-re-integratieverslag" data-uitleg="Alle documenten over je re-integratie samen. Nodig voor de WIA-aanvraag.">re-integratieverslag</a>. Jij zorgt voor dat verslag.</p>
 
-<h2>De toets van UWV</h2>
-<p>UWV kijkt of jullie genoeg hebben gedaan aan re-integratie. Zo niet, dan volgt een loonsanctie: tot een jaar langer loon betalen.</p>
+<h2 id="de-toets-van-uwv">De toets van UWV</h2>
+<p>UWV kijkt of jullie genoeg hebben gedaan aan re-integratie. Zijn de inspanningen onvoldoende zonder deugdelijke grond? Dan kan UWV de <a class="term" href="../../vragen/woordenlijst/#t-loondoorbetaling" data-uitleg="Je werkgever betaalt je loon door als je ziek bent, maximaal 2 jaar.">loondoorbetaling</a> met maximaal 52 weken verlengen: de loonsanctie.</p>
 
-<h2>Langer doorbetalen</h2>
-<p>Is je werknemer bijna hersteld? Dan kunnen jullie samen afspreken dat je langer loon betaalt. Je vraagt dan bij UWV uitstel van de WIA-aanvraag aan.</p>
+<h2 id="einde-van-de-loondoorbetaling">Einde van de loondoorbetaling</h2>
+<p>Na 104 weken ziekte stopt in de meeste gevallen je wettelijke verplichting om het loon door te betalen. Soms betaal je langer, bijvoorbeeld bij een <a class="term" href="../../vragen/woordenlijst/#t-loonsanctie" data-uitleg="Je werkgever moet tot 52 weken langer loon betalen, omdat er zonder goede reden te weinig aan re-integratie is gedaan.">loonsanctie</a> of als je samen met je werknemer verlenging hebt afgesproken. De arbeidsovereenkomst eindigt niet automatisch na 2 jaar ziekte.</p>
 
-<h2>Na de beslissing</h2>
+<h2 id="vrijwillig-langer-doorbetalen">Vrijwillig langer doorbetalen</h2>
+<p>Is je werknemer bijna hersteld? Dan kunnen jullie samen afspreken dat je langer loon betaalt. Jullie vragen dat samen aan bij UWV, uiterlijk 13 weken voor het einde van de 104 weken. De WIA-aanvraag schuift dan op.</p>
+
+<h2 id="na-de-beslissing">Na de beslissing</h2>
 <ul>
-  <li><strong>Minder dan 35% arbeidsongeschikt:</strong> je werknemer krijgt geen WIA. Kijk samen hoe je werknemer kan blijven werken, bijvoorbeeld in aangepast werk.</li>
-  <li><strong>Ontslag:</strong> na 2 jaar ziekte kun je bij UWV toestemming vragen om je werknemer te ontslaan. Ontslag in overleg kan ook.</li>
-  <li><strong>Transitievergoeding:</strong> bij ontslag na 2 jaar ziekte heeft je werknemer meestal recht op een transitievergoeding. Die kun je (deels) terugvragen bij UWV.</li>
+  <li><strong>Minder dan 35% arbeidsongeschikt:</strong> je werknemer krijgt geen WIA. Kijk samen hoe je werknemer kan blijven werken, bijvoorbeeld in aangepast werk. Leg vast wat het nieuwe, gewone werk is.</li>
+  <li><strong>Ontslag:</strong> na 2 jaar ziekte kun je bij UWV toestemming vragen om je werknemer te ontslaan. UWV kijkt dan onder meer of herstel binnen 26 weken te verwachten is, of je werknemer binnen 26 weken het eigen werk in aangepaste vorm of ander <a class="term" href="../../vragen/woordenlijst/#t-passend-werk" data-uitleg="Werk dat past bij wat je nog kunt, ook als het ander werk is.">passend werk</a> kan doen, en of herplaatsing mogelijk is. Ontslag in overleg kan ook.</li>
+  <li><strong>Transitievergoeding:</strong> bij ontslag na 2 jaar ziekte heeft je werknemer meestal recht op een <a class="term" href="../../vragen/woordenlijst/#t-transitievergoeding" data-uitleg="Vergoeding die je meestal krijgt als je werkgever je ontslaat.">transitievergoeding</a>. Die kun je (deels) terugvragen bij UWV.</li>
 </ul>
 
       <div class="sources">
@@ -132,12 +158,25 @@
         <ul>
           <li><a href="https://www.uwv.nl/nl/wia/wia-aanvragen">UWV: WIA aanvragen</a></li>
           <li><a href="https://www.uwv.nl/nl/ziek/loondoorbetaling/uitstel-wia-aanvraag">UWV: uitstel WIA-aanvraag</a></li>
+          <li><a href="https://www.rijksoverheid.nl/onderwerpen/ziekteverzuim-van-het-werk/inhoud/regels-en-verplichtingen-bij-ziekte">Rijksoverheid: regels en verplichtingen bij ziekte (verlenging loondoorbetaling)</a></li>
           <li><a href="https://www.rijksoverheid.nl/onderwerpen/wia/vraag-en-antwoord/wia-recht-op-uitkering">Rijksoverheid: welke WIA-uitkering krijg ik?</a></li>
           <li><a href="https://ondernemersplein.overheid.nl/personeel/ontslaan/contract-beeindigen-langdurig-zieke-werknemer/">Ondernemersplein: ontslag tijdens ziekte</a></li>
           <li><a href="https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/ontslag/mag-ik-worden-ontslagen-als-ik-ziek-of-arbeidsongeschikt-ben">Rijksoverheid: mag ik worden ontslagen als ik ziek of arbeidsongeschikt ben?</a></li>
         </ul>
       </div>
-      <p class="checked">Laatst gecontroleerd: [MAAND JAAR]</p>
+      <p class="checked">Laatst bijgewerkt: december 2026</p>
+    </div>
+    <aside class="page-aside" aria-label="Navigatie bij deze pagina">
+      <nav class="page-toc" aria-labelledby="toc-kop">
+        <h2 id="toc-kop">Op deze pagina</h2>
+        <ul>
+          <li><a href="#de-wia-aanvraag">De WIA-aanvraag</a></li>
+          <li><a href="#de-toets-van-uwv">De toets van UWV</a></li>
+          <li><a href="#einde-van-de-loondoorbetaling">Einde van de loondoorbetaling</a></li>
+          <li><a href="#vrijwillig-langer-doorbetalen">Vrijwillig langer doorbetalen</a></li>
+          <li><a href="#na-de-beslissing">Na de beslissing</a></li>
+        </ul>
+      </nav>
 
       <nav class="section-nav" aria-labelledby="sectie-nav">
         <h2 id="sectie-nav">Alles voor werkgevers</h2>
@@ -146,6 +185,8 @@
         <li><a href="../../werkgevers/eerste-week/">De eerste week</a></li>
         <li><a href="../../werkgevers/wat-mag-je-vragen/">Wat je wel en niet mag vragen</a></li>
         <li><a href="../../werkgevers/verzuimgesprek/">Het verzuimgesprek</a></li>
+        <li><a href="../../werkgevers/verzuimprotocol/">Verzuimprotocol opstellen</a></li>
+        <li><a href="../../werkgevers/terugkeergesprek/">Het terugkeergesprek</a></li>
         <li><a href="../../werkgevers/contact-houden/">Contact houden</a></li>
         <li><a href="../../werkgevers/re-integratie/">Re-integratie organiseren</a></li>
         <li><a href="../../werkgevers/loonsanctie/">Loonsanctie voorkomen</a></li>
@@ -156,7 +197,8 @@
         <li><span>Na 104 weken</span></li>
       </ul>
       </nav>
-    </div></div>
+    </aside>
+    </div>
   </div>
 
 </main>
@@ -165,9 +207,12 @@
   <div class="wrap">
     <p class="disclaimer">Deze site geeft algemene informatie, geen persoonlijk medisch advies. Heb je klachten? Ga naar je huisarts.</p>
     <p>Deze site verkoopt niets en biedt geen diensten aan. Je kunt hier geen afspraak maken.</p>
+    <p class="tagline">Herstelwijzer: praktische informatie over ziekte, herstel en werk.</p>
     <ul class="foot-links">
       <li><a href="../../hulp-nodig/">Nu hulp nodig?</a></li>
+      <li><a href="../../taal/">Other languages</a></li>
       <li><a href="../../over-deze-site/">Over deze site</a></li>
+      <li><a href="../../verwijzen/">Voor professionals</a></li>
       <li><a href="../../disclaimer/">Disclaimer</a></li>
       <li><a href="../../privacy/">Privacy</a></li>
       <li><a href="../../toegankelijkheid/">Toegankelijkheid</a></li>

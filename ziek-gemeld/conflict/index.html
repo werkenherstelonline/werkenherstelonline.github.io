@@ -1,22 +1,21 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-root="../../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ziek door een conflict op het werk: wat nu? | Herstelwijzer</title>
-<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Ziek door een conflict op het werk. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste controle. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
-<meta name="description" content="Een conflict met je leidinggevende of collega's kan veel stress geven. Ben je dan ziek? Wat doet de bedrijfsarts, wat is een time-out en waar vind je hulp?">
+<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Ziek door een conflict op het werk. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste update. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
+<meta name="description" content="Een conflict met je leidinggevende of collega's kan veel stress geven. Wat doet de bedrijfsarts, wat is een time-out, wat doe je bij pesten of intimidatie en waar vind je hulp?">
 <meta name="theme-color" content="#eef3f1">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<!-- [DOMEIN] invullen zodra het domein bekend is -->
-<link rel="canonical" href="https://[DOMEIN]/ziek-gemeld/conflict/">
+<link rel="canonical" href="https://werkenherstel.online/ziek-gemeld/conflict/">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:site_name" content="Herstelwijzer">
 <meta property="og:title" content="Ziek door een conflict op het werk">
-<meta property="og:description" content="Een conflict met je leidinggevende of collega's kan veel stress geven. Ben je dan ziek? Wat doet de bedrijfsarts, wat is een time-out en waar vind je hulp?">
-<meta property="og:url" content="https://[DOMEIN]/ziek-gemeld/conflict/">
-<meta property="og:image" content="https://[DOMEIN]/assets/img/deelafbeelding.png">
+<meta property="og:description" content="Een conflict met je leidinggevende of collega's kan veel stress geven. Wat doet de bedrijfsarts, wat is een time-out, wat doe je bij pesten of intimidatie en waar vind je hulp?">
+<meta property="og:url" content="https://werkenherstel.online/ziek-gemeld/conflict/">
+<meta property="og:image" content="https://werkenherstel.online/assets/img/deelafbeelding.png">
 <link rel="preload" href="../../assets/fonts/source-sans-3.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="../../assets/css/site.css">
 <script type="application/ld+json">
@@ -28,24 +27,23 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://[DOMEIN]/"
+      "item": "https://werkenherstel.online/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Ik ben ziek gemeld",
-      "item": "https://[DOMEIN]/ziek-gemeld/"
+      "item": "https://werkenherstel.online/ziek-gemeld/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Ziek door een conflict op het werk",
-      "item": "https://[DOMEIN]/ziek-gemeld/conflict/"
+      "item": "https://werkenherstel.online/ziek-gemeld/conflict/"
     }
   ]
 }
 </script>
-<!-- Bezoekersstatistieken zonder cookies (Cloudflare Web Analytics): code hier plakken zodra de site online staat -->
 </head>
 <body>
 
@@ -65,10 +63,30 @@
         <path d="M5 9h21l5 4.5-5 4.5H5z" fill="var(--pine)"/>
         <path d="M29 20H9l-5 4.5L9 29h20z" fill="var(--lake)"/>
       </svg>
-      Herstelwijzer
+      <span class="brand-text">Herstelwijzer<small>Praktische informatie over ziekte, herstel en werk</small></span>
     </a>
-    <a class="head-btn" href="../../#zoeken"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
+    <nav class="topnav" aria-label="Rubrieken">
+      <ul>
+        <li><a href="../../ziek-gemeld/">Ziek gemeld</a></li>
+        <li><a href="../../weer-aan-het-werk/">Weer aan het werk</a></li>
+        <li><a href="../../klachten/">Klachten A-Z</a></li>
+        <li><a href="../../regels-en-rechten/">Regels en rechten</a></li>
+        <li><a href="../../werkgevers/">Werkgevers</a></li>
+      </ul>
+    </nav>
+    <a class="head-btn" id="zoek-knop" href="../../#zoeken" aria-controls="kopzoek" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
     <button class="head-btn" type="button" id="menu-knop" aria-expanded="false" aria-controls="menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>Menu</button>
+  </div>
+  <div class="head-search" id="kopzoek" hidden>
+    <div class="wrap">
+      <form class="search-box" role="search" data-zoek>
+        <label class="visually-hidden" for="kopzoekwoord">Zoek op deze site</label>
+        <input type="search" id="kopzoekwoord" autocomplete="off" placeholder="Bijvoorbeeld: loon, rugpijn of spoor 2">
+        <button class="btn" type="submit">Zoek</button>
+      </form>
+      <p class="zoek-privacy">Zoeken gebeurt in je eigen browser. Je zoekwoorden worden niet verstuurd.</p>
+      <div aria-live="polite" class="zoek-uit"></div>
+    </div>
   </div>
   <nav class="menu" id="menu" aria-label="Hoofdmenu">
     <div class="wrap">
@@ -80,6 +98,9 @@
         <li><a href="../../regels-en-rechten/"><strong>Regels en rechten</strong><span>Poortwachter, privacy, UWV en de WIA</span></a></li>
         <li><a href="../../werkgevers/"><strong>Voor werkgevers</strong><span>Je rol en wat je wel en niet mag vragen</span></a></li>
         <li><a href="../../richtlijnen/"><strong>Richtlijnen</strong><span>Beroepsrichtlijnen in gewone taal</span></a></li>
+        <li><a href="../../gezond-werken/"><strong>Gezond werken</strong><span>Werkdruk, ongewenst gedrag en zorgverlof</span></a></li>
+        <li><a href="../../tools/"><strong>Tools</strong><span>Planner, rekenhulp, opbouwschema en meer</span></a></li>
+        <li><a href="../../uitleg/"><strong>Uitlegplaten</strong><span>Plaatjes om samen te bekijken</span></a></li>
         <li><a href="../../hulpmiddelen/"><strong>Hulpmiddelen</strong><span>Checklists en schema's om te printen</span></a></li>
         <li><a href="../../vragen/"><strong>Vragen en woordenlijst</strong><span>Korte antwoorden en moeilijke woorden</span></a></li>
       </ul>
@@ -97,10 +118,11 @@
         </ol>
       </nav>
       <h1>Ziek door een conflict op het werk</h1>
+      <div class="page-tools" id="paginatools" hidden></div>
       <div class="summary">
         <h2>In het kort</h2>
         <ul>
-          <li>Een conflict op het werk is niet altijd hetzelfde als ziek zijn. De bedrijfsarts beoordeelt dat.</li>
+          <li>Een arbeidsconflict en ziekte zijn twee verschillende vragen, die wel tegelijk kunnen spelen.</li>
           <li>Vaak helpt het om even afstand te nemen en daarna in gesprek te gaan, soms met een bemiddelaar.</li>
           <li>Heb je wel klachten, zoals slecht slapen of veel spanning? Dan krijg je ook hulp voor je gezondheid.</li>
         </ul>
@@ -109,43 +131,57 @@
   </div>
 
   <div class="band">
-    <div class="wrap"><div class="prose">
+    <div class="wrap page-grid">
+    <div class="prose">
 
-<h2>Conflict of ziekte?</h2>
-<p>Een conflict met je leidinggevende of collega's kan veel spanning geven. Soms word je daar ziek van. Soms ben je niet ziek, maar is het werk door het conflict wel heel moeilijk geworden. Dat is een groot verschil, ook voor je loon en voor wat er daarna gebeurt.</p>
-<p>Je werkgever bepaalt niet of je ziek bent. Dat doet de bedrijfsarts. Bedrijfsartsen gebruiken daarvoor een richtlijn van hun beroepsvereniging (NVAB) en de werkwijzer van STECR.</p>
-
-<h2>Wat doet de bedrijfsarts?</h2>
+<h2 id="twee-vragen-die-tegelijk-kunnen-spelen">Twee vragen die tegelijk kunnen spelen</h2>
+<p>Een conflict met je leidinggevende of collega's kan veel spanning geven. Dan spelen vaak twee verschillende vragen:</p>
 <ul>
-  <li>De bedrijfsarts kijkt of je klachten hebt waardoor je echt niet kunt werken.</li>
-  <li>Ben je niet ziek? Dan adviseert de bedrijfsarts hoe jij en je werkgever het conflict kunnen oplossen.</li>
-  <li>Ben je wel ziek? Dan krijg je hulp voor je klachten, en is er ook aandacht voor het conflict.</li>
+  <li><strong>Ben je door ziekte niet in staat om te werken?</strong> Dat is een medische vraag. Die beoordeelt de <a class="term" href="../../vragen/woordenlijst/#t-bedrijfsarts" data-uitleg="Geregistreerd medisch specialist in arbeid en gezondheid. Is eindverantwoordelijk voor de begeleiding en adviseert werknemer en werkgever.">bedrijfsarts</a>, niet je werkgever.</li>
+  <li><strong>Hoe lossen jullie het conflict op?</strong> Dat is een vraag over de werkrelatie. Daar zijn jij en je werkgever samen verantwoordelijk voor.</li>
+</ul>
+<p>Die twee vragen kunnen tegelijk spelen. Je kunt klachten hebben door het conflict, en het conflict moet ook worden opgelost. Bedrijfsartsen gebruiken hiervoor de <a class="term" href="../../vragen/woordenlijst/#t-richtlijn" data-uitleg="Advies voor artsen over de beste aanpak.">richtlijn</a> Conflicten in de werksituatie van hun beroepsvereniging (NVAB).</p>
+
+<h2 id="wat-doet-de-bedrijfsarts">Wat doet de bedrijfsarts?</h2>
+<ul>
+  <li>De bedrijfsarts kijkt of je klachten hebt waardoor je (een deel van) je werk niet kunt doen.</li>
+  <li>De bedrijfsarts adviseert jou en je werkgever hoe jullie het gesprek weer op gang krijgen. Bijvoorbeeld met een gesprek onder leiding van een neutrale persoon, of met bemiddeling.</li>
+  <li>Soms adviseert de bedrijfsarts een korte <strong>time-out</strong>: een paar weken afstand, om tot rust te komen en daarna het gesprek aan te gaan. Een <a class="term" href="../../vragen/woordenlijst/#t-time-out" data-uitleg="Korte periode van afstand bij een conflict. Geen ziekteverlof.">time-out</a> is geen ziekteverlof. Je werkgever beslist of je in die tijd vrij krijgt.</li>
+  <li>Ben je wel ziek? Dan krijg je hulp voor je klachten, en blijft er ook aandacht voor het conflict.</li>
 </ul>
 
-<h2>Een time-out</h2>
-<p>Soms adviseert de bedrijfsarts een korte <strong>time-out</strong>: even afstand nemen. Vaak is dat ongeveer twee weken. <span class="check">[CHECK]</span> Een time-out is geen ziekteverlof. Het is tijd om tot rust te komen en daarna het gesprek aan te gaan. Je werkgever beslist of je in die tijd vrij krijgt.</p>
-
-<h2>Samen een oplossing zoeken</h2>
+<h2 id="samen-een-oplossing-zoeken">Samen een oplossing zoeken</h2>
 <ul>
-  <li><strong>Een gesprek.</strong> Vaak eerst met je leidinggevende. Soms met iemand erbij, zoals iemand van HR of de bedrijfsarts.</li>
-  <li><strong>Bemiddeling (mediation).</strong> Een neutrale bemiddelaar helpt jullie om samen tot een oplossing te komen.</li>
-  <li><strong>Een vertrouwenspersoon.</strong> Bij veel werkgevers is er een vertrouwenspersoon. Daar kun je vertrouwelijk je verhaal kwijt.</li>
+  <li><strong>Een gesprek.</strong> Vaak eerst met je leidinggevende. Soms met iemand erbij, zoals iemand van HR.</li>
+  <li><strong>Bemiddeling (mediation).</strong> Een neutrale bemiddelaar helpt jullie om samen tot een oplossing te komen. Meedoen is vrijwillig.</li>
+  <li><strong>Afspraken vastleggen.</strong> Spreek af wat jullie gaan doen en wanneer jullie het bespreken.</li>
 </ul>
 
-<h2>Wat kun je zelf doen?</h2>
+<h2 id="als-het-op-je-werk-niet-veilig-voelt">Als het op je werk niet veilig voelt</h2>
+<p>Soms gaat het niet om een meningsverschil, maar om pesten, intimidatie, discriminatie, seksuele intimidatie of ander grensoverschrijdend gedrag. Dan voelt een gesprek met je leidinggevende misschien niet veilig. Je kunt dan ook terecht bij:</p>
+<ul>
+  <li><strong>de vertrouwenspersoon</strong> van je werk. Die luistert vertrouwelijk, legt je mogelijkheden uit en helpt je bij de volgende stap. De <a class="term" href="../../vragen/woordenlijst/#t-vertrouwenspersoon" data-uitleg="Iemand bij wie je vertrouwelijk je verhaal kwijt kunt, bijvoorbeeld over een conflict.">vertrouwenspersoon</a> doet geen onderzoek en neemt geen beslissingen;</li>
+  <li>een <strong>hogere leidinggevende</strong> of <strong>HR</strong>;</li>
+  <li>de <strong>klachtencommissie</strong> van je werkgever, als die er is;</li>
+  <li>de <strong>bedrijfsarts</strong>, ook zonder ziekmelding, als je klachten krijgt;</li>
+  <li>de <strong>ondernemingsraad</strong>, je <strong>vakbond</strong> of het <a href="https://www.juridischloket.nl">Juridisch Loket</a>.</li>
+</ul>
+<p>Je werkgever moet zorgen voor een veilige werkplek. <a href="../../gezond-werken/ongewenst-gedrag/">Lees meer over ongewenst gedrag op het werk</a>.</p>
+
+<h2 id="wat-kun-je-zelf-doen">Wat kun je zelf doen?</h2>
 <ul>
   <li>Schrijf op wat er is gebeurd, met data. Houd het bij de feiten.</li>
   <li>Blijf beleefd in je contact, ook als het moeilijk is.</li>
   <li>Praat erover met iemand die je vertrouwt.</li>
-  <li>Slaap je slecht, pieker je veel of heb je andere klachten? Ga naar je huisarts.</li>
+  <li>Slaap je slecht, pieker je veel of heb je andere klachten? Ga naar je <a class="term" href="../../vragen/woordenlijst/#t-huisarts" data-uitleg="Je eigen dokter. Er voor je behandeling.">huisarts</a>.</li>
 </ul>
 
-<h2>Waar vind je hulp?</h2>
+<h2 id="waar-vind-je-hulp">Waar vind je hulp?</h2>
 <ul>
   <li>Je huisarts, als je klachten hebt.</li>
   <li>De vertrouwenspersoon of de ondernemingsraad van je werk.</li>
   <li>Het <a href="https://www.juridischloket.nl">Juridisch Loket</a>, je vakbond of je rechtsbijstandsverzekering, voor juridisch advies.</li>
-  <li>UWV, voor een deskundigenoordeel als jij en je werkgever het niet eens zijn over of je ziek bent.</li>
+  <li>UWV, voor een <a class="term" href="../../vragen/woordenlijst/#t-deskundigenoordeel" data-uitleg="Onafhankelijk advies van UWV over arbeidsgeschiktheid, passend werk of re-integratie. Kost de werknemer € 100.">deskundigenoordeel</a> als jij en je werkgever het niet eens zijn over of je kunt werken.</li>
 </ul>
 
       <div class="sources">
@@ -156,14 +192,29 @@
           <li><a href="https://www.uwv.nl/nl/deskundigenoordeel">UWV: deskundigenoordeel</a></li>
         </ul>
       </div>
-      <p class="checked">Laatst gecontroleerd: [MAAND JAAR]</p>
+      <p class="checked">Laatst bijgewerkt: december 2026</p>
+    </div>
+    <aside class="page-aside" aria-label="Navigatie bij deze pagina">
+      <nav class="page-toc" aria-labelledby="toc-kop">
+        <h2 id="toc-kop">Op deze pagina</h2>
+        <ul>
+          <li><a href="#twee-vragen-die-tegelijk-kunnen-spelen">Twee vragen die tegelijk kunnen spelen</a></li>
+          <li><a href="#wat-doet-de-bedrijfsarts">Wat doet de bedrijfsarts?</a></li>
+          <li><a href="#samen-een-oplossing-zoeken">Samen een oplossing zoeken</a></li>
+          <li><a href="#als-het-op-je-werk-niet-veilig-voelt">Als het op je werk niet veilig voelt</a></li>
+          <li><a href="#wat-kun-je-zelf-doen">Wat kun je zelf doen?</a></li>
+          <li><a href="#waar-vind-je-hulp">Waar vind je hulp?</a></li>
+        </ul>
+      </nav>
 
       <nav class="section-nav" aria-labelledby="sectie-nav">
         <h2 id="sectie-nav">Alles in Ik ben ziek gemeld</h2>
       <ul>
         <li><a href="../../ziek-gemeld/">Ik ben ziek gemeld: wat nu?</a></li>
         <li><a href="../../ziek-gemeld/tijdlijn-104-weken/">De 104 weken stap voor stap</a></li>
-        <li><a href="../../ziek-gemeld/gesprek-arbo-adviseur/">Het gesprek met de arbo-adviseur</a></li>
+        <li><a href="../../ziek-gemeld/gesprek-bedrijfsarts/">Het gesprek met de bedrijfsarts of arbodienst</a></li>
+        <li><a href="../../ziek-gemeld/wie-geeft-welk-advies/">Huisarts, specialist of bedrijfsarts: wie adviseert waarover?</a></li>
+        <li><a href="../../ziek-gemeld/vertellen/">Wel of niet vertellen wat je hebt?</a></li>
         <li><a href="../../ziek-gemeld/wat-mag-je-werkgever-weten/">Wat je werkgever wel en niet mag weten</a></li>
         <li><a href="../../ziek-gemeld/rechten-en-plichten/">Je rechten en plichten</a></li>
         <li><a href="../../ziek-gemeld/loon/">Loon en geld tijdens ziekte</a></li>
@@ -173,7 +224,8 @@
         <li><a href="../../ziek-gemeld/bijzondere-situaties/">Bijzondere situaties</a></li>
       </ul>
       </nav>
-    </div></div>
+    </aside>
+    </div>
   </div>
 
 </main>
@@ -182,9 +234,12 @@
   <div class="wrap">
     <p class="disclaimer">Deze site geeft algemene informatie, geen persoonlijk medisch advies. Heb je klachten? Ga naar je huisarts.</p>
     <p>Deze site verkoopt niets en biedt geen diensten aan. Je kunt hier geen afspraak maken.</p>
+    <p class="tagline">Herstelwijzer: praktische informatie over ziekte, herstel en werk.</p>
     <ul class="foot-links">
       <li><a href="../../hulp-nodig/">Nu hulp nodig?</a></li>
+      <li><a href="../../taal/">Other languages</a></li>
       <li><a href="../../over-deze-site/">Over deze site</a></li>
+      <li><a href="../../verwijzen/">Voor professionals</a></li>
       <li><a href="../../disclaimer/">Disclaimer</a></li>
       <li><a href="../../privacy/">Privacy</a></li>
       <li><a href="../../toegankelijkheid/">Toegankelijkheid</a></li>

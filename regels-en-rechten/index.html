@@ -1,22 +1,21 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-root="../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wet verbetering poortwachter in gewone taal | Herstelwijzer</title>
-<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: De Wet verbetering poortwachter. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste controle. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
+<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: De Wet verbetering poortwachter. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste update. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
 <meta name="description" content="Wat regelt de Wet verbetering poortwachter, voor wie geldt hij en wat betekent hij voor jou als werknemer? Uitleg in gewone taal.">
 <meta name="theme-color" content="#eef3f1">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<!-- [DOMEIN] invullen zodra het domein bekend is -->
-<link rel="canonical" href="https://[DOMEIN]/regels-en-rechten/">
+<link rel="canonical" href="https://werkenherstel.online/regels-en-rechten/">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:site_name" content="Herstelwijzer">
 <meta property="og:title" content="De Wet verbetering poortwachter">
 <meta property="og:description" content="Wat regelt de Wet verbetering poortwachter, voor wie geldt hij en wat betekent hij voor jou als werknemer? Uitleg in gewone taal.">
-<meta property="og:url" content="https://[DOMEIN]/regels-en-rechten/">
-<meta property="og:image" content="https://[DOMEIN]/assets/img/deelafbeelding.png">
+<meta property="og:url" content="https://werkenherstel.online/regels-en-rechten/">
+<meta property="og:image" content="https://werkenherstel.online/assets/img/deelafbeelding.png">
 <link rel="preload" href="../assets/fonts/source-sans-3.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="../assets/css/site.css">
 <script type="application/ld+json">
@@ -28,18 +27,17 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://[DOMEIN]/"
+      "item": "https://werkenherstel.online/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "De Wet verbetering poortwachter",
-      "item": "https://[DOMEIN]/regels-en-rechten/"
+      "item": "https://werkenherstel.online/regels-en-rechten/"
     }
   ]
 }
 </script>
-<!-- Bezoekersstatistieken zonder cookies (Cloudflare Web Analytics): code hier plakken zodra de site online staat -->
 </head>
 <body>
 
@@ -59,10 +57,30 @@
         <path d="M5 9h21l5 4.5-5 4.5H5z" fill="var(--pine)"/>
         <path d="M29 20H9l-5 4.5L9 29h20z" fill="var(--lake)"/>
       </svg>
-      Herstelwijzer
+      <span class="brand-text">Herstelwijzer<small>Praktische informatie over ziekte, herstel en werk</small></span>
     </a>
-    <a class="head-btn" href="../#zoeken"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
+    <nav class="topnav" aria-label="Rubrieken">
+      <ul>
+        <li><a href="../ziek-gemeld/">Ziek gemeld</a></li>
+        <li><a href="../weer-aan-het-werk/">Weer aan het werk</a></li>
+        <li><a href="../klachten/">Klachten A-Z</a></li>
+        <li><a href="../regels-en-rechten/">Regels en rechten</a></li>
+        <li><a href="../werkgevers/">Werkgevers</a></li>
+      </ul>
+    </nav>
+    <a class="head-btn" id="zoek-knop" href="../#zoeken" aria-controls="kopzoek" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
     <button class="head-btn" type="button" id="menu-knop" aria-expanded="false" aria-controls="menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>Menu</button>
+  </div>
+  <div class="head-search" id="kopzoek" hidden>
+    <div class="wrap">
+      <form class="search-box" role="search" data-zoek>
+        <label class="visually-hidden" for="kopzoekwoord">Zoek op deze site</label>
+        <input type="search" id="kopzoekwoord" autocomplete="off" placeholder="Bijvoorbeeld: loon, rugpijn of spoor 2">
+        <button class="btn" type="submit">Zoek</button>
+      </form>
+      <p class="zoek-privacy">Zoeken gebeurt in je eigen browser. Je zoekwoorden worden niet verstuurd.</p>
+      <div aria-live="polite" class="zoek-uit"></div>
+    </div>
   </div>
   <nav class="menu" id="menu" aria-label="Hoofdmenu">
     <div class="wrap">
@@ -74,6 +92,9 @@
         <li><a href="../regels-en-rechten/"><strong>Regels en rechten</strong><span>Poortwachter, privacy, UWV en de WIA</span></a></li>
         <li><a href="../werkgevers/"><strong>Voor werkgevers</strong><span>Je rol en wat je wel en niet mag vragen</span></a></li>
         <li><a href="../richtlijnen/"><strong>Richtlijnen</strong><span>Beroepsrichtlijnen in gewone taal</span></a></li>
+        <li><a href="../gezond-werken/"><strong>Gezond werken</strong><span>Werkdruk, ongewenst gedrag en zorgverlof</span></a></li>
+        <li><a href="../tools/"><strong>Tools</strong><span>Planner, rekenhulp, opbouwschema en meer</span></a></li>
+        <li><a href="../uitleg/"><strong>Uitlegplaten</strong><span>Plaatjes om samen te bekijken</span></a></li>
         <li><a href="../hulpmiddelen/"><strong>Hulpmiddelen</strong><span>Checklists en schema's om te printen</span></a></li>
         <li><a href="../vragen/"><strong>Vragen en woordenlijst</strong><span>Korte antwoorden en moeilijke woorden</span></a></li>
       </ul>
@@ -91,6 +112,7 @@
         </ol>
       </nav>
       <h1>De Wet verbetering poortwachter</h1>
+      <div class="page-tools" id="paginatools" hidden></div>
       <div class="summary">
         <h2>In het kort</h2>
         <ul>
@@ -103,15 +125,16 @@
   </div>
 
   <div class="band">
-    <div class="wrap"><div class="prose">
+    <div class="wrap page-grid">
+    <div class="prose">
 
-<h2>Wat regelt de wet?</h2>
-<p>De Wet verbetering poortwachter zegt wat jij en je werkgever moeten doen als je lang ziek bent. Jullie zijn samen verantwoordelijk voor je terugkeer naar werk, in de eerste 2 jaar van je ziekte. De wet geeft vaste stappen en momenten. <a href="../ziek-gemeld/tijdlijn-104-weken/">Bekijk de 104 weken stap voor stap</a>.</p>
+<h2 id="wat-regelt-de-wet">Wat regelt de wet?</h2>
+<p>De <a class="term" href="../vragen/woordenlijst/#t-wet-verbetering-poortwachter" data-uitleg="De wet die regelt wat werknemer en werkgever doen bij langdurige ziekte.">Wet verbetering poortwachter</a> zegt wat jij en je werkgever moeten doen als je lang ziek bent. Jullie zijn samen verantwoordelijk voor je terugkeer naar werk, in de eerste 2 jaar van je ziekte. De wet geeft vaste stappen en momenten. <a href="../ziek-gemeld/tijdlijn-104-weken/">Bekijk de 104 weken stap voor stap</a>.</p>
 
-<h2>Waarom die naam?</h2>
+<h2 id="waarom-die-naam">Waarom die naam?</h2>
 <p>UWV is de "poortwachter" van de WIA. Voordat je een WIA-uitkering kunt krijgen, kijkt UWV of jij en je werkgever genoeg hebben gedaan om je weer aan het werk te helpen.</p>
 
-<h2>Wat betekent het voor jou?</h2>
+<h2 id="wat-betekent-het-voor-jou">Wat betekent het voor jou?</h2>
 <ul>
   <li>Je werkt mee aan je terugkeer naar werk.</li>
   <li>Je maakt samen met je werkgever een plan en houdt je aan de afspraken.</li>
@@ -119,18 +142,19 @@
   <li>Je kunt hulp vragen als jullie het niet eens zijn.</li>
 </ul>
 
-<h2>En als het niet goed gaat?</h2>
+<h2 id="en-als-het-niet-goed-gaat">En als het niet goed gaat?</h2>
 <ul>
-  <li>Heeft je werkgever te weinig gedaan? Dan kan UWV een loonsanctie geven: je werkgever betaalt maximaal een jaar langer loon.</li>
+  <li>Heeft je werkgever zonder goede reden te weinig gedaan? Dan kan UWV een <a class="term" href="../vragen/woordenlijst/#t-loonsanctie" data-uitleg="Je werkgever moet tot 52 weken langer loon betalen, omdat er zonder goede reden te weinig aan re-integratie is gedaan.">loonsanctie</a> geven: je werkgever betaalt maximaal 52 weken langer loon.</li>
   <li>Werk jij niet mee? Dan mag je werkgever na een schriftelijke waarschuwing je loon stoppen.</li>
 </ul>
 
-<h2>Alle onderwerpen over regels en rechten</h2>
+<h2 id="alle-onderwerpen-over-regels-en-rechten">Alle onderwerpen over regels en rechten</h2>
 <ul class="hub-list">
   <li><a href="../regels-en-rechten/documenten/"><strong>Belangrijke documenten</strong><span>Overzicht van de documenten in je re-integratie: wat is het, wie maakt het en wanneer? Van probleemanalyse tot re-integratieverslag.</span></a></li>
-  <li><a href="../regels-en-rechten/wie-doet-wat/"><strong>Wie doet wat?</strong><span>Overzicht van de mensen die je tegenkomt als je ziek bent: van arbo-adviseur en bedrijfsarts tot casemanager, arbeidsdeskundige en verzekeringsarts.</span></a></li>
+  <li><a href="../regels-en-rechten/wie-doet-wat/"><strong>Wie doet wat?</strong><span>Overzicht van de mensen die je tegenkomt als je ziek bent: van bedrijfsarts, arboarts en taakgedelegeerde tot casemanager, arbeidsdeskundige en verzekeringsarts.</span></a></li>
   <li><a href="../regels-en-rechten/privacy/"><strong>Je medische gegevens en privacy</strong><span>Wie mag je medische gegevens zien als je ziek bent? Over het beroepsgeheim, je dossier bij de arbodienst en je recht op inzage.</span></a></li>
-  <li><a href="../regels-en-rechten/niet-eens/"><strong>Niet eens met het advies</strong><span>Ben je het niet eens met de bedrijfsarts of met je werkgever? Over praten, een second opinion, een deskundigenoordeel bij UWV, een klacht en juridische hulp.</span></a></li>
+  <li><a href="../regels-en-rechten/niet-eens/"><strong>Niet eens met het advies</strong><span>Ben je het niet eens met de bedrijfsarts of met je werkgever? Een keuzehulp: wanneer kies je een second opinion, een deskundigenoordeel bij UWV, een klacht of juridische hulp?</span></a></li>
+  <li><a href="../regels-en-rechten/voorbeeldbrieven/"><strong>Voorbeeldbrieven</strong><span>Gratis voorbeeldbrieven om te kopiëren: je medisch dossier opvragen bij de arbodienst, een second opinion vragen en je visie op het plan van aanpak geven. Plus links naar de brieven van het Juridisch Loket.</span></a></li>
   <li><a href="../regels-en-rechten/loonsanctie/"><strong>Loonsanctie en langer loon</strong><span>Wat is een loonsanctie, wanneer geeft UWV die, en wat betekent het voor jou? Plus: vrijwillig langer loon en uitstel van de WIA.</span></a></li>
   <li><a href="../regels-en-rechten/ziektewet/"><strong>Ziektewet en het vangnet</strong><span>Wanneer krijg je een Ziektewet-uitkering van UWV? Bijvoorbeeld als je ziek uit dienst gaat, flexwerker bent of in een vangnetsituatie zit.</span></a></li>
   <li><a href="../regels-en-rechten/wia/"><strong>Na 104 weken: de WIA</strong><span>Wat gebeurt er na 2 jaar ziekte? Over het aanvragen van de WIA, de keuring door UWV, WGA en IVA, en wat er gebeurt als je minder dan 35% arbeidsongeschikt bent.</span></a></li>
@@ -148,9 +172,22 @@
           <li><a href="https://www.rijksoverheid.nl/onderwerpen/ziekteverzuim-van-het-werk/vraag-en-antwoord/wat-moeten-mijn-werkgever-en-ik-doen-als-ik-lang-ziek-ben">Rijksoverheid: wat moeten mijn werkgever en ik doen als ik lang ziek ben?</a></li>
         </ul>
       </div>
-      <p class="checked">Laatst gecontroleerd: [MAAND JAAR]</p>
+      <p class="checked">Laatst bijgewerkt: december 2026</p>
+    </div>
+    <aside class="page-aside" aria-label="Navigatie bij deze pagina">
+      <nav class="page-toc" aria-labelledby="toc-kop">
+        <h2 id="toc-kop">Op deze pagina</h2>
+        <ul>
+          <li><a href="#wat-regelt-de-wet">Wat regelt de wet?</a></li>
+          <li><a href="#waarom-die-naam">Waarom die naam?</a></li>
+          <li><a href="#wat-betekent-het-voor-jou">Wat betekent het voor jou?</a></li>
+          <li><a href="#en-als-het-niet-goed-gaat">En als het niet goed gaat?</a></li>
+          <li><a href="#alle-onderwerpen-over-regels-en-rechten">Alle onderwerpen over regels en rechten</a></li>
+        </ul>
+      </nav>
 
-    </div></div>
+    </aside>
+    </div>
   </div>
 
 </main>
@@ -159,9 +196,12 @@
   <div class="wrap">
     <p class="disclaimer">Deze site geeft algemene informatie, geen persoonlijk medisch advies. Heb je klachten? Ga naar je huisarts.</p>
     <p>Deze site verkoopt niets en biedt geen diensten aan. Je kunt hier geen afspraak maken.</p>
+    <p class="tagline">Herstelwijzer: praktische informatie over ziekte, herstel en werk.</p>
     <ul class="foot-links">
       <li><a href="../hulp-nodig/">Nu hulp nodig?</a></li>
+      <li><a href="../taal/">Other languages</a></li>
       <li><a href="../over-deze-site/">Over deze site</a></li>
+      <li><a href="../verwijzen/">Voor professionals</a></li>
       <li><a href="../disclaimer/">Disclaimer</a></li>
       <li><a href="../privacy/">Privacy</a></li>
       <li><a href="../toegankelijkheid/">Toegankelijkheid</a></li>

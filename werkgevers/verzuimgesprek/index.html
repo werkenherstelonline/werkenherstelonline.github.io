@@ -1,22 +1,21 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-root="../../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Een goed verzuimgesprek voeren: vragen en tips voor leidinggevenden | Herstelwijzer</title>
-<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Het verzuimgesprek. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste controle. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
+<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Het verzuimgesprek. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste update. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
 <meta name="description" content="Hoe voer je een goed gesprek met een zieke werknemer? Met voorbeeldvragen die wel kunnen, en wat je beter niet zegt.">
 <meta name="theme-color" content="#eef3f1">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<!-- [DOMEIN] invullen zodra het domein bekend is -->
-<link rel="canonical" href="https://[DOMEIN]/werkgevers/verzuimgesprek/">
+<link rel="canonical" href="https://werkenherstel.online/werkgevers/verzuimgesprek/">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:site_name" content="Herstelwijzer">
 <meta property="og:title" content="Het verzuimgesprek">
 <meta property="og:description" content="Hoe voer je een goed gesprek met een zieke werknemer? Met voorbeeldvragen die wel kunnen, en wat je beter niet zegt.">
-<meta property="og:url" content="https://[DOMEIN]/werkgevers/verzuimgesprek/">
-<meta property="og:image" content="https://[DOMEIN]/assets/img/deelafbeelding.png">
+<meta property="og:url" content="https://werkenherstel.online/werkgevers/verzuimgesprek/">
+<meta property="og:image" content="https://werkenherstel.online/assets/img/deelafbeelding.png">
 <link rel="preload" href="../../assets/fonts/source-sans-3.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="../../assets/css/site.css">
 <script type="application/ld+json">
@@ -28,24 +27,23 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://[DOMEIN]/"
+      "item": "https://werkenherstel.online/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Voor werkgevers",
-      "item": "https://[DOMEIN]/werkgevers/"
+      "item": "https://werkenherstel.online/werkgevers/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Het verzuimgesprek",
-      "item": "https://[DOMEIN]/werkgevers/verzuimgesprek/"
+      "item": "https://werkenherstel.online/werkgevers/verzuimgesprek/"
     }
   ]
 }
 </script>
-<!-- Bezoekersstatistieken zonder cookies (Cloudflare Web Analytics): code hier plakken zodra de site online staat -->
 </head>
 <body>
 
@@ -65,10 +63,30 @@
         <path d="M5 9h21l5 4.5-5 4.5H5z" fill="var(--pine)"/>
         <path d="M29 20H9l-5 4.5L9 29h20z" fill="var(--lake)"/>
       </svg>
-      Herstelwijzer
+      <span class="brand-text">Herstelwijzer<small>Praktische informatie over ziekte, herstel en werk</small></span>
     </a>
-    <a class="head-btn" href="../../#zoeken"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
+    <nav class="topnav" aria-label="Rubrieken">
+      <ul>
+        <li><a href="../../ziek-gemeld/">Ziek gemeld</a></li>
+        <li><a href="../../weer-aan-het-werk/">Weer aan het werk</a></li>
+        <li><a href="../../klachten/">Klachten A-Z</a></li>
+        <li><a href="../../regels-en-rechten/">Regels en rechten</a></li>
+        <li><a href="../../werkgevers/">Werkgevers</a></li>
+      </ul>
+    </nav>
+    <a class="head-btn" id="zoek-knop" href="../../#zoeken" aria-controls="kopzoek" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
     <button class="head-btn" type="button" id="menu-knop" aria-expanded="false" aria-controls="menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>Menu</button>
+  </div>
+  <div class="head-search" id="kopzoek" hidden>
+    <div class="wrap">
+      <form class="search-box" role="search" data-zoek>
+        <label class="visually-hidden" for="kopzoekwoord">Zoek op deze site</label>
+        <input type="search" id="kopzoekwoord" autocomplete="off" placeholder="Bijvoorbeeld: loon, rugpijn of spoor 2">
+        <button class="btn" type="submit">Zoek</button>
+      </form>
+      <p class="zoek-privacy">Zoeken gebeurt in je eigen browser. Je zoekwoorden worden niet verstuurd.</p>
+      <div aria-live="polite" class="zoek-uit"></div>
+    </div>
   </div>
   <nav class="menu" id="menu" aria-label="Hoofdmenu">
     <div class="wrap">
@@ -80,6 +98,9 @@
         <li><a href="../../regels-en-rechten/"><strong>Regels en rechten</strong><span>Poortwachter, privacy, UWV en de WIA</span></a></li>
         <li><a href="../../werkgevers/"><strong>Voor werkgevers</strong><span>Je rol en wat je wel en niet mag vragen</span></a></li>
         <li><a href="../../richtlijnen/"><strong>Richtlijnen</strong><span>Beroepsrichtlijnen in gewone taal</span></a></li>
+        <li><a href="../../gezond-werken/"><strong>Gezond werken</strong><span>Werkdruk, ongewenst gedrag en zorgverlof</span></a></li>
+        <li><a href="../../tools/"><strong>Tools</strong><span>Planner, rekenhulp, opbouwschema en meer</span></a></li>
+        <li><a href="../../uitleg/"><strong>Uitlegplaten</strong><span>Plaatjes om samen te bekijken</span></a></li>
         <li><a href="../../hulpmiddelen/"><strong>Hulpmiddelen</strong><span>Checklists en schema's om te printen</span></a></li>
         <li><a href="../../vragen/"><strong>Vragen en woordenlijst</strong><span>Korte antwoorden en moeilijke woorden</span></a></li>
       </ul>
@@ -97,11 +118,12 @@
         </ol>
       </nav>
       <h1>Het verzuimgesprek</h1>
+      <div class="page-tools" id="paginatools" hidden></div>
       <div class="summary">
         <h2>In het kort</h2>
         <ul>
           <li>Een goed gesprek gaat over werk en mogelijkheden, niet over de ziekte.</li>
-          <li>Stel open vragen en luister.</li>
+          <li>Stel bij de ziekmelding alleen vragen over bereikbaarheid, duur en werk. Over passend werk praat je na het advies van de bedrijfsarts.</li>
           <li>Maak concrete afspraken en leg ze vast.</li>
         </ul>
       </div>
@@ -109,9 +131,10 @@
   </div>
 
   <div class="band">
-    <div class="wrap"><div class="prose">
+    <div class="wrap page-grid">
+    <div class="prose">
 
-<h2>Zo pak je het aan</h2>
+<h2 id="zo-pak-je-het-aan">Zo pak je het aan</h2>
 <ul>
   <li>Kies een rustig moment en een rustige plek, of bel op een afgesproken tijd.</li>
   <li>Toon oprechte belangstelling. Dat helpt meer dan controle.</li>
@@ -120,17 +143,21 @@
   <li>Maak concrete afspraken en vat ze samen.</li>
 </ul>
 
-<h2>Vragen die je kunt stellen</h2>
-<ul>
-  <li>"Hoe gaat het met je?" (en laat de ander zelf bepalen wat die vertelt)</li>
-  <li>"Hoe lang denk je ongeveer nodig te hebben?"</li>
-  <li>"Welk werk moet er worden overgenomen?"</li>
-  <li>"Wat zou je nu al wel kunnen doen, ook al is het weinig?"</li>
-  <li>"Wat heb je nodig om terug te komen?"</li>
-  <li>"Hoe willen we contact houden?"</li>
-</ul>
+<h2 id="vragen-per-fase">Vragen per fase</h2>
+<p>Bij de ziekmelding mag je niet vragen naar wat je werknemer wel of niet kan door de ziekte. Je werknemer mag uit zichzelf taken noemen die wel lukken. Oefen daarbij geen druk uit. Over passend werk praat je pas als er een advies van de <a class="term" href="../../vragen/woordenlijst/#t-bedrijfsarts" data-uitleg="Geregistreerd medisch specialist in arbeid en gezondheid. Is eindverantwoordelijk voor de begeleiding en adviseert werknemer en werkgever.">bedrijfsarts</a> is.</p>
+<table>
+  <thead><tr><th>Bij de eerste ziekmelding</th><th>Na het advies van de bedrijfsarts</th></tr></thead>
+  <tbody>
+    <tr><td>"Hoe lang denk je afwezig te zijn?"</td><td data-label="Na het advies van de bedrijfsarts">"Welke werkzaamheden passen volgens jou binnen het advies?"</td></tr>
+    <tr><td>"Hoe kunnen we je bereiken?"</td><td data-label="Na het advies van de bedrijfsarts">"Welke aanpassingen kunnen we op de werkplek regelen?"</td></tr>
+    <tr><td>"Welk werk moet worden overgenomen?"</td><td data-label="Na het advies van de bedrijfsarts">"Hoe organiseren we de afgesproken werkhervatting?"</td></tr>
+    <tr><td>"Wanneer hebben we weer contact?"</td><td data-label="Na het advies van de bedrijfsarts">"Wanneer bekijken we samen hoe het gaat?"</td></tr>
+    <tr><td>"Is er iets wat wij voor je kunnen regelen?"</td><td data-label="Na het advies van de bedrijfsarts">Leg alleen de werkafspraken vast die nodig zijn.</td></tr>
+  </tbody>
+</table>
+<p>"Hoe gaat het met je?" mag je altijd vragen, als belangstelling. Laat de ander zelf bepalen wat die vertelt.</p>
 
-<h2>Wat je beter niet zegt</h2>
+<h2 id="wat-je-beter-niet-zegt">Wat je beter niet zegt</h2>
 <ul>
   <li>"Wat heb je precies?" of "Wat zegt de dokter?"</li>
   <li>"Je ziet er anders goed uit."</li>
@@ -138,7 +165,7 @@
   <li>Opmerkingen die als twijfel of verwijt klinken.</li>
 </ul>
 
-<h2>Na het gesprek</h2>
+<h2 id="na-het-gesprek">Na het gesprek</h2>
 <ul>
   <li>Leg de afspraken vast, zonder medische informatie.</li>
   <li>Kom je afspraken na.</li>
@@ -153,7 +180,18 @@
           <li><a href="https://ondernemersplein.overheid.nl/een-zieke-werknemer-begeleiden/">Ondernemersplein: een zieke werknemer begeleiden</a></li>
         </ul>
       </div>
-      <p class="checked">Laatst gecontroleerd: [MAAND JAAR]</p>
+      <p class="checked">Laatst bijgewerkt: december 2026</p>
+    </div>
+    <aside class="page-aside" aria-label="Navigatie bij deze pagina">
+      <nav class="page-toc" aria-labelledby="toc-kop">
+        <h2 id="toc-kop">Op deze pagina</h2>
+        <ul>
+          <li><a href="#zo-pak-je-het-aan">Zo pak je het aan</a></li>
+          <li><a href="#vragen-per-fase">Vragen per fase</a></li>
+          <li><a href="#wat-je-beter-niet-zegt">Wat je beter niet zegt</a></li>
+          <li><a href="#na-het-gesprek">Na het gesprek</a></li>
+        </ul>
+      </nav>
 
       <nav class="section-nav" aria-labelledby="sectie-nav">
         <h2 id="sectie-nav">Alles voor werkgevers</h2>
@@ -162,6 +200,8 @@
         <li><a href="../../werkgevers/eerste-week/">De eerste week</a></li>
         <li><a href="../../werkgevers/wat-mag-je-vragen/">Wat je wel en niet mag vragen</a></li>
         <li><span>Het verzuimgesprek</span></li>
+        <li><a href="../../werkgevers/verzuimprotocol/">Verzuimprotocol opstellen</a></li>
+        <li><a href="../../werkgevers/terugkeergesprek/">Het terugkeergesprek</a></li>
         <li><a href="../../werkgevers/contact-houden/">Contact houden</a></li>
         <li><a href="../../werkgevers/re-integratie/">Re-integratie organiseren</a></li>
         <li><a href="../../werkgevers/loonsanctie/">Loonsanctie voorkomen</a></li>
@@ -172,7 +212,8 @@
         <li><a href="../../werkgevers/na-104-weken/">Na 104 weken</a></li>
       </ul>
       </nav>
-    </div></div>
+    </aside>
+    </div>
   </div>
 
 </main>
@@ -181,9 +222,12 @@
   <div class="wrap">
     <p class="disclaimer">Deze site geeft algemene informatie, geen persoonlijk medisch advies. Heb je klachten? Ga naar je huisarts.</p>
     <p>Deze site verkoopt niets en biedt geen diensten aan. Je kunt hier geen afspraak maken.</p>
+    <p class="tagline">Herstelwijzer: praktische informatie over ziekte, herstel en werk.</p>
     <ul class="foot-links">
       <li><a href="../../hulp-nodig/">Nu hulp nodig?</a></li>
+      <li><a href="../../taal/">Other languages</a></li>
       <li><a href="../../over-deze-site/">Over deze site</a></li>
+      <li><a href="../../verwijzen/">Voor professionals</a></li>
       <li><a href="../../disclaimer/">Disclaimer</a></li>
       <li><a href="../../privacy/">Privacy</a></li>
       <li><a href="../../toegankelijkheid/">Toegankelijkheid</a></li>

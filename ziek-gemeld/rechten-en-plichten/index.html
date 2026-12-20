@@ -1,22 +1,21 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-root="../../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ziek: je rechten en plichten als werknemer | Herstelwijzer</title>
-<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Je rechten en plichten. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste controle. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
+<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Je rechten en plichten. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste update. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
 <meta name="description" content="Wat moet je doen als je ziek bent, en waar heb je recht op? Plus: wat je kunt doen als je het niet eens bent met je werkgever of de bedrijfsarts.">
 <meta name="theme-color" content="#eef3f1">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<!-- [DOMEIN] invullen zodra het domein bekend is -->
-<link rel="canonical" href="https://[DOMEIN]/ziek-gemeld/rechten-en-plichten/">
+<link rel="canonical" href="https://werkenherstel.online/ziek-gemeld/rechten-en-plichten/">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:site_name" content="Herstelwijzer">
 <meta property="og:title" content="Je rechten en plichten">
 <meta property="og:description" content="Wat moet je doen als je ziek bent, en waar heb je recht op? Plus: wat je kunt doen als je het niet eens bent met je werkgever of de bedrijfsarts.">
-<meta property="og:url" content="https://[DOMEIN]/ziek-gemeld/rechten-en-plichten/">
-<meta property="og:image" content="https://[DOMEIN]/assets/img/deelafbeelding.png">
+<meta property="og:url" content="https://werkenherstel.online/ziek-gemeld/rechten-en-plichten/">
+<meta property="og:image" content="https://werkenherstel.online/assets/img/deelafbeelding.png">
 <link rel="preload" href="../../assets/fonts/source-sans-3.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="../../assets/css/site.css">
 <script type="application/ld+json">
@@ -28,24 +27,23 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://[DOMEIN]/"
+      "item": "https://werkenherstel.online/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Ik ben ziek gemeld",
-      "item": "https://[DOMEIN]/ziek-gemeld/"
+      "item": "https://werkenherstel.online/ziek-gemeld/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Je rechten en plichten",
-      "item": "https://[DOMEIN]/ziek-gemeld/rechten-en-plichten/"
+      "item": "https://werkenherstel.online/ziek-gemeld/rechten-en-plichten/"
     }
   ]
 }
 </script>
-<!-- Bezoekersstatistieken zonder cookies (Cloudflare Web Analytics): code hier plakken zodra de site online staat -->
 </head>
 <body>
 
@@ -65,10 +63,30 @@
         <path d="M5 9h21l5 4.5-5 4.5H5z" fill="var(--pine)"/>
         <path d="M29 20H9l-5 4.5L9 29h20z" fill="var(--lake)"/>
       </svg>
-      Herstelwijzer
+      <span class="brand-text">Herstelwijzer<small>Praktische informatie over ziekte, herstel en werk</small></span>
     </a>
-    <a class="head-btn" href="../../#zoeken"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
+    <nav class="topnav" aria-label="Rubrieken">
+      <ul>
+        <li><a href="../../ziek-gemeld/">Ziek gemeld</a></li>
+        <li><a href="../../weer-aan-het-werk/">Weer aan het werk</a></li>
+        <li><a href="../../klachten/">Klachten A-Z</a></li>
+        <li><a href="../../regels-en-rechten/">Regels en rechten</a></li>
+        <li><a href="../../werkgevers/">Werkgevers</a></li>
+      </ul>
+    </nav>
+    <a class="head-btn" id="zoek-knop" href="../../#zoeken" aria-controls="kopzoek" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
     <button class="head-btn" type="button" id="menu-knop" aria-expanded="false" aria-controls="menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>Menu</button>
+  </div>
+  <div class="head-search" id="kopzoek" hidden>
+    <div class="wrap">
+      <form class="search-box" role="search" data-zoek>
+        <label class="visually-hidden" for="kopzoekwoord">Zoek op deze site</label>
+        <input type="search" id="kopzoekwoord" autocomplete="off" placeholder="Bijvoorbeeld: loon, rugpijn of spoor 2">
+        <button class="btn" type="submit">Zoek</button>
+      </form>
+      <p class="zoek-privacy">Zoeken gebeurt in je eigen browser. Je zoekwoorden worden niet verstuurd.</p>
+      <div aria-live="polite" class="zoek-uit"></div>
+    </div>
   </div>
   <nav class="menu" id="menu" aria-label="Hoofdmenu">
     <div class="wrap">
@@ -80,6 +98,9 @@
         <li><a href="../../regels-en-rechten/"><strong>Regels en rechten</strong><span>Poortwachter, privacy, UWV en de WIA</span></a></li>
         <li><a href="../../werkgevers/"><strong>Voor werkgevers</strong><span>Je rol en wat je wel en niet mag vragen</span></a></li>
         <li><a href="../../richtlijnen/"><strong>Richtlijnen</strong><span>Beroepsrichtlijnen in gewone taal</span></a></li>
+        <li><a href="../../gezond-werken/"><strong>Gezond werken</strong><span>Werkdruk, ongewenst gedrag en zorgverlof</span></a></li>
+        <li><a href="../../tools/"><strong>Tools</strong><span>Planner, rekenhulp, opbouwschema en meer</span></a></li>
+        <li><a href="../../uitleg/"><strong>Uitlegplaten</strong><span>Plaatjes om samen te bekijken</span></a></li>
         <li><a href="../../hulpmiddelen/"><strong>Hulpmiddelen</strong><span>Checklists en schema's om te printen</span></a></li>
         <li><a href="../../vragen/"><strong>Vragen en woordenlijst</strong><span>Korte antwoorden en moeilijke woorden</span></a></li>
       </ul>
@@ -97,6 +118,7 @@
         </ol>
       </nav>
       <h1>Je rechten en plichten</h1>
+      <div class="page-tools" id="paginatools" hidden></div>
       <div class="summary">
         <h2>In het kort</h2>
         <ul>
@@ -109,37 +131,40 @@
   </div>
 
   <div class="band">
-    <div class="wrap"><div class="prose">
+    <div class="wrap page-grid">
+    <div class="prose">
 
-<h2>Je plichten</h2>
+<h2 id="je-plichten">Je plichten</h2>
 <ul>
-  <li><strong>Ziekmelden.</strong> Meld je meteen ziek, zoals in het verzuimprotocol staat.</li>
-  <li><strong>Bereikbaar zijn.</strong> Je werkgever en de arbodienst moeten je kunnen bereiken.</li>
-  <li><strong>Naar afspraken gaan.</strong> Bijvoorbeeld bij de arbo-adviseur of de bedrijfsarts.</li>
-  <li><strong>Meewerken aan je terugkeer.</strong> Je maakt samen met je werkgever een plan van aanpak en houdt je aan de afspraken.</li>
+  <li><strong>Ziekmelden.</strong> Meld je meteen ziek, zoals in het <a class="term" href="../../vragen/woordenlijst/#t-verzuimprotocol" data-uitleg="De regels van je werkgever voor ziekmelden en contact tijdens ziekte.">verzuimprotocol</a> staat.</li>
+  <li><strong>Bereikbaar zijn.</strong> Je werkgever en de <a class="term" href="../../vragen/woordenlijst/#t-arbodienst" data-uitleg="Organisatie met bedrijfsartsen en andere deskundigen die werkgevers helpt bij verzuim en gezond werken.">arbodienst</a> moeten je kunnen bereiken.</li>
+  <li><strong>Naar afspraken gaan.</strong> Bijvoorbeeld bij de <a class="term" href="../../vragen/woordenlijst/#t-bedrijfsarts" data-uitleg="Geregistreerd medisch specialist in arbeid en gezondheid. Is eindverantwoordelijk voor de begeleiding en adviseert werknemer en werkgever.">bedrijfsarts</a> of de arbodienst.</li>
+  <li><strong>Meewerken aan je terugkeer.</strong> Je maakt samen met je werkgever een <a class="term" href="../../vragen/woordenlijst/#t-plan-van-aanpak" data-uitleg="Het plan van werknemer en werkgever voor terugkeer naar werk, uiterlijk in week 8.">plan van aanpak</a> en houdt je aan de afspraken.</li>
   <li><strong>Passend werk doen.</strong> Kun je je eigen werk (nog) niet doen, maar wel ander werk? Dan moet je dat doen als je werkgever het aanbiedt.</li>
   <li><strong>Je herstel niet tegenwerken.</strong> Doe niets waardoor je langer ziek blijft.</li>
 </ul>
 
-<h2>Wat als je je plichten niet nakomt?</h2>
+<h2 id="wat-als-je-je-plichten-niet-nakomt">Wat als je je plichten niet nakomt?</h2>
 <p>Dan mag je werkgever je loon tijdelijk stoppen of helemaal stoppen. Je werkgever moet je wel eerst schriftelijk waarschuwen. In het uiterste geval kan het leiden tot ontslag. Daar moet de kantonrechter mee instemmen.</p>
 
-<h2>Je rechten</h2>
+<h2 id="je-rechten">Je rechten</h2>
 <ul>
   <li><strong>Loon.</strong> Maximaal 2 jaar, minstens 70%. <a href="../../ziek-gemeld/loon/">Lees meer over je loon</a>.</li>
   <li><strong>Privacy.</strong> Je werkgever hoeft niet te weten wat je hebt. <a href="../../ziek-gemeld/wat-mag-je-werkgever-weten/">Lees wat je werkgever mag weten</a>.</li>
   <li><strong>Bescherming tegen ontslag.</strong> In de eerste 2 jaar mag je meestal niet worden ontslagen. <a href="../../ziek-gemeld/contract/">Lees meer over je contract</a>.</li>
-  <li><strong>Kopieën en inzage.</strong> Je mag de stukken over je re-integratie inzien en er een kopie van vragen.</li>
-  <li><strong>Naar de bedrijfsarts.</strong> Je mag ook zonder ziekmelding met vragen over werk en gezondheid naar de bedrijfsarts. Dat heet het spreekuur van de bedrijfsarts. Je werkgever hoort niet dat je bent geweest, als je dat niet wilt. <span class="check">[CHECK: laatste zin]</span></li>
+  <li><strong>Kopieën en inzage.</strong> Je mag de stukken over je <a class="term" href="../../vragen/woordenlijst/#t-re-integratie" data-uitleg="Terugkeer naar werk na ziekte.">re-integratie</a> inzien en er een kopie van vragen.</li>
+  <li><strong>Naar de bedrijfsarts.</strong> Je mag ook zonder ziekmelding met vragen over werk en gezondheid naar de bedrijfsarts. Dat heet het spreekuur van de bedrijfsarts. Dat is vertrouwelijk: je hoeft het niet aan je werkgever te melden, en de bedrijfsarts vertelt het niet zonder jouw toestemming.</li>
 </ul>
 
-<h2>Als je het niet eens bent</h2>
-<ol>
-  <li><strong>Praat erover.</strong> Bespreek het eerst met je werkgever, de casemanager of de arbo-adviseur. Leg uit waarom je het er niet mee eens bent.</li>
-  <li><strong>Vraag een second opinion.</strong> Ben je het niet eens met het advies van de bedrijfsarts? Dan kun je een tweede mening vragen van een andere bedrijfsarts.</li>
-  <li><strong>Vraag een deskundigenoordeel bij UWV.</strong> UWV geeft dan een onafhankelijk oordeel. Bijvoorbeeld over of je kunt werken, of over passend werk. Dit kost je € 100. Je werkgever kan het ook aanvragen.</li>
-  <li><strong>Vraag juridisch advies.</strong> Bij het <a href="https://www.juridischloket.nl">Juridisch Loket</a>, je vakbond of je rechtsbijstandsverzekering.</li>
-</ol>
+<h2 id="als-je-het-niet-eens-bent">Als je het niet eens bent</h2>
+<p>Bespreek een verschil van inzicht zo mogelijk eerst met de persoon om wie het gaat: je werkgever, de <a class="term" href="../../vragen/woordenlijst/#t-casemanager" data-uitleg="Je vaste contactpersoon die je re-integratie regelt en bewaakt.">casemanager</a> of de bedrijfsarts. Leg uit waarom je het er niet mee eens bent. Komen jullie er niet uit? Dan hangt de volgende stap af van waar het over gaat:</p>
+<ul>
+  <li><strong>Twijfel over het advies van de bedrijfsarts?</strong> Vraag een <a class="term" href="../../vragen/woordenlijst/#t-second-opinion" data-uitleg="Een tweede mening van een andere bedrijfsarts.">second opinion</a> bij een andere bedrijfsarts.</li>
+  <li><strong>Een vraag over of je kunt werken, over passend werk of over de re-integratie?</strong> Vraag een <a class="term" href="../../vragen/woordenlijst/#t-deskundigenoordeel" data-uitleg="Onafhankelijk advies van UWV over arbeidsgeschiktheid, passend werk of re-integratie. Kost de werknemer € 100.">deskundigenoordeel</a> bij UWV. Dat kost je € 100.</li>
+  <li><strong>Ontevreden over hoe je bent behandeld?</strong> Gebruik de klachtenregeling van de arbodienst.</li>
+  <li><strong>Gaat het om je loon of je contract?</strong> Vraag juridisch advies bij het <a href="https://www.juridischloket.nl">Juridisch Loket</a>, je vakbond of je rechtsbijstandsverzekering.</li>
+</ul>
+<p><a href="../../regels-en-rechten/niet-eens/">Bekijk de keuzehulp: welke route past bij jouw vraag?</a></p>
 <p>Gaat het om je loon en wil je naar de rechter? Dan moet je meestal eerst een deskundigenoordeel bij UWV aanvragen.</p>
 
       <div class="sources">
@@ -150,16 +175,31 @@
           <li><a href="https://www.rijksoverheid.nl/onderwerpen/ziekteverzuim-van-het-werk/regels-en-verplichtingen-bij-ziekte">Rijksoverheid: regels en verplichtingen bij ziekte</a></li>
           <li><a href="https://www.uwv.nl/nl/deskundigenoordeel">UWV: deskundigenoordeel</a></li>
           <li><a href="https://zoek.officielebekendmakingen.nl/stcrt-2016-21703.pdf">Autoriteit Persoonsgegevens: beleidsregels De zieke werknemer (Staatscourant 2016)</a></li>
+          <li><a href="https://www.arboportaal.nl/binaries/arboportaal/documenten/publicatie/2018/06/26/factsheet-bedrijfsarts/Factsheet+-+Bedrijfsarts.pdf">Arboportaal: factsheet bedrijfsarts</a></li>
+          <li><a href="https://www.rijksoverheid.nl/onderwerpen/arbeidsomstandigheden/arbobeleid">Rijksoverheid: arbobeleid</a></li>
         </ul>
       </div>
-      <p class="checked">Laatst gecontroleerd: [MAAND JAAR]</p>
+      <p class="checked">Laatst bijgewerkt: december 2026</p>
+    </div>
+    <aside class="page-aside" aria-label="Navigatie bij deze pagina">
+      <nav class="page-toc" aria-labelledby="toc-kop">
+        <h2 id="toc-kop">Op deze pagina</h2>
+        <ul>
+          <li><a href="#je-plichten">Je plichten</a></li>
+          <li><a href="#wat-als-je-je-plichten-niet-nakomt">Wat als je je plichten niet nakomt?</a></li>
+          <li><a href="#je-rechten">Je rechten</a></li>
+          <li><a href="#als-je-het-niet-eens-bent">Als je het niet eens bent</a></li>
+        </ul>
+      </nav>
 
       <nav class="section-nav" aria-labelledby="sectie-nav">
         <h2 id="sectie-nav">Alles in Ik ben ziek gemeld</h2>
       <ul>
         <li><a href="../../ziek-gemeld/">Ik ben ziek gemeld: wat nu?</a></li>
         <li><a href="../../ziek-gemeld/tijdlijn-104-weken/">De 104 weken stap voor stap</a></li>
-        <li><a href="../../ziek-gemeld/gesprek-arbo-adviseur/">Het gesprek met de arbo-adviseur</a></li>
+        <li><a href="../../ziek-gemeld/gesprek-bedrijfsarts/">Het gesprek met de bedrijfsarts of arbodienst</a></li>
+        <li><a href="../../ziek-gemeld/wie-geeft-welk-advies/">Huisarts, specialist of bedrijfsarts: wie adviseert waarover?</a></li>
+        <li><a href="../../ziek-gemeld/vertellen/">Wel of niet vertellen wat je hebt?</a></li>
         <li><a href="../../ziek-gemeld/wat-mag-je-werkgever-weten/">Wat je werkgever wel en niet mag weten</a></li>
         <li><span>Je rechten en plichten</span></li>
         <li><a href="../../ziek-gemeld/loon/">Loon en geld tijdens ziekte</a></li>
@@ -169,7 +209,8 @@
         <li><a href="../../ziek-gemeld/bijzondere-situaties/">Bijzondere situaties</a></li>
       </ul>
       </nav>
-    </div></div>
+    </aside>
+    </div>
   </div>
 
 </main>
@@ -178,9 +219,12 @@
   <div class="wrap">
     <p class="disclaimer">Deze site geeft algemene informatie, geen persoonlijk medisch advies. Heb je klachten? Ga naar je huisarts.</p>
     <p>Deze site verkoopt niets en biedt geen diensten aan. Je kunt hier geen afspraak maken.</p>
+    <p class="tagline">Herstelwijzer: praktische informatie over ziekte, herstel en werk.</p>
     <ul class="foot-links">
       <li><a href="../../hulp-nodig/">Nu hulp nodig?</a></li>
+      <li><a href="../../taal/">Other languages</a></li>
       <li><a href="../../over-deze-site/">Over deze site</a></li>
+      <li><a href="../../verwijzen/">Voor professionals</a></li>
       <li><a href="../../disclaimer/">Disclaimer</a></li>
       <li><a href="../../privacy/">Privacy</a></li>
       <li><a href="../../toegankelijkheid/">Toegankelijkheid</a></li>

@@ -1,22 +1,21 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-root="../../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ziekmelding na een conflict: wat doe je als werkgever? | Herstelwijzer</title>
-<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Conflict en ziekte. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste controle. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
-<meta name="description" content="Een werknemer meldt zich ziek na een conflict. Wat doe je? Over de rol van de bedrijfsarts, een time-out, mediation en wat je beter niet doet.">
+<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Conflict en ziekte. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste update. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
+<meta name="description" content="Een werknemer meldt zich ziek na een conflict. Wat doe je? Over de rol van de bedrijfsarts, een time-out, mediation, sociale onveiligheid en de vertrouwenspersoon.">
 <meta name="theme-color" content="#eef3f1">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<!-- [DOMEIN] invullen zodra het domein bekend is -->
-<link rel="canonical" href="https://[DOMEIN]/werkgevers/conflict/">
+<link rel="canonical" href="https://werkenherstel.online/werkgevers/conflict/">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:site_name" content="Herstelwijzer">
 <meta property="og:title" content="Conflict en ziekte">
-<meta property="og:description" content="Een werknemer meldt zich ziek na een conflict. Wat doe je? Over de rol van de bedrijfsarts, een time-out, mediation en wat je beter niet doet.">
-<meta property="og:url" content="https://[DOMEIN]/werkgevers/conflict/">
-<meta property="og:image" content="https://[DOMEIN]/assets/img/deelafbeelding.png">
+<meta property="og:description" content="Een werknemer meldt zich ziek na een conflict. Wat doe je? Over de rol van de bedrijfsarts, een time-out, mediation, sociale onveiligheid en de vertrouwenspersoon.">
+<meta property="og:url" content="https://werkenherstel.online/werkgevers/conflict/">
+<meta property="og:image" content="https://werkenherstel.online/assets/img/deelafbeelding.png">
 <link rel="preload" href="../../assets/fonts/source-sans-3.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="../../assets/css/site.css">
 <script type="application/ld+json">
@@ -28,24 +27,23 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://[DOMEIN]/"
+      "item": "https://werkenherstel.online/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Voor werkgevers",
-      "item": "https://[DOMEIN]/werkgevers/"
+      "item": "https://werkenherstel.online/werkgevers/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Conflict en ziekte",
-      "item": "https://[DOMEIN]/werkgevers/conflict/"
+      "item": "https://werkenherstel.online/werkgevers/conflict/"
     }
   ]
 }
 </script>
-<!-- Bezoekersstatistieken zonder cookies (Cloudflare Web Analytics): code hier plakken zodra de site online staat -->
 </head>
 <body>
 
@@ -65,10 +63,30 @@
         <path d="M5 9h21l5 4.5-5 4.5H5z" fill="var(--pine)"/>
         <path d="M29 20H9l-5 4.5L9 29h20z" fill="var(--lake)"/>
       </svg>
-      Herstelwijzer
+      <span class="brand-text">Herstelwijzer<small>Praktische informatie over ziekte, herstel en werk</small></span>
     </a>
-    <a class="head-btn" href="../../#zoeken"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
+    <nav class="topnav" aria-label="Rubrieken">
+      <ul>
+        <li><a href="../../ziek-gemeld/">Ziek gemeld</a></li>
+        <li><a href="../../weer-aan-het-werk/">Weer aan het werk</a></li>
+        <li><a href="../../klachten/">Klachten A-Z</a></li>
+        <li><a href="../../regels-en-rechten/">Regels en rechten</a></li>
+        <li><a href="../../werkgevers/">Werkgevers</a></li>
+      </ul>
+    </nav>
+    <a class="head-btn" id="zoek-knop" href="../../#zoeken" aria-controls="kopzoek" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
     <button class="head-btn" type="button" id="menu-knop" aria-expanded="false" aria-controls="menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>Menu</button>
+  </div>
+  <div class="head-search" id="kopzoek" hidden>
+    <div class="wrap">
+      <form class="search-box" role="search" data-zoek>
+        <label class="visually-hidden" for="kopzoekwoord">Zoek op deze site</label>
+        <input type="search" id="kopzoekwoord" autocomplete="off" placeholder="Bijvoorbeeld: loon, rugpijn of spoor 2">
+        <button class="btn" type="submit">Zoek</button>
+      </form>
+      <p class="zoek-privacy">Zoeken gebeurt in je eigen browser. Je zoekwoorden worden niet verstuurd.</p>
+      <div aria-live="polite" class="zoek-uit"></div>
+    </div>
   </div>
   <nav class="menu" id="menu" aria-label="Hoofdmenu">
     <div class="wrap">
@@ -80,6 +98,9 @@
         <li><a href="../../regels-en-rechten/"><strong>Regels en rechten</strong><span>Poortwachter, privacy, UWV en de WIA</span></a></li>
         <li><a href="../../werkgevers/"><strong>Voor werkgevers</strong><span>Je rol en wat je wel en niet mag vragen</span></a></li>
         <li><a href="../../richtlijnen/"><strong>Richtlijnen</strong><span>Beroepsrichtlijnen in gewone taal</span></a></li>
+        <li><a href="../../gezond-werken/"><strong>Gezond werken</strong><span>Werkdruk, ongewenst gedrag en zorgverlof</span></a></li>
+        <li><a href="../../tools/"><strong>Tools</strong><span>Planner, rekenhulp, opbouwschema en meer</span></a></li>
+        <li><a href="../../uitleg/"><strong>Uitlegplaten</strong><span>Plaatjes om samen te bekijken</span></a></li>
         <li><a href="../../hulpmiddelen/"><strong>Hulpmiddelen</strong><span>Checklists en schema's om te printen</span></a></li>
         <li><a href="../../vragen/"><strong>Vragen en woordenlijst</strong><span>Korte antwoorden en moeilijke woorden</span></a></li>
       </ul>
@@ -97,38 +118,56 @@
         </ol>
       </nav>
       <h1>Conflict en ziekte</h1>
+      <div class="page-tools" id="paginatools" hidden></div>
       <div class="summary">
         <h2>In het kort</h2>
         <ul>
           <li>Een conflict is niet altijd hetzelfde als ziekte. De bedrijfsarts beoordeelt dat, niet jij.</li>
           <li>Zorg dat het gesprek op gang komt. Een time-out of bemiddeling kan helpen.</li>
-          <li>Voorkom dat het conflict verder escaleert.</li>
+          <li>Bij pesten of intimidatie: zorg voor een vertrouwenspersoon en een veilige route buiten de leidinggevende.</li>
         </ul>
       </div>
     </div>
   </div>
 
   <div class="band">
-    <div class="wrap"><div class="prose">
+    <div class="wrap page-grid">
+    <div class="prose">
 
-<h2>Wat doe je?</h2>
+<h2 id="twee-vragen-uit-elkaar-houden">Twee vragen uit elkaar houden</h2>
+<p>Bij een ziekmelding na een conflict spelen vaak twee verschillende vragen tegelijk:</p>
+<ul>
+  <li><strong>Is je werknemer door ziekte niet in staat om te werken?</strong> Dat is een medische vraag voor de <a class="term" href="../../vragen/woordenlijst/#t-bedrijfsarts" data-uitleg="Geregistreerd medisch specialist in arbeid en gezondheid. Is eindverantwoordelijk voor de begeleiding en adviseert werknemer en werkgever.">bedrijfsarts</a>.</li>
+  <li><strong>Hoe wordt het conflict opgelost?</strong> Dat is een vraag over de werkrelatie. Daar ben jij als werkgever samen met je werknemer verantwoordelijk voor.</li>
+</ul>
+
+<h2 id="wat-doe-je">Wat doe je?</h2>
 <ol>
-  <li><strong>Schakel de bedrijfsarts in.</strong> Die beoordeelt of je werknemer ziek is, en adviseert over de aanpak van het conflict.</li>
+  <li><strong>Schakel de bedrijfsarts in.</strong> Die beoordeelt of je werknemer door ziekte niet kan werken, en adviseert over de aanpak van het conflict.</li>
   <li><strong>Ga niet zelf in discussie</strong> over of iemand echt ziek is.</li>
-  <li><strong>Zorg voor gesprek.</strong> Vaak eerst een kort gesprek, soms met iemand erbij.</li>
-  <li><strong>Overweeg een time-out.</strong> Een korte periode om af te koelen. Dat is geen ziekteverlof.</li>
-  <li><strong>Overweeg bemiddeling.</strong> Een neutrale mediator kan helpen om er samen uit te komen.</li>
+  <li><strong>Zorg voor gesprek.</strong> Vaak eerst een kort gesprek, soms onder leiding van een neutrale persoon, zoals iemand van HR die niet bij het conflict betrokken is.</li>
+  <li><strong>Overweeg een time-out.</strong> Een korte periode om af te koelen, op advies van de bedrijfsarts. Dat is geen ziekteverlof. Spreek af wanneer het gesprek plaatsvindt.</li>
+  <li><strong>Overweeg bemiddeling.</strong> Een neutrale mediator kan helpen om er samen uit te komen. Meedoen is vrijwillig.</li>
 </ol>
 
-<h2>Wat je beter niet doet</h2>
+<h2 id="bij-pesten-intimidatie-of-ander-grensoverschrijdend-gedrag">Bij pesten, intimidatie of ander grensoverschrijdend gedrag</h2>
+<p>Gaat het niet om een meningsverschil, maar om sociale onveiligheid? Bijvoorbeeld pesten, intimidatie, discriminatie of seksuele intimidatie? Dan is een gesprek met de leidinggevende voor je werknemer misschien niet veilig. Zorg dat er andere routes zijn:</p>
+<ul>
+  <li>een <strong>vertrouwenspersoon</strong>, binnen of buiten je organisatie. Die luistert vertrouwelijk, legt de mogelijkheden uit en begeleidt bij een volgende stap;</li>
+  <li>een <strong>klachtenregeling</strong> met een klachtencommissie;</li>
+  <li>een andere leidinggevende of HR als aanspreekpunt.</li>
+</ul>
+<p>Als werkgever moet je volgens de <a class="term" href="../../vragen/woordenlijst/#t-arbowet" data-uitleg="De wet over gezond en veilig werken.">Arbowet</a> beleid hebben tegen psychosociale arbeidsbelasting, waaronder ongewenst gedrag. <a href="../../gezond-werken/ongewenst-gedrag/">Lees meer over ongewenst gedrag</a>.</p>
+
+<h2 id="wat-je-beter-niet-doet">Wat je beter niet doet</h2>
 <ul>
   <li>Het conflict via e-mail of via collega's uitvechten.</li>
   <li>Dreigen met ontslag of loonstop zonder goed advies.</li>
   <li>Te lang wachten met het gesprek.</li>
 </ul>
 
-<h2>Richtlijnen</h2>
-<p>Bedrijfsartsen gebruiken bij conflicten de NVAB-richtlijn Conflicten in de werksituatie en de STECR-werkwijzer Arbeidsconflicten. Zijn jullie het niet eens over of je werknemer ziek is? Dan kun je een deskundigenoordeel bij UWV aanvragen.</p>
+<h2 id="richtlijnen">Richtlijnen</h2>
+<p>Bedrijfsartsen gebruiken bij conflicten de NVAB-richtlijn Conflicten in de werksituatie en de STECR-werkwijzer Arbeidsconflicten. Zijn jullie het niet eens over of je werknemer kan werken? Dan kun je een <a class="term" href="../../vragen/woordenlijst/#t-deskundigenoordeel" data-uitleg="Onafhankelijk advies van UWV over arbeidsgeschiktheid, passend werk of re-integratie. Kost de werknemer € 100.">deskundigenoordeel</a> bij UWV aanvragen.</p>
 
       <div class="sources">
         <h3>Bronnen</h3>
@@ -138,7 +177,19 @@
           <li><a href="https://www.rijksoverheid.nl/onderwerpen/ziekteverzuim-van-het-werk/regels-en-verplichtingen-bij-ziekte">Rijksoverheid: regels en verplichtingen bij ziekte</a></li>
         </ul>
       </div>
-      <p class="checked">Laatst gecontroleerd: [MAAND JAAR]</p>
+      <p class="checked">Laatst bijgewerkt: december 2026</p>
+    </div>
+    <aside class="page-aside" aria-label="Navigatie bij deze pagina">
+      <nav class="page-toc" aria-labelledby="toc-kop">
+        <h2 id="toc-kop">Op deze pagina</h2>
+        <ul>
+          <li><a href="#twee-vragen-uit-elkaar-houden">Twee vragen uit elkaar houden</a></li>
+          <li><a href="#wat-doe-je">Wat doe je?</a></li>
+          <li><a href="#bij-pesten-intimidatie-of-ander-grensoverschrijdend-gedrag">Bij pesten, intimidatie of ander grensoverschrijdend gedrag</a></li>
+          <li><a href="#wat-je-beter-niet-doet">Wat je beter niet doet</a></li>
+          <li><a href="#richtlijnen">Richtlijnen</a></li>
+        </ul>
+      </nav>
 
       <nav class="section-nav" aria-labelledby="sectie-nav">
         <h2 id="sectie-nav">Alles voor werkgevers</h2>
@@ -147,6 +198,8 @@
         <li><a href="../../werkgevers/eerste-week/">De eerste week</a></li>
         <li><a href="../../werkgevers/wat-mag-je-vragen/">Wat je wel en niet mag vragen</a></li>
         <li><a href="../../werkgevers/verzuimgesprek/">Het verzuimgesprek</a></li>
+        <li><a href="../../werkgevers/verzuimprotocol/">Verzuimprotocol opstellen</a></li>
+        <li><a href="../../werkgevers/terugkeergesprek/">Het terugkeergesprek</a></li>
         <li><a href="../../werkgevers/contact-houden/">Contact houden</a></li>
         <li><a href="../../werkgevers/re-integratie/">Re-integratie organiseren</a></li>
         <li><a href="../../werkgevers/loonsanctie/">Loonsanctie voorkomen</a></li>
@@ -157,7 +210,8 @@
         <li><a href="../../werkgevers/na-104-weken/">Na 104 weken</a></li>
       </ul>
       </nav>
-    </div></div>
+    </aside>
+    </div>
   </div>
 
 </main>
@@ -166,9 +220,12 @@
   <div class="wrap">
     <p class="disclaimer">Deze site geeft algemene informatie, geen persoonlijk medisch advies. Heb je klachten? Ga naar je huisarts.</p>
     <p>Deze site verkoopt niets en biedt geen diensten aan. Je kunt hier geen afspraak maken.</p>
+    <p class="tagline">Herstelwijzer: praktische informatie over ziekte, herstel en werk.</p>
     <ul class="foot-links">
       <li><a href="../../hulp-nodig/">Nu hulp nodig?</a></li>
+      <li><a href="../../taal/">Other languages</a></li>
       <li><a href="../../over-deze-site/">Over deze site</a></li>
+      <li><a href="../../verwijzen/">Voor professionals</a></li>
       <li><a href="../../disclaimer/">Disclaimer</a></li>
       <li><a href="../../privacy/">Privacy</a></li>
       <li><a href="../../toegankelijkheid/">Toegankelijkheid</a></li>

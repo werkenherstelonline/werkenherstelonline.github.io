@@ -1,22 +1,21 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-root="../../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bedrijfsarts, arbo-adviseur, casemanager, arbeidsdeskundige en verzekeringsarts: wie doet wat? | Herstelwijzer</title>
-<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Wie doet wat?. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste controle. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
-<meta name="description" content="Overzicht van de mensen die je tegenkomt als je ziek bent: van arbo-adviseur en bedrijfsarts tot casemanager, arbeidsdeskundige en verzekeringsarts.">
+<title>Bedrijfsarts, arboarts, taakgedelegeerde, casemanager en arbeidsdeskundige: wie doet wat? | Herstelwijzer</title>
+<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Wie doet wat?. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste update. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
+<meta name="description" content="Overzicht van de mensen die je tegenkomt als je ziek bent: van bedrijfsarts, arboarts en taakgedelegeerde tot casemanager, arbeidsdeskundige en verzekeringsarts.">
 <meta name="theme-color" content="#eef3f1">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<!-- [DOMEIN] invullen zodra het domein bekend is -->
-<link rel="canonical" href="https://[DOMEIN]/regels-en-rechten/wie-doet-wat/">
+<link rel="canonical" href="https://werkenherstel.online/regels-en-rechten/wie-doet-wat/">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:site_name" content="Herstelwijzer">
 <meta property="og:title" content="Wie doet wat?">
-<meta property="og:description" content="Overzicht van de mensen die je tegenkomt als je ziek bent: van arbo-adviseur en bedrijfsarts tot casemanager, arbeidsdeskundige en verzekeringsarts.">
-<meta property="og:url" content="https://[DOMEIN]/regels-en-rechten/wie-doet-wat/">
-<meta property="og:image" content="https://[DOMEIN]/assets/img/deelafbeelding.png">
+<meta property="og:description" content="Overzicht van de mensen die je tegenkomt als je ziek bent: van bedrijfsarts, arboarts en taakgedelegeerde tot casemanager, arbeidsdeskundige en verzekeringsarts.">
+<meta property="og:url" content="https://werkenherstel.online/regels-en-rechten/wie-doet-wat/">
+<meta property="og:image" content="https://werkenherstel.online/assets/img/deelafbeelding.png">
 <link rel="preload" href="../../assets/fonts/source-sans-3.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="../../assets/css/site.css">
 <script type="application/ld+json">
@@ -28,24 +27,23 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://[DOMEIN]/"
+      "item": "https://werkenherstel.online/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Regels en rechten",
-      "item": "https://[DOMEIN]/regels-en-rechten/"
+      "item": "https://werkenherstel.online/regels-en-rechten/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Wie doet wat?",
-      "item": "https://[DOMEIN]/regels-en-rechten/wie-doet-wat/"
+      "item": "https://werkenherstel.online/regels-en-rechten/wie-doet-wat/"
     }
   ]
 }
 </script>
-<!-- Bezoekersstatistieken zonder cookies (Cloudflare Web Analytics): code hier plakken zodra de site online staat -->
 </head>
 <body>
 
@@ -65,10 +63,30 @@
         <path d="M5 9h21l5 4.5-5 4.5H5z" fill="var(--pine)"/>
         <path d="M29 20H9l-5 4.5L9 29h20z" fill="var(--lake)"/>
       </svg>
-      Herstelwijzer
+      <span class="brand-text">Herstelwijzer<small>Praktische informatie over ziekte, herstel en werk</small></span>
     </a>
-    <a class="head-btn" href="../../#zoeken"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
+    <nav class="topnav" aria-label="Rubrieken">
+      <ul>
+        <li><a href="../../ziek-gemeld/">Ziek gemeld</a></li>
+        <li><a href="../../weer-aan-het-werk/">Weer aan het werk</a></li>
+        <li><a href="../../klachten/">Klachten A-Z</a></li>
+        <li><a href="../../regels-en-rechten/">Regels en rechten</a></li>
+        <li><a href="../../werkgevers/">Werkgevers</a></li>
+      </ul>
+    </nav>
+    <a class="head-btn" id="zoek-knop" href="../../#zoeken" aria-controls="kopzoek" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
     <button class="head-btn" type="button" id="menu-knop" aria-expanded="false" aria-controls="menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>Menu</button>
+  </div>
+  <div class="head-search" id="kopzoek" hidden>
+    <div class="wrap">
+      <form class="search-box" role="search" data-zoek>
+        <label class="visually-hidden" for="kopzoekwoord">Zoek op deze site</label>
+        <input type="search" id="kopzoekwoord" autocomplete="off" placeholder="Bijvoorbeeld: loon, rugpijn of spoor 2">
+        <button class="btn" type="submit">Zoek</button>
+      </form>
+      <p class="zoek-privacy">Zoeken gebeurt in je eigen browser. Je zoekwoorden worden niet verstuurd.</p>
+      <div aria-live="polite" class="zoek-uit"></div>
+    </div>
   </div>
   <nav class="menu" id="menu" aria-label="Hoofdmenu">
     <div class="wrap">
@@ -80,6 +98,9 @@
         <li><a href="../../regels-en-rechten/"><strong>Regels en rechten</strong><span>Poortwachter, privacy, UWV en de WIA</span></a></li>
         <li><a href="../../werkgevers/"><strong>Voor werkgevers</strong><span>Je rol en wat je wel en niet mag vragen</span></a></li>
         <li><a href="../../richtlijnen/"><strong>Richtlijnen</strong><span>Beroepsrichtlijnen in gewone taal</span></a></li>
+        <li><a href="../../gezond-werken/"><strong>Gezond werken</strong><span>Werkdruk, ongewenst gedrag en zorgverlof</span></a></li>
+        <li><a href="../../tools/"><strong>Tools</strong><span>Planner, rekenhulp, opbouwschema en meer</span></a></li>
+        <li><a href="../../uitleg/"><strong>Uitlegplaten</strong><span>Plaatjes om samen te bekijken</span></a></li>
         <li><a href="../../hulpmiddelen/"><strong>Hulpmiddelen</strong><span>Checklists en schema's om te printen</span></a></li>
         <li><a href="../../vragen/"><strong>Vragen en woordenlijst</strong><span>Korte antwoorden en moeilijke woorden</span></a></li>
       </ul>
@@ -97,11 +118,12 @@
         </ol>
       </nav>
       <h1>Wie doet wat?</h1>
+      <div class="page-tools" id="paginatools" hidden></div>
       <div class="summary">
         <h2>In het kort</h2>
         <ul>
           <li>Als je ziek bent, kom je verschillende mensen tegen. Ze hebben elk een eigen rol.</li>
-          <li>Alleen artsen en mensen die onder hun verantwoordelijkheid werken, mogen je medische gegevens zien.</li>
+          <li>De bedrijfsarts is eindverantwoordelijk. Anderen werken onder supervisie of voeren afgebakende taken uit.</li>
           <li>Je werkgever en de casemanager horen alleen wat je wel en niet kunt.</li>
         </ul>
       </div>
@@ -109,24 +131,39 @@
   </div>
 
   <div class="band">
-    <div class="wrap"><div class="prose">
+    <div class="wrap page-grid">
+    <div class="prose">
 
+<h2 id="bij-de-arbodienst">Bij de arbodienst</h2>
 <table>
-  <thead><tr><th>Wie</th><th>Wat doet die?</th><th>Medische gegevens?</th></tr></thead>
+  <thead><tr><th>Wie</th><th>Wat doet die?</th><th>Toegang tot medische gegevens</th></tr></thead>
   <tbody>
-    <tr><td>Arbo-adviseur</td><td data-label="Wat doet die?">Spreekt je, kijkt wat je kunt en adviseert. Werkt samen met de bedrijfsarts en onder diens verantwoordelijkheid.</td><td data-label="Medische gegevens?">Ja, onder verantwoordelijkheid van de bedrijfsarts</td></tr>
-    <tr><td>Bedrijfsarts</td><td data-label="Wat doet die?">Arts voor werk en gezondheid. Beoordeelt of je kunt werken en adviseert jou en je werkgever.</td><td data-label="Medische gegevens?">Ja, met beroepsgeheim</td></tr>
-    <tr><td>Casemanager</td><td data-label="Wat doet die?">Vaste contactpersoon die je re-integratie regelt en bewaakt. Werkt vaak bij je werkgever of de arbodienst.</td><td data-label="Medische gegevens?">Nee</td></tr>
-    <tr><td>Leidinggevende of werkgever</td><td data-label="Wat doet die?">Zoekt samen met jou naar werk dat je kunt doen en betaalt je loon.</td><td data-label="Medische gegevens?">Nee</td></tr>
-    <tr><td>Arbeidsdeskundige</td><td data-label="Wat doet die?">Specialist in werk. Kijkt welk werk bij je mogelijkheden past.</td><td data-label="Medische gegevens?">Alleen wat nodig is om te weten wat je kunt</td></tr>
-    <tr><td>Re-integratiebureau</td><td data-label="Wat doet die?">Helpt bij het vinden van werk bij een andere werkgever (spoor 2).</td><td data-label="Medische gegevens?">Nee</td></tr>
-    <tr><td>Verzekeringsarts (UWV)</td><td data-label="Wat doet die?">Beoordeelt bij een WIA-aanvraag of Ziektewet-uitkering wat je nog kunt.</td><td data-label="Medische gegevens?">Ja, met beroepsgeheim</td></tr>
-    <tr><td>Huisarts en behandelaars</td><td data-label="Wat doet die?">Zijn er voor je behandeling. Geven alleen informatie aan de bedrijfsarts als jij toestemming geeft.</td><td data-label="Medische gegevens?">Ja, met beroepsgeheim</td></tr>
+    <tr><td><a class="term" href="../../vragen/woordenlijst/#t-bedrijfsarts" data-uitleg="Geregistreerd medisch specialist in arbeid en gezondheid. Is eindverantwoordelijk voor de begeleiding en adviseert werknemer en werkgever.">Bedrijfsarts</a></td><td data-label="Wat doet die?">Geregistreerd medisch specialist in arbeid en gezondheid. Is verantwoordelijk voor de bedrijfsgeneeskundige begeleiding en geeft het medische oordeel over wat je kunt.</td><td data-label="Toegang tot medische gegevens">Ja, met <a class="term" href="../../vragen/woordenlijst/#t-beroepsgeheim" data-uitleg="De plicht van artsen om niets door te vertellen over je gezondheid zonder jouw toestemming.">beroepsgeheim</a></td></tr>
+    <tr><td><a class="term" href="../../vragen/woordenlijst/#t-arboarts" data-uitleg="Arts met een BIG-registratie die in de bedrijfsgeneeskunde werkt, onder supervisie van een bedrijfsarts. Ook wel basisarts.">Arboarts</a> of basisarts</td><td data-label="Wat doet die?">Arts met een BIG-registratie die in de bedrijfsgeneeskunde werkt, onder <a class="term" href="../../vragen/woordenlijst/#t-supervisie" data-uitleg="Een arts die nog geen bedrijfsarts is, werkt onder begeleiding en verantwoordelijkheid van een bedrijfsarts.">supervisie</a> van een bedrijfsarts. Houdt een eigen professionele verantwoordelijkheid.</td><td data-label="Toegang tot medische gegevens">Ja, met beroepsgeheim</td></tr>
+    <tr><td>Arts in opleiding tot bedrijfsarts (<a class="term" href="../../vragen/woordenlijst/#t-aios" data-uitleg="Arts in opleiding tot specialist. Een AIOS bedrijfsgeneeskunde wordt bedrijfsarts en werkt onder supervisie.">AIOS</a>)</td><td data-label="Wat doet die?">Arts die de opleiding tot bedrijfsarts volgt en onder supervisie werkt.</td><td data-label="Toegang tot medische gegevens">Ja, met beroepsgeheim</td></tr>
+    <tr><td>Taakgedelegeerde professional</td><td data-label="Wat doet die?">Bijvoorbeeld een <a class="term" href="../../vragen/woordenlijst/#t-arbo-adviseur" data-uitleg="Professional die afgebakende taken uitvoert in opdracht van de bedrijfsarts (taakdelegatie). De bedrijfsarts blijft eindverantwoordelijk.">arbo-adviseur</a>, praktijkondersteuner of verpleegkundige. Voert afgebakende taken uit in opdracht van de bedrijfsarts.</td><td data-label="Toegang tot medische gegevens">Alleen wat nodig is voor de taak die de bedrijfsarts heeft gegeven</td></tr>
+    <tr><td><a class="term" href="../../vragen/woordenlijst/#t-casemanager" data-uitleg="Je vaste contactpersoon die je re-integratie regelt en bewaakt.">Casemanager</a> namens je werkgever</td><td data-label="Wat doet die?">Bewaakt de afspraken en het proces van <a class="term" href="../../vragen/woordenlijst/#t-re-integratie" data-uitleg="Terugkeer naar werk na ziekte.">re-integratie</a>.</td><td data-label="Toegang tot medische gegevens">Nee, vanuit deze rol geen toegang tot het medische dossier</td></tr>
+    <tr><td>Arbeidsdeskundige</td><td data-label="Wat doet die?">Vergelijkt wat je volgens de bedrijfsarts kunt met wat je werk vraagt, en onderzoekt welk werk past.</td><td data-label="Toegang tot medische gegevens">Geen diagnose. Wel de beschrijving van wat je kunt.</td></tr>
+  </tbody>
+</table>
+<p>De medische gegevens in de tabel gaan over toegang vanuit die rol. Een functietitel zegt niet altijd wat iemand mag. Vraag gerust wie je spreekt en wie de verantwoordelijke bedrijfsarts is.</p>
+
+<h2 id="bij-je-werkgever-uwv-en-in-de-zorg">Bij je werkgever, UWV en in de zorg</h2>
+<table>
+  <thead><tr><th>Wie</th><th>Wat doet die?</th><th>Toegang tot medische gegevens</th></tr></thead>
+  <tbody>
+    <tr><td>Leidinggevende of werkgever</td><td data-label="Wat doet die?">Zoekt samen met jou naar werk dat je kunt doen en betaalt je loon.</td><td data-label="Toegang tot medische gegevens">Nee</td></tr>
+    <tr><td>Re-integratiebureau</td><td data-label="Wat doet die?">Helpt bij het vinden van werk bij een andere werkgever (spoor 2).</td><td data-label="Toegang tot medische gegevens">Nee</td></tr>
+    <tr><td>Verzekeringsarts (UWV)</td><td data-label="Wat doet die?">Beoordeelt bij een WIA-aanvraag of Ziektewet-uitkering wat je nog kunt.</td><td data-label="Toegang tot medische gegevens">Ja, met beroepsgeheim</td></tr>
+    <tr><td>Arbeidsdeskundige (UWV)</td><td data-label="Wat doet die?">Kijkt bij de WIA welk werk past bij wat je volgens de verzekeringsarts kunt, en wat je daarmee kunt verdienen.</td><td data-label="Toegang tot medische gegevens">Geen diagnose. Wel de beschrijving van wat je kunt.</td></tr>
+    <tr><td>Huisarts en behandelaars</td><td data-label="Wat doet die?">Zijn er voor je behandeling. Geven alleen informatie aan de bedrijfsarts als jij toestemming geeft.</td><td data-label="Toegang tot medische gegevens">Ja, met beroepsgeheim</td></tr>
   </tbody>
 </table>
 
-<h2>Taakdelegatie</h2>
-<p>Een bedrijfsarts mag een deel van zijn werk laten doen door anderen, zoals een arbo-adviseur of praktijkondersteuner. Dat heet taakdelegatie. De vereniging van bedrijfsartsen (NVAB) heeft daar in 2025 een nieuwe leidraad voor gemaakt. De bedrijfsarts blijft verantwoordelijk, en het moet duidelijk zijn wie wat doet. Wil je de bedrijfsarts zelf spreken? Vraag ernaar.</p>
+<h2 id="taakdelegatie">Taakdelegatie</h2>
+<p>Een bedrijfsarts mag afgebakende taken laten doen door andere professionals, zoals een arbo-adviseur of praktijkondersteuner. Dat heet taakdelegatie. De taak bepaalt welke informatie die persoon nodig heeft en mag inzien. De bedrijfsarts blijft verantwoordelijk.</p>
+<p>Artsen die nog geen bedrijfsarts zijn, zoals een arboarts of een arts in opleiding, werken onder <strong>supervisie</strong> van een bedrijfsarts. Dat is iets anders dan taakdelegatie: zij zijn zelf arts en houden een eigen professionele verantwoordelijkheid.</p>
+<p>Het medische eindoordeel over wat je kunt, kan niet worden overgedragen aan iemand die geen arts is. De vereniging van bedrijfsartsen (NVAB) heeft hier in 2025 een leidraad voor gemaakt. Wil je de bedrijfsarts zelf spreken? Vraag ernaar.</p>
 
       <div class="sources">
         <h3>Bronnen</h3>
@@ -138,7 +175,17 @@
           <li><a href="https://www.uwv.nl/nl/ervaringsverhalen/stappenplan-wet-verbetering-poortwachter">UWV: stappenplan Wet verbetering poortwachter</a></li>
         </ul>
       </div>
-      <p class="checked">Laatst gecontroleerd: [MAAND JAAR]</p>
+      <p class="checked">Laatst bijgewerkt: december 2026</p>
+    </div>
+    <aside class="page-aside" aria-label="Navigatie bij deze pagina">
+      <nav class="page-toc" aria-labelledby="toc-kop">
+        <h2 id="toc-kop">Op deze pagina</h2>
+        <ul>
+          <li><a href="#bij-de-arbodienst">Bij de arbodienst</a></li>
+          <li><a href="#bij-je-werkgever-uwv-en-in-de-zorg">Bij je werkgever, UWV en in de zorg</a></li>
+          <li><a href="#taakdelegatie">Taakdelegatie</a></li>
+        </ul>
+      </nav>
 
       <nav class="section-nav" aria-labelledby="sectie-nav">
         <h2 id="sectie-nav">Alles in Regels en rechten</h2>
@@ -148,6 +195,7 @@
         <li><span>Wie doet wat?</span></li>
         <li><a href="../../regels-en-rechten/privacy/">Je medische gegevens en privacy</a></li>
         <li><a href="../../regels-en-rechten/niet-eens/">Niet eens met het advies</a></li>
+        <li><a href="../../regels-en-rechten/voorbeeldbrieven/">Voorbeeldbrieven</a></li>
         <li><a href="../../regels-en-rechten/loonsanctie/">Loonsanctie en langer loon</a></li>
         <li><a href="../../regels-en-rechten/ziektewet/">Ziektewet en het vangnet</a></li>
         <li><a href="../../regels-en-rechten/wia/">Na 104 weken: de WIA</a></li>
@@ -157,7 +205,8 @@
         <li><a href="../../regels-en-rechten/ziek-door-werk/">Ziek door je werk</a></li>
       </ul>
       </nav>
-    </div></div>
+    </aside>
+    </div>
   </div>
 
 </main>
@@ -166,9 +215,12 @@
   <div class="wrap">
     <p class="disclaimer">Deze site geeft algemene informatie, geen persoonlijk medisch advies. Heb je klachten? Ga naar je huisarts.</p>
     <p>Deze site verkoopt niets en biedt geen diensten aan. Je kunt hier geen afspraak maken.</p>
+    <p class="tagline">Herstelwijzer: praktische informatie over ziekte, herstel en werk.</p>
     <ul class="foot-links">
       <li><a href="../../hulp-nodig/">Nu hulp nodig?</a></li>
+      <li><a href="../../taal/">Other languages</a></li>
       <li><a href="../../over-deze-site/">Over deze site</a></li>
+      <li><a href="../../verwijzen/">Voor professionals</a></li>
       <li><a href="../../disclaimer/">Disclaimer</a></li>
       <li><a href="../../privacy/">Privacy</a></li>
       <li><a href="../../toegankelijkheid/">Toegankelijkheid</a></li>

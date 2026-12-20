@@ -1,22 +1,21 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-root="../../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WIA-uitkering na 2 jaar ziekte: WGA, IVA en minder dan 35% | Herstelwijzer</title>
-<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Na 104 weken: de WIA. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste controle. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
+<meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Na 104 weken: de WIA. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste update. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
 <meta name="description" content="Wat gebeurt er na 2 jaar ziekte? Over het aanvragen van de WIA, de keuring door UWV, WGA en IVA, en wat er gebeurt als je minder dan 35% arbeidsongeschikt bent.">
 <meta name="theme-color" content="#eef3f1">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<!-- [DOMEIN] invullen zodra het domein bekend is -->
-<link rel="canonical" href="https://[DOMEIN]/regels-en-rechten/wia/">
+<link rel="canonical" href="https://werkenherstel.online/regels-en-rechten/wia/">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:site_name" content="Herstelwijzer">
 <meta property="og:title" content="Na 104 weken: de WIA">
 <meta property="og:description" content="Wat gebeurt er na 2 jaar ziekte? Over het aanvragen van de WIA, de keuring door UWV, WGA en IVA, en wat er gebeurt als je minder dan 35% arbeidsongeschikt bent.">
-<meta property="og:url" content="https://[DOMEIN]/regels-en-rechten/wia/">
-<meta property="og:image" content="https://[DOMEIN]/assets/img/deelafbeelding.png">
+<meta property="og:url" content="https://werkenherstel.online/regels-en-rechten/wia/">
+<meta property="og:image" content="https://werkenherstel.online/assets/img/deelafbeelding.png">
 <link rel="preload" href="../../assets/fonts/source-sans-3.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="../../assets/css/site.css">
 <script type="application/ld+json">
@@ -28,24 +27,23 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://[DOMEIN]/"
+      "item": "https://werkenherstel.online/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Regels en rechten",
-      "item": "https://[DOMEIN]/regels-en-rechten/"
+      "item": "https://werkenherstel.online/regels-en-rechten/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Na 104 weken: de WIA",
-      "item": "https://[DOMEIN]/regels-en-rechten/wia/"
+      "item": "https://werkenherstel.online/regels-en-rechten/wia/"
     }
   ]
 }
 </script>
-<!-- Bezoekersstatistieken zonder cookies (Cloudflare Web Analytics): code hier plakken zodra de site online staat -->
 </head>
 <body>
 
@@ -65,10 +63,30 @@
         <path d="M5 9h21l5 4.5-5 4.5H5z" fill="var(--pine)"/>
         <path d="M29 20H9l-5 4.5L9 29h20z" fill="var(--lake)"/>
       </svg>
-      Herstelwijzer
+      <span class="brand-text">Herstelwijzer<small>Praktische informatie over ziekte, herstel en werk</small></span>
     </a>
-    <a class="head-btn" href="../../#zoeken"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
+    <nav class="topnav" aria-label="Rubrieken">
+      <ul>
+        <li><a href="../../ziek-gemeld/">Ziek gemeld</a></li>
+        <li><a href="../../weer-aan-het-werk/">Weer aan het werk</a></li>
+        <li><a href="../../klachten/">Klachten A-Z</a></li>
+        <li><a href="../../regels-en-rechten/">Regels en rechten</a></li>
+        <li><a href="../../werkgevers/">Werkgevers</a></li>
+      </ul>
+    </nav>
+    <a class="head-btn" id="zoek-knop" href="../../#zoeken" aria-controls="kopzoek" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="label-wide">Zoeken</span><span class="visually-hidden">op deze site</span></a>
     <button class="head-btn" type="button" id="menu-knop" aria-expanded="false" aria-controls="menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>Menu</button>
+  </div>
+  <div class="head-search" id="kopzoek" hidden>
+    <div class="wrap">
+      <form class="search-box" role="search" data-zoek>
+        <label class="visually-hidden" for="kopzoekwoord">Zoek op deze site</label>
+        <input type="search" id="kopzoekwoord" autocomplete="off" placeholder="Bijvoorbeeld: loon, rugpijn of spoor 2">
+        <button class="btn" type="submit">Zoek</button>
+      </form>
+      <p class="zoek-privacy">Zoeken gebeurt in je eigen browser. Je zoekwoorden worden niet verstuurd.</p>
+      <div aria-live="polite" class="zoek-uit"></div>
+    </div>
   </div>
   <nav class="menu" id="menu" aria-label="Hoofdmenu">
     <div class="wrap">
@@ -80,6 +98,9 @@
         <li><a href="../../regels-en-rechten/"><strong>Regels en rechten</strong><span>Poortwachter, privacy, UWV en de WIA</span></a></li>
         <li><a href="../../werkgevers/"><strong>Voor werkgevers</strong><span>Je rol en wat je wel en niet mag vragen</span></a></li>
         <li><a href="../../richtlijnen/"><strong>Richtlijnen</strong><span>Beroepsrichtlijnen in gewone taal</span></a></li>
+        <li><a href="../../gezond-werken/"><strong>Gezond werken</strong><span>Werkdruk, ongewenst gedrag en zorgverlof</span></a></li>
+        <li><a href="../../tools/"><strong>Tools</strong><span>Planner, rekenhulp, opbouwschema en meer</span></a></li>
+        <li><a href="../../uitleg/"><strong>Uitlegplaten</strong><span>Plaatjes om samen te bekijken</span></a></li>
         <li><a href="../../hulpmiddelen/"><strong>Hulpmiddelen</strong><span>Checklists en schema's om te printen</span></a></li>
         <li><a href="../../vragen/"><strong>Vragen en woordenlijst</strong><span>Korte antwoorden en moeilijke woorden</span></a></li>
       </ul>
@@ -97,51 +118,58 @@
         </ol>
       </nav>
       <h1>Na 104 weken: de WIA</h1>
+      <div class="page-tools" id="paginatools" hidden></div>
       <div class="summary">
         <h2>In het kort</h2>
         <ul>
           <li>Ben je na bijna 2 jaar nog ziek? Dan vraag je zelf een WIA-uitkering aan, uiterlijk in week 93.</li>
           <li>UWV bekijkt hoeveel je nog kunt verdienen. Ben je minder dan 35% arbeidsongeschikt, dan krijg je geen WIA.</li>
-          <li>Er zijn twee soorten WIA: de WGA (je kunt nog deels werken) en de IVA (je kunt niet of bijna niet meer werken).</li>
+          <li>De WGA is voor wie gedeeltelijk arbeidsongeschikt is, of volledig met kans op verbetering. De IVA is voor wie volledig en duurzaam arbeidsongeschikt is.</li>
         </ul>
       </div>
     </div>
   </div>
 
   <div class="band">
-    <div class="wrap"><div class="prose">
+    <div class="wrap page-grid">
+    <div class="prose">
 
-<h2>De WIA aanvragen</h2>
+<h2 id="de-wia-aanvragen">De WIA aanvragen</h2>
 <ul>
   <li>In week 88 van je ziekte krijg je een brief van UWV.</li>
-  <li>Daarna heb je 6 weken om de WIA aan te vragen, uiterlijk in week 93. De datum staat in de brief.</li>
-  <li>Je stuurt het re-integratieverslag mee.</li>
+  <li>Daarna heb je 6 weken om de WIA aan te vragen, uiterlijk in week 93. Houd de uiterste datum aan die in de brief van UWV staat.</li>
+  <li>Je stuurt het <a class="term" href="../../vragen/woordenlijst/#t-re-integratieverslag" data-uitleg="Alle documenten over je re-integratie samen. Nodig voor de WIA-aanvraag.">re-integratieverslag</a> mee.</li>
   <li>Vraag je te laat aan? Dan kan het zijn dat je een tijd geen inkomen hebt.</li>
 </ul>
 
-<h2>De beoordeling</h2>
-<p>UWV kijkt eerst of jij en je werkgever genoeg hebben gedaan aan je re-integratie. Daarna volgen meestal twee gesprekken: één met een verzekeringsarts over je gezondheid, en één met een arbeidsdeskundige over je mogelijkheden in werk. <a href="../../regels-en-rechten/gesprek-uwv/">Lees hoe die gesprekken gaan</a>.</p>
+<h2 id="de-beoordeling">De beoordeling</h2>
+<p>UWV kijkt eerst of jij en je werkgever genoeg hebben gedaan aan je re-integratie. Daarna volgen meestal twee gesprekken: één met een verzekeringsarts over je gezondheid, en één met een <a class="term" href="../../vragen/woordenlijst/#t-arbeidsdeskundige" data-uitleg="Specialist in werk. Kijkt welk werk past bij wat je kunt.">arbeidsdeskundige</a> over je mogelijkheden in werk. <a href="../../regels-en-rechten/gesprek-uwv/">Lees hoe die gesprekken gaan</a>.</p>
 <p>UWV berekent dan hoeveel je nog kunt verdienen, vergeleken met vroeger. Dat verschil is je percentage arbeidsongeschiktheid.</p>
 
-<h2>Wat zijn de uitkomsten?</h2>
+<h2 id="wat-zijn-de-uitkomsten">Wat zijn de uitkomsten?</h2>
+<p>De WIA bestaat uit twee regelingen. De <strong>WGA</strong> is voor mensen die gedeeltelijk <a class="term" href="../../vragen/woordenlijst/#t-arbeidsongeschikt" data-uitleg="Je kunt door ziekte niet of minder werken en verdienen dan vroeger.">arbeidsongeschikt</a> zijn, of volledig arbeidsongeschikt met nog mogelijkheden tot verbetering. De <strong>IVA</strong> is voor mensen die volledig en duurzaam arbeidsongeschikt zijn.</p>
 <table>
-  <thead><tr><th>Uitkomst</th><th>Wat betekent het?</th></tr></thead>
+  <thead><tr><th>Arbeidsongeschiktheid</th><th>Uitkomst, als je ook aan de andere voorwaarden voldoet</th></tr></thead>
   <tbody>
-    <tr><td>Minder dan 35%</td><td data-label="Wat betekent het?">Geen WIA-uitkering. Je blijft in dienst en kijkt met je werkgever hoe je kunt blijven werken, bijvoorbeeld in een aangepaste functie.</td></tr>
-    <tr><td>35% tot 80%</td><td data-label="Wat betekent het?">WGA-uitkering: je bent gedeeltelijk arbeidsongeschikt en kunt nog (deels) werken.</td></tr>
-    <tr><td>80% of meer, met kans op herstel</td><td data-label="Wat betekent het?">WGA-uitkering: je bent tijdelijk volledig arbeidsongeschikt.</td></tr>
-    <tr><td>80% of meer, weinig of geen kans op herstel</td><td data-label="Wat betekent het?">IVA-uitkering: je bent volledig en duurzaam arbeidsongeschikt.</td></tr>
+    <tr><td>Minder dan 35%</td><td data-label="Uitkomst, als je ook aan de andere voorwaarden voldoet">Geen WIA-uitkering. Je blijft in dienst en kijkt met je werkgever hoe je kunt blijven werken, bijvoorbeeld in een aangepaste functie.</td></tr>
+    <tr><td>35% tot minder dan 80%</td><td data-label="Uitkomst, als je ook aan de andere voorwaarden voldoet">WGA: je bent gedeeltelijk arbeidsongeschikt.</td></tr>
+    <tr><td>80% tot 100%, niet duurzaam</td><td data-label="Uitkomst, als je ook aan de andere voorwaarden voldoet">WGA: je bent volledig arbeidsongeschikt, maar er is kans op verbetering.</td></tr>
+    <tr><td>80% tot 100%, duurzaam</td><td data-label="Uitkomst, als je ook aan de andere voorwaarden voldoet">IVA: je bent volledig en duurzaam arbeidsongeschikt.</td></tr>
   </tbody>
 </table>
+
+<h3>Hoe wordt het percentage berekend?</h3>
+<p>UWV beoordeelt hoeveel je met je beperkingen nog kunt verdienen. Daarbij wordt ook gekeken naar de verwachting voor de toekomst. Het percentage arbeidsongeschiktheid kun je niet rechtstreeks afleiden uit het aantal uur dat je minder werkt.</p>
+<p><strong>Een vereenvoudigd voorbeeld.</strong> Je verdiende vóór je ziekte € 4.000 per maand. Volgens UWV kun je met <a class="term" href="../../vragen/woordenlijst/#t-passend-werk" data-uitleg="Werk dat past bij wat je nog kunt, ook als het ander werk is.">passend werk</a> nog € 2.400 verdienen. Het verschil is € 1.600. Dat is 40% van je vroegere inkomen. In dit voorbeeld ben je 40% arbeidsongeschikt.</p>
 <p>Hoe hoog de uitkering is, hangt af van je situatie. Bekijk de <a href="https://www.uwv.nl/nl/wia/wia-aanvragen">informatie van UWV</a> voor de bedragen.</p>
 
-<h2>Hoe lang duurt het?</h2>
+<h2 id="hoe-lang-duurt-het">Hoe lang duurt het?</h2>
 <p>UWV kan het druk hebben. Dan duurt een beslissing soms langer dan 16 weken. Je kunt dan vaak een voorschot op je uitkering krijgen.</p>
 
-<h2>60 jaar of ouder?</h2>
+<h2 id="60-jaar-of-ouder">60 jaar of ouder?</h2>
 <p>Ben je 2 jaar ziek op of na 1 september 2025, en ben je dan 60 jaar of ouder? Dan kun je in overleg met je werkgever kiezen voor een eenvoudigere WIA-beoordeling.</p>
 
-<h2>Niet eens met de beslissing?</h2>
+<h2 id="niet-eens-met-de-beslissing">Niet eens met de beslissing?</h2>
 <p>Dan kun je bezwaar maken bij UWV. Doe dat binnen 6 weken na de datum van de beslissing. Vraag zo nodig hulp bij het <a href="https://www.juridischloket.nl">Juridisch Loket</a>.</p>
 
       <div class="sources">
@@ -155,7 +183,20 @@
           <li><a href="https://www.juridischloket.nl/werk-en-inkomen/ziekte-en-zwangerschap/WIA-uitkering/">Juridisch Loket: heb ik recht op een WIA-uitkering?</a></li>
         </ul>
       </div>
-      <p class="checked">Laatst gecontroleerd: [MAAND JAAR]</p>
+      <p class="checked">Laatst bijgewerkt: december 2026</p>
+    </div>
+    <aside class="page-aside" aria-label="Navigatie bij deze pagina">
+      <nav class="page-toc" aria-labelledby="toc-kop">
+        <h2 id="toc-kop">Op deze pagina</h2>
+        <ul>
+          <li><a href="#de-wia-aanvragen">De WIA aanvragen</a></li>
+          <li><a href="#de-beoordeling">De beoordeling</a></li>
+          <li><a href="#wat-zijn-de-uitkomsten">Wat zijn de uitkomsten?</a></li>
+          <li><a href="#hoe-lang-duurt-het">Hoe lang duurt het?</a></li>
+          <li><a href="#60-jaar-of-ouder">60 jaar of ouder?</a></li>
+          <li><a href="#niet-eens-met-de-beslissing">Niet eens met de beslissing?</a></li>
+        </ul>
+      </nav>
 
       <nav class="section-nav" aria-labelledby="sectie-nav">
         <h2 id="sectie-nav">Alles in Regels en rechten</h2>
@@ -165,6 +206,7 @@
         <li><a href="../../regels-en-rechten/wie-doet-wat/">Wie doet wat?</a></li>
         <li><a href="../../regels-en-rechten/privacy/">Je medische gegevens en privacy</a></li>
         <li><a href="../../regels-en-rechten/niet-eens/">Niet eens met het advies</a></li>
+        <li><a href="../../regels-en-rechten/voorbeeldbrieven/">Voorbeeldbrieven</a></li>
         <li><a href="../../regels-en-rechten/loonsanctie/">Loonsanctie en langer loon</a></li>
         <li><a href="../../regels-en-rechten/ziektewet/">Ziektewet en het vangnet</a></li>
         <li><span>Na 104 weken: de WIA</span></li>
@@ -174,7 +216,8 @@
         <li><a href="../../regels-en-rechten/ziek-door-werk/">Ziek door je werk</a></li>
       </ul>
       </nav>
-    </div></div>
+    </aside>
+    </div>
   </div>
 
 </main>
@@ -183,9 +226,12 @@
   <div class="wrap">
     <p class="disclaimer">Deze site geeft algemene informatie, geen persoonlijk medisch advies. Heb je klachten? Ga naar je huisarts.</p>
     <p>Deze site verkoopt niets en biedt geen diensten aan. Je kunt hier geen afspraak maken.</p>
+    <p class="tagline">Herstelwijzer: praktische informatie over ziekte, herstel en werk.</p>
     <ul class="foot-links">
       <li><a href="../../hulp-nodig/">Nu hulp nodig?</a></li>
+      <li><a href="../../taal/">Other languages</a></li>
       <li><a href="../../over-deze-site/">Over deze site</a></li>
+      <li><a href="../../verwijzen/">Voor professionals</a></li>
       <li><a href="../../disclaimer/">Disclaimer</a></li>
       <li><a href="../../privacy/">Privacy</a></li>
       <li><a href="../../toegankelijkheid/">Toegankelijkheid</a></li>
