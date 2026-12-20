@@ -3,107 +3,164 @@
 > Algemene, onafhankelijke informatie in eenvoudige taal (B1) over ziekte, verzuim, herstel en re-integratie in Nederland, voor werknemers en werkgevers. Geen persoonlijk medisch advies.
 
 ## Ik ben ziek gemeld
-- [Ik ben ziek gemeld: wat nu?](https://[DOMEIN]/ziek-gemeld/): Je bent ziek gemeld. Wat moet je doen, wat mag je werkgever vragen en wat gebeurt er als je langer ziek bent? Uitleg in gewone taal.
-- [De 104 weken stap voor stap](https://[DOMEIN]/ziek-gemeld/tijdlijn-104-weken/): Van ziekmelding tot einde loondoorbetaling na 104 weken: welke stappen komen er, wie doet wat en wat moet jij doen? De Wet verbetering poortwachter uitgelegd.
-- [Het gesprek met de arbo-adviseur](https://[DOMEIN]/ziek-gemeld/gesprek-arbo-adviseur/): Wat gebeurt er in het gesprek met de arbo-adviseur of bedrijfsarts, wat neem je mee en wat krijgt je werkgever te horen? Uitleg in gewone taal.
-- [Wat je werkgever wel en niet mag weten](https://[DOMEIN]/ziek-gemeld/wat-mag-je-werkgever-weten/): Wat mag je werkgever vragen als je je ziek meldt, en wat niet? Volgens de regels van de Autoriteit Persoonsgegevens, in gewone taal.
-- [Je rechten en plichten](https://[DOMEIN]/ziek-gemeld/rechten-en-plichten/): Wat moet je doen als je ziek bent, en waar heb je recht op? Plus: wat je kunt doen als je het niet eens bent met je werkgever of de bedrijfsarts.
-- [Loon en geld tijdens ziekte](https://[DOMEIN]/ziek-gemeld/loon/): Hoeveel loon krijg je als je ziek bent, en hoe lang? Over 70%, het minimumloon, wachtdagen en wat je doet als je loon niet wordt betaald.
-- [Ziek en je contract](https://[DOMEIN]/ziek-gemeld/contract/): Mag je werkgever je ontslaan als je ziek bent? Wat gebeurt er als je tijdelijke contract afloopt? En waarom je niet zomaar een vaststellingsovereenkomst tekent.
-- [Ziek en op vakantie](https://[DOMEIN]/ziek-gemeld/vakantie/): Mag je op vakantie als je ziek bent? Wat gebeurt er met je vakantiedagen? En wat doe je als je ziek wordt tijdens je vakantie?
-- [Ziek door een conflict op het werk](https://[DOMEIN]/ziek-gemeld/conflict/): Een conflict met je leidinggevende of collega's kan veel stress geven. Ben je dan ziek? Wat doet de bedrijfsarts, wat is een time-out en waar vind je hulp?
-- [Bijzondere situaties](https://[DOMEIN]/ziek-gemeld/bijzondere-situaties/): Ziek als uitzendkracht, oproepkracht, met een aflopend contract, met WW, door zwangerschap of door een ongeluk: wat is er anders?
+- [Ik ben ziek gemeld: wat nu?](https://werkenherstel.online/ziek-gemeld/): Je bent ziek gemeld. Wat moet je doen, wat mag je werkgever vragen en wat gebeurt er als je langer ziek bent? Uitleg in gewone taal.
+- [De 104 weken stap voor stap](https://werkenherstel.online/ziek-gemeld/tijdlijn-104-weken/): Van ziekmelding tot einde loondoorbetaling na 104 weken: welke stappen komen er, wie doet wat en wat moet jij doen? De Wet verbetering poortwachter uitgelegd.
+- [Het gesprek met de bedrijfsarts of arbodienst](https://werkenherstel.online/ziek-gemeld/gesprek-bedrijfsarts/): Met wie praat je bij de arbodienst, wat mag die persoon doen, wat neem je mee en wat krijgt je werkgever te horen? Uitleg in gewone taal.
+- [Huisarts, specialist of bedrijfsarts: wie adviseert waarover?](https://werkenherstel.online/ziek-gemeld/wie-geeft-welk-advies/): Je huisarts en specialist behandelen, de bedrijfsarts adviseert over werk. Wat als hun adviezen verschillen, en wat mag de bedrijfsarts opvragen?
+- [Wel of niet vertellen wat je hebt?](https://werkenherstel.online/ziek-gemeld/vertellen/): Je hoeft je werkgever niet te vertellen wat je hebt. Soms helpt het wel. Over voor- en nadelen, wat je kunt zeggen zonder je diagnose te noemen, en wat je werkgever ermee mag.
+- [Wat je werkgever wel en niet mag weten](https://werkenherstel.online/ziek-gemeld/wat-mag-je-werkgever-weten/): Wat mag je werkgever vragen als je je ziek meldt, en wat niet? Volgens de regels van de Autoriteit Persoonsgegevens, in gewone taal.
+- [Je rechten en plichten](https://werkenherstel.online/ziek-gemeld/rechten-en-plichten/): Wat moet je doen als je ziek bent, en waar heb je recht op? Plus: wat je kunt doen als je het niet eens bent met je werkgever of de bedrijfsarts.
+- [Loon en geld tijdens ziekte](https://werkenherstel.online/ziek-gemeld/loon/): Hoeveel loon krijg je als je ziek bent, en hoe lang? Over 70%, het minimumloon, wachtdagen en wat je doet als je loon niet wordt betaald.
+- [Ziek en je contract](https://werkenherstel.online/ziek-gemeld/contract/): Mag je werkgever je ontslaan als je ziek bent? Wat gebeurt er als je tijdelijke contract afloopt? En waarom je niet zomaar een vaststellingsovereenkomst tekent.
+- [Ziek en op vakantie](https://werkenherstel.online/ziek-gemeld/vakantie/): Mag je op vakantie als je ziek bent? Wat gebeurt er met je vakantiedagen? En wat doe je als je ziek wordt tijdens je vakantie?
+- [Ziek door een conflict op het werk](https://werkenherstel.online/ziek-gemeld/conflict/): Een conflict met je leidinggevende of collega's kan veel stress geven. Wat doet de bedrijfsarts, wat is een time-out, wat doe je bij pesten of intimidatie en waar vind je hulp?
+- [Bijzondere situaties](https://werkenherstel.online/ziek-gemeld/bijzondere-situaties/): Ziek als uitzendkracht, oproepkracht, met een aflopend contract, met WW, door zwangerschap of door een ongeluk: wat is er anders?
 
 ## Weer aan het werk
-- [Weer aan het werk: zo werkt re-integratie](https://[DOMEIN]/weer-aan-het-werk/): Wat is re-integratie, wie doet wat en waarom helpt het vaak om stap voor stap weer aan het werk te gaan? Uitleg in gewone taal.
-- [Probleemanalyse en plan van aanpak](https://[DOMEIN]/weer-aan-het-werk/plan-van-aanpak/): Wat staat er in de probleemanalyse van de bedrijfsarts en in het plan van aanpak? Wanneer maak je ze, wie tekent en wat doe je als je het oneens bent?
-- [Opbouwen in uren en taken](https://[DOMEIN]/weer-aan-het-werk/opbouwen/): Hoe bouw je je werk na ziekte rustig weer op? Met uitleg, drie voorbeeldschema's en wat arbeidstherapeutisch werken betekent.
-- [Aangepast werk en je werkplek](https://[DOMEIN]/weer-aan-het-werk/aangepast-werk/): Welke aanpassingen in je werk kunnen helpen bij je terugkeer? Over andere taken, uren, thuiswerken, hulpmiddelen en voorzieningen via UWV, zoals een jobcoach.
-- [Spoor 1 en spoor 2](https://[DOMEIN]/weer-aan-het-werk/spoor-1-en-2/): Wat betekenen spoor 1 en spoor 2 bij re-integratie? Wanneer begint spoor 2, wat doet een re-integratiebureau en wat wordt er van jou verwacht?
-- [Arbeidsdeskundig onderzoek en je mogelijkheden](https://[DOMEIN]/weer-aan-het-werk/arbeidsdeskundig-onderzoek/): Wat doet een arbeidsdeskundige, wat is een Functionele Mogelijkhedenlijst (FML) en hoe wordt beschreven wat je nog kunt in werk?
-- [Je eerste werkdag terug](https://[DOMEIN]/weer-aan-het-werk/eerste-werkdag/): Hoe bereid je je eerste werkdag na ziekte voor? Over het gesprek vooraf, wat je collega's vertelt en hoe je grenzen aangeeft.
-- [Terugval: wat nu?](https://[DOMEIN]/weer-aan-het-werk/terugval/): Wat doe je als het na een goede periode weer minder gaat? Over signalen herkennen, je schema aanpassen en opnieuw ziekmelden.
-- [Beter melden](https://[DOMEIN]/weer-aan-het-werk/beter-melden/): Wanneer en hoe meld je je beter? Wat is het verschil tussen helemaal beter en gedeeltelijk beter, en wat gebeurt er daarna?
+- [Weer aan het werk: zo werkt re-integratie](https://werkenherstel.online/weer-aan-het-werk/): Wat is re-integratie, wie doet wat en waarom helpt het vaak om stap voor stap weer aan het werk te gaan? Uitleg in gewone taal.
+- [Wat bedoelt de bedrijfsarts met belastbaarheid?](https://werkenherstel.online/weer-aan-het-werk/belastbaarheid/): Belastbaarheid is wat je op dit moment aankunt. Uitleg over benutbare mogelijkheden, klachten en beperkingen, tijdelijk of blijvend, en waarom het per functie verschilt.
+- [Waarom werken als je nog klachten hebt?](https://werkenherstel.online/weer-aan-het-werk/werken-met-klachten/): Klachten betekenen niet automatisch dat je niet kunt werken. Wanneer werken kan helpen, wanneer het te belastend is en wat de bedrijfsarts daarbij bekijkt.
+- [Wat als je behandeling nog niet is gestart?](https://werkenherstel.online/weer-aan-het-werk/behandeling-nog-niet-gestart/): Op een wachtlijst, wachten op een operatie of nog geen diagnose? Wat dat betekent voor je werk en wat je met de bedrijfsarts bespreekt.
+- [Probleemanalyse en plan van aanpak](https://werkenherstel.online/weer-aan-het-werk/plan-van-aanpak/): Wat staat er in de probleemanalyse van de bedrijfsarts en in het plan van aanpak? Wanneer maak je ze, wie tekent en wat doe je als je het oneens bent?
+- [Opbouwen in uren en taken](https://werkenherstel.online/weer-aan-het-werk/opbouwen/): Hoe bouw je je werk na ziekte rustig weer op? Met drie voorbeeldschema's, opbouwen in taken, zeven vragen om samen te evalueren en wanneer een vast schema niet past.
+- [Voorbeeld: probleemanalyse](https://werkenherstel.online/weer-aan-het-werk/voorbeeld-probleemanalyse/): Hoe ziet een probleemanalyse van de bedrijfsarts eruit? Een verzonnen voorbeeld, met per onderdeel uitleg wat er staat en waarom.
+- [Voorbeeld: plan van aanpak](https://werkenherstel.online/weer-aan-het-werk/voorbeeld-plan-van-aanpak/): Hoe ziet een plan van aanpak eruit? Een verzonnen voorbeeld met doel, afspraken, acties, casemanager en evaluatie, met uitleg per onderdeel.
+- [Aangepast werk en je werkplek](https://werkenherstel.online/weer-aan-het-werk/aangepast-werk/): Welke aanpassingen in je werk kunnen helpen bij je terugkeer? Over andere taken, uren, thuiswerken, hulpmiddelen en voorzieningen via UWV, zoals een jobcoach.
+- [Spoor 1 en spoor 2](https://werkenherstel.online/weer-aan-het-werk/spoor-1-en-2/): Wat betekenen spoor 1 en spoor 2 bij re-integratie? Wanneer begint spoor 2, wat doet een re-integratiebureau en wat wordt er van jou verwacht?
+- [Arbeidsdeskundig onderzoek en je mogelijkheden](https://werkenherstel.online/weer-aan-het-werk/arbeidsdeskundig-onderzoek/): Wat doet een arbeidsdeskundige, en wat is het verschil tussen een FML, een inzetbaarheidsprofiel (IZP), de BAR en een arbeidsdeskundig onderzoek (ADO)?
+- [Je eerste werkdag terug](https://werkenherstel.online/weer-aan-het-werk/eerste-werkdag/): Hoe bereid je je eerste werkdag na ziekte voor? Over het gesprek vooraf, wat je collega's vertelt en hoe je grenzen aangeeft.
+- [Terugval: wat nu?](https://werkenherstel.online/weer-aan-het-werk/terugval/): Wat doe je als het na een goede periode weer minder gaat? Over signalen herkennen, je schema aanpassen en opnieuw ziekmelden.
+- [Beter melden](https://werkenherstel.online/weer-aan-het-werk/beter-melden/): Wanneer en hoe meld je je beter? Wat is het verschil tussen helemaal beter en gedeeltelijk beter, en wat gebeurt er daarna?
 
 ## Herstel en revalidatie
-- [Hoe herstel werkt](https://[DOMEIN]/herstel/): Herstel gaat met ups en downs. Lees wat vaak helpt: ritme, rustig opbouwen, bewegen, goed slapen en contact houden.
-- [Energie verdelen](https://[DOMEIN]/herstel/energie/): Ben je snel moe? Lees hoe je je energie beter verdeelt over de dag en de week, met het beeld van een batterij en een energiedagboek.
-- [Dagstructuur en ritme](https://[DOMEIN]/herstel/dagstructuur/): Als je ziek thuis bent, valt je gewone ritme weg. Lees waarom een vaste dagstructuur helpt en hoe je een weekplanning maakt.
-- [Beter slapen](https://[DOMEIN]/herstel/slapen/): Slaap je slecht? Lees wat vaak helpt: een vast slaapritme, overdag naar buiten, geen cafeïne in de avond en een slaapdagboek.
-- [Bewegen](https://[DOMEIN]/herstel/bewegen/): Bewegen helpt bij herstel, ook als je klachten hebt. Lees hoe je rustig opbouwt en wat de beweegrichtlijnen zeggen.
-- [Stress, piekeren en ontspannen](https://[DOMEIN]/herstel/stress/): Veel spanning of piekeren? Lees wat je zelf kunt doen: oorzaken opschrijven, praten, ontspannen, bewegen en een vaste piekertijd.
-- [Eten, drinken, alcohol en roken](https://[DOMEIN]/herstel/leefstijl/): Wat je eet en drinkt, heeft invloed op hoe je je voelt. Lees de basis over gezond eten, alcohol, roken en waar je hulp krijgt.
-- [Pijn en herstel](https://[DOMEIN]/herstel/pijn/): Pijn betekent niet altijd schade. Lees waarom bewegen bij veel pijnklachten helpt en wanneer pijn een signaal is om naar de huisarts te gaan.
-- [Contact met je werk en mensen om je heen](https://[DOMEIN]/herstel/contact/): Waarom contact met je werk en met anderen belangrijk is als je ziek bent, en wat je wel en niet hoeft te vertellen.
-- [Revalidatie: wat is het?](https://[DOMEIN]/herstel/revalidatie/): Wat is revalidatie, wie doet het en hoe kan het helpen bij je terugkeer naar werk? Van fysiotherapie tot revalidatiecentrum.
-- [Wanneer hulp zoeken en bij wie](https://[DOMEIN]/herstel/hulp-zoeken/): Bij wie kun je terecht met lichamelijke of psychische klachten? Van huisarts en praktijkondersteuner tot fysiotherapeut, psycholoog en maatschappelijk werk.
-- [Voor partners, familie en vrienden](https://[DOMEIN]/herstel/naasten/): Is je partner, kind, ouder of vriend ziek en thuis van het werk? Lees hoe je kunt helpen, en hoe je zelf overeind blijft.
+- [Hoe herstel werkt](https://werkenherstel.online/herstel/): Herstel gaat met ups en downs. Lees wat vaak helpt: ritme, rustig opbouwen, bewegen, goed slapen en contact houden.
+- [Energie verdelen](https://werkenherstel.online/herstel/energie/): Ben je snel moe? Lees hoe je je energie beter verdeelt over de dag en de week, met het beeld van een batterij en een energiedagboek.
+- [Dagstructuur en ritme](https://werkenherstel.online/herstel/dagstructuur/): Als je ziek thuis bent, valt je gewone ritme weg. Lees waarom een vaste dagstructuur helpt en hoe je een weekplanning maakt.
+- [Beter slapen](https://werkenherstel.online/herstel/slapen/): Slaap je slecht? Lees wat vaak helpt: een vast slaapritme, overdag naar buiten, geen cafeïne in de avond en een slaapdagboek.
+- [Bewegen](https://werkenherstel.online/herstel/bewegen/): Bewegen helpt bij herstel, ook als je klachten hebt. Lees hoe je rustig opbouwt en wat de beweegrichtlijnen zeggen.
+- [Stress, piekeren en ontspannen](https://werkenherstel.online/herstel/stress/): Veel spanning of piekeren? Lees wat je zelf kunt doen: oorzaken opschrijven, praten, ontspannen, bewegen en een vaste piekertijd.
+- [Eten, drinken, alcohol en roken](https://werkenherstel.online/herstel/leefstijl/): Wat je eet en drinkt, heeft invloed op hoe je je voelt. Lees de basis over gezond eten, alcohol, roken en waar je hulp krijgt.
+- [Pijn en herstel](https://werkenherstel.online/herstel/pijn/): Pijn betekent niet altijd schade. Lees waarom bewegen bij veel pijnklachten helpt en wanneer pijn een signaal is om naar de huisarts te gaan.
+- [Contact met je werk en mensen om je heen](https://werkenherstel.online/herstel/contact/): Waarom contact met je werk en met anderen belangrijk is als je ziek bent, en wat je wel en niet hoeft te vertellen.
+- [Revalidatie: wat is het?](https://werkenherstel.online/herstel/revalidatie/): Wat is revalidatie, wie doet het en hoe kan het helpen bij je terugkeer naar werk? Van fysiotherapie tot revalidatiecentrum.
+- [Wanneer hulp zoeken en bij wie](https://werkenherstel.online/herstel/hulp-zoeken/): Bij wie kun je terecht met lichamelijke of psychische klachten? Van huisarts en praktijkondersteuner tot fysiotherapeut, psycholoog en maatschappelijk werk.
+- [Voor partners, familie en vrienden](https://werkenherstel.online/herstel/naasten/): Is je partner, kind, ouder of vriend ziek en thuis van het werk? Lees hoe je kunt helpen, en hoe je zelf overeind blijft.
+- [Als je collega ziek is](https://werkenherstel.online/herstel/collegas/): Wat kun je als collega doen als iemand ziek thuis zit of weer begint? Over contact houden, niet doorvragen, werk overnemen en de terugkeer.
 
 ## Klachten en werk A-Z
-- [Klachten en werk A-Z](https://[DOMEIN]/klachten/): Van rugpijn tot burn-out en van long covid tot de overgang: per klacht uitleg over werken, herstel en wat je met je werkgever kunt bespreken.
-- [Overspanning en burn-out](https://[DOMEIN]/klachten/overspanning-en-burn-out/): Overspannen of een burn-out? Wat het is, hoe je weer aan het werk gaat en wat je met je werkgever kunt bespreken.
-- [Depressie](https://[DOMEIN]/klachten/depressie/): Depressie en werk: wat het is, wat helpt bij herstel en terugkeer naar werk, en wanneer je direct hulp zoekt.
-- [Angstklachten](https://[DOMEIN]/klachten/angst/): Last van angst of paniekaanvallen? Wat het is, wat helpt en hoe je stap voor stap weer aan het werk gaat.
-- [Na een schokkende gebeurtenis](https://[DOMEIN]/klachten/schokkende-gebeurtenis/): Iets heftigs meegemaakt, op je werk of daarbuiten? Wat normaal is, wanneer het PTSS kan zijn en wat helpt bij terugkeer naar werk.
-- [Werken met een psychische aandoening](https://[DOMEIN]/klachten/psychische-aandoening/): Werken met een langdurige psychische aandoening: waarom werk vaak helpt, en welke begeleiding en aanpassingen mogelijk zijn.
-- [Lage rugpijn en hernia](https://[DOMEIN]/klachten/rugpijn/): Lage rugpijn of een hernia: waarom in beweging blijven helpt, hoe je (aangepast) blijft werken en wanneer je naar de huisarts gaat.
-- [Klachten aan arm, nek of schouder](https://[DOMEIN]/klachten/arm-nek-schouder/): Pijn of stijfheid in arm, nek of schouder (KANS, vroeger RSI)? Wat helpt en hoe je je werk en werkplek kunt aanpassen.
-- [Artrose van heup of knie](https://[DOMEIN]/klachten/artrose/): Artrose in heup of knie: waarom bewegen helpt en welke aanpassingen in je werk kunnen helpen.
-- [Reuma](https://[DOMEIN]/klachten/reuma/): Werken met reuma (reumatoïde artritis): omgaan met opvlammingen, moeheid en aanpassingen in je werk.
-- [Whiplash](https://[DOMEIN]/klachten/whiplash/): Nekklachten na een ongeluk (whiplash): wat helpt en hoe je rustig weer aan het werk gaat.
-- [CRPS (complex regionaal pijnsyndroom)](https://[DOMEIN]/klachten/crps/): CRPS na een letsel of operatie: wat het is en hoe je in overleg met je behandelaar weer aan het werk gaat.
-- [Hartinfarct en hartrevalidatie](https://[DOMEIN]/klachten/hart/): Na een hartinfarct weer aan het werk: wat hartrevalidatie is, wat helpt en wat je met je werkgever bespreekt.
-- [Hartfalen](https://[DOMEIN]/klachten/hartfalen/): Werken met hartfalen: omgaan met moeheid en benauwdheid, en welke aanpassingen kunnen helpen.
-- [Beroerte en hersenletsel](https://[DOMEIN]/klachten/beroerte-en-hersenletsel/): Werken na een beroerte of ander hersenletsel (NAH): ook onzichtbare gevolgen zoals moeheid en concentratie, en wat helpt.
-- [Migraine](https://[DOMEIN]/klachten/migraine/): Werken met migraine: wat je kunt doen bij een aanval, en welke aanpassingen op het werk helpen.
-- [Multiple sclerose (MS)](https://[DOMEIN]/klachten/ms/): Werken met MS: omgaan met wisselende klachten en moeheid, en welke aanpassingen helpen.
-- [Kanker en werk](https://[DOMEIN]/klachten/kanker/): Werken tijdens of na de behandeling van kanker: omgaan met moeheid, rustig opbouwen en wat je met je werkgever bespreekt.
-- [Long covid (post-covid)](https://[DOMEIN]/klachten/long-covid/): Klachten na corona die blijven (long covid): energie verdelen, rustig opbouwen en wat je met je werkgever bespreekt.
-- [Langdurige vermoeidheid (ME/CVS, Q-koorts)](https://[DOMEIN]/klachten/langdurige-vermoeidheid/): Al lang erg moe, zoals bij ME/CVS of na Q-koorts? Over energie verdelen, voorzichtig opbouwen en de richtlijnen.
-- [Chronisch ziek en werken](https://[DOMEIN]/klachten/chronisch-ziek/): Werken met een chronische ziekte: hoe je werk en ziekte combineert, welke aanpassingen en voorzieningen er zijn.
-- [Diabetes](https://[DOMEIN]/klachten/diabetes/): Werken met diabetes: ruimte voor eten, meten en medicijnen, en waar je op let bij ploegendiensten.
-- [Astma en COPD](https://[DOMEIN]/klachten/astma-en-copd/): Astma of COPD en werk: wanneer je werk klachten geeft, wat helpt en welke aanpassingen nodig kunnen zijn.
-- [Darmziekten (Crohn en colitis)](https://[DOMEIN]/klachten/darmziekten/): Werken met de ziekte van Crohn of colitis ulcerosa: omgaan met opvlammingen en praktische aanpassingen.
-- [Slechthorendheid en oorsuizen](https://[DOMEIN]/klachten/slechthorend-en-oorsuizen/): Slecht horen of oorsuizen (tinnitus) en werk: lawaai, gehoorbescherming en aanpassingen.
-- [Zwangerschap, bevalling en werk](https://[DOMEIN]/klachten/zwangerschap/): Zwanger of net bevallen en aan het werk: risico's in je werk, aanpassingen, kolven en wat er geldt als je ziek bent.
-- [Overgang en werk](https://[DOMEIN]/klachten/overgang/): Last van de overgang op je werk? Opvliegers, slecht slapen en concentratie: wat helpt en wat je kunt bespreken.
+- [Klachten en werk A-Z](https://werkenherstel.online/klachten/): Van rugpijn tot burn-out en van long covid tot herstel na een operatie: per klacht uitleg over werken, lastige taken, herstel en wanneer je hulp nodig hebt.
+- [Overspanning en burn-out](https://werkenherstel.online/klachten/overspanning-en-burn-out/): Overspannen of een burn-out? Wat het is, de fasen van herstel, hoe je weer aan het werk gaat en wat je met je werkgever kunt bespreken.
+- [Stress door werk](https://werkenherstel.online/klachten/stress-door-werk/): Veel spanning door je werk, maar (nog) niet ziek? Wat je kunt doen, wat je werkgever moet doen en wanneer je naar de bedrijfsarts gaat.
+- [Depressie](https://werkenherstel.online/klachten/depressie/): Depressie en werk: wat het is, wat helpt bij herstel en terugkeer naar werk, en wanneer je direct hulp zoekt.
+- [Angstklachten](https://werkenherstel.online/klachten/angst/): Last van angst of paniekaanvallen? Wat het is, wat helpt en hoe je stap voor stap weer aan het werk gaat.
+- [Schokkende gebeurtenis en PTSS](https://werkenherstel.online/klachten/schokkende-gebeurtenis/): Iets heftigs meegemaakt, op je werk of daarbuiten? Wat normaal is, wanneer het PTSS kan zijn, wat helpt en hoe je teruggaat naar werk.
+- [Werken met een psychische aandoening](https://werkenherstel.online/klachten/psychische-aandoening/): Werken met een langdurige psychische aandoening: waarom werk vaak helpt, en welke begeleiding en aanpassingen mogelijk zijn.
+- [ADHD](https://werkenherstel.online/klachten/adhd/): Werken met ADHD: omgaan met concentratie, planning en prikkels, en welke aanpassingen kunnen helpen.
+- [Autisme](https://werkenherstel.online/klachten/autisme/): Werken met autisme: voorspelbaarheid, prikkels en duidelijke communicatie, en welke ondersteuning er is.
+- [Rouw en verlies](https://werkenherstel.online/klachten/rouw-en-verlies/): Iemand verloren die belangrijk voor je is? Wat rouw met je kan doen, en hoe werk en rouw samengaan.
+- [Alcohol, drugs en verslaving](https://werkenherstel.online/klachten/alcohol-drugs-en-verslaving/): Problemen met alcohol, drugs of andere verslaving? Wat het betekent voor je werk, wie je kan helpen en wat vertrouwelijk blijft.
+- [Lage rugpijn](https://werkenherstel.online/klachten/rugpijn/): Lage rugpijn: waarom in beweging blijven helpt, hoe je (aangepast) blijft werken en wanneer je direct naar de huisarts gaat.
+- [Hernia en uitstralende pijn](https://werkenherstel.online/klachten/hernia/): Een hernia in je rug of nek, met pijn die uitstraalt naar je been of arm: wat het is, wat helpt en hoe je werk aanpast.
+- [Klachten aan arm, nek of schouder](https://werkenherstel.online/klachten/arm-nek-schouder/): Pijn of stijfheid in arm, nek of schouder (KANS, vroeger RSI)? Wat helpt en hoe je je werk en werkplek kunt aanpassen.
+- [Schouderklachten](https://werkenherstel.online/klachten/schouderklachten/): Pijn of stijfheid in je schouder: wat helpt, welke taken lastig zijn en hoe je werk kunt aanpassen.
+- [Knieklachten](https://werkenherstel.online/klachten/knieklachten/): Pijn in je knie, bijvoorbeeld na een blessure of door slijtage: wat helpt en welke taken je werk kunnen aanpassen.
+- [Artrose (heup, knie of hand)](https://werkenherstel.online/klachten/artrose/): Artrose in heup, knie of hand: waarom bewegen helpt en welke aanpassingen in je werk kunnen helpen.
+- [Reuma](https://werkenherstel.online/klachten/reuma/): Werken met reuma (reumatoïde artritis): omgaan met ochtendstijfheid, opvlammingen, moeheid en aanpassingen in je werk.
+- [Whiplash](https://werkenherstel.online/klachten/whiplash/): Nekklachten na een ongeluk (whiplash): wat helpt en hoe je rustig weer aan het werk gaat.
+- [CRPS (complex regionaal pijnsyndroom)](https://werkenherstel.online/klachten/crps/): CRPS na een letsel of operatie: wat het is en hoe je in overleg met je behandelaars weer aan het werk gaat.
+- [Chronische pijn](https://werkenherstel.online/klachten/chronische-pijn/): Al lang pijn, ook als er geen schade meer is? Over omgaan met pijn, je activiteiten verdelen en blijven werken.
+- [Fibromyalgie](https://werkenherstel.online/klachten/fibromyalgie/): Werken met fibromyalgie: omgaan met pijn en moeheid, en welke aanpassingen kunnen helpen.
+- [Hartinfarct en hartrevalidatie](https://werkenherstel.online/klachten/hart/): Na een hartinfarct weer aan het werk: wat hartrevalidatie is, wat helpt en wat je met je werkgever bespreekt.
+- [Hartfalen](https://werkenherstel.online/klachten/hartfalen/): Werken met hartfalen: welke klachten spoed vragen, hoe je met moeheid en benauwdheid omgaat en welke aanpassingen kunnen helpen.
+- [Astma en COPD](https://werkenherstel.online/klachten/astma-en-copd/): Astma of COPD en werk: wanneer je werk klachten geeft, wat helpt, welke aanpassingen nodig zijn en wanneer het spoed is.
+- [Na een longembolie](https://werkenherstel.online/klachten/longembolie/): Weer aan het werk na een longembolie: omgaan met moeheid en kortademigheid, werken met bloedverdunners en wanneer het spoed is.
+- [Beroerte en hersenletsel](https://werkenherstel.online/klachten/beroerte-en-hersenletsel/): Werken na een beroerte of ander hersenletsel (NAH): ook onzichtbare gevolgen zoals moeheid en concentratie, en wat helpt.
+- [Migraine](https://werkenherstel.online/klachten/migraine/): Werken met migraine: wat je kunt doen bij een aanval, en welke aanpassingen op het werk helpen.
+- [Hoofdpijn en spanningshoofdpijn](https://werkenherstel.online/klachten/hoofdpijn/): Vaak hoofdpijn door spanning of een verkeerde werkhouding? Wat helpt, wat je op je werk kunt aanpassen en wanneer het spoed is.
+- [Multiple sclerose (MS)](https://werkenherstel.online/klachten/ms/): Werken met MS: omgaan met wisselende klachten, moeheid en warmte, en welke aanpassingen helpen.
+- [Epilepsie](https://werkenherstel.online/klachten/epilepsie/): Werken met epilepsie: veilig werken, wat collega's doen bij een aanval en wanneer 112 nodig is.
+- [Duizeligheid en evenwichtsklachten](https://werkenherstel.online/klachten/duizeligheid/): Duizelig of last van je evenwicht? Welk werk dan niet veilig is, wat helpt en wanneer je 112 belt.
+- [Slechthorendheid en oorsuizen](https://werkenherstel.online/klachten/slechthorend-en-oorsuizen/): Slecht horen of oorsuizen (tinnitus) en werk: lawaai, gehoorbescherming, communicatie en aanpassingen.
+- [Oogklachten en slecht zien](https://werkenherstel.online/klachten/oogklachten/): Last van je ogen of slecht zien? Over beeldschermwerk, hulpmiddelen en wanneer je direct naar de huisarts gaat.
+- [Long covid (langdurige klachten na corona)](https://werkenherstel.online/klachten/long-covid/): Klachten na corona die blijven: het verschil met het post-covid-syndroom, klachten die later erger worden na inspanning (PEM), energie verdelen en werk.
+- [Langdurige vermoeidheid (ME/CVS, Q-koorts)](https://werkenherstel.online/klachten/langdurige-vermoeidheid/): Al lang erg moe, zoals bij ME/CVS of na Q-koorts? Over klachten die later erger worden na inspanning (PEM), pacing en werk.
+- [Slaapproblemen](https://werkenherstel.online/klachten/slaapproblemen/): Slecht slapen, of slaperig overdag? Wat het betekent voor je werk, ploegendiensten, veiligheid en wanneer je naar de huisarts gaat.
+- [Kanker en werk](https://werkenherstel.online/klachten/kanker/): Werken tijdens of na de behandeling van kanker: moeheid, concentratie, veiligheid, rustig opbouwen en wat je met je werkgever bespreekt.
+- [Chronisch ziek en werken](https://werkenherstel.online/klachten/chronisch-ziek/): Werken met een chronische ziekte: hoe je werk en ziekte combineert, welke aanpassingen en voorzieningen er zijn.
+- [Diabetes](https://werkenherstel.online/klachten/diabetes/): Werken met diabetes: ruimte voor eten, meten en medicijnen, hypo's, nachtdiensten en veilig werken.
+- [Darmziekten (Crohn en colitis)](https://werkenherstel.online/klachten/darmziekten/): Werken met de ziekte van Crohn of colitis ulcerosa: omgaan met opvlammingen en praktische aanpassingen.
+- [Nierziekten en dialyse](https://werkenherstel.online/klachten/nierziekten-en-dialyse/): Werken met een nierziekte of dialyse: omgaan met moeheid, dialysetijden en welke aanpassingen kunnen helpen.
+- [Endometriose](https://werkenherstel.online/klachten/endometriose/): Werken met endometriose: omgaan met pijn en moeheid die wisselen met je cyclus, en welke aanpassingen helpen.
+- [Huidziekten en contacteczeem](https://werkenherstel.online/klachten/huidziekten-en-contacteczeem/): Eczeem of andere huidklachten door je werk? Over nat werk, stoffen, handschoenen en wanneer het een beroepsziekte kan zijn.
+- [Herstel na een operatie](https://werkenherstel.online/klachten/herstel-na-operatie/): Weer aan het werk na een operatie: wat het behandelteam adviseert, welke taken nog niet gaan en hoe je per persoon opbouwt.
+- [Herstel na een verkeersongeval](https://werkenherstel.online/klachten/verkeersongeval/): Herstellen na een verkeersongeval: lichamelijke en psychische klachten, weer gaan rijden, en wat je werkgever mag vragen over aansprakelijkheid.
+- [Zwangerschap, bevalling en werk](https://werkenherstel.online/klachten/zwangerschap/): Zwanger of net bevallen en aan het werk: risico's in je werk, extra pauzes, nachtdiensten, kolven en wat er geldt als je ziek bent door je zwangerschap.
+- [Overgang en werk](https://werkenherstel.online/klachten/overgang/): Last van de overgang op je werk? Opvliegers, slecht slapen en concentratie: wat helpt en wat je kunt bespreken.
 
 ## Regels en rechten
-- [De Wet verbetering poortwachter](https://[DOMEIN]/regels-en-rechten/): Wat regelt de Wet verbetering poortwachter, voor wie geldt hij en wat betekent hij voor jou als werknemer? Uitleg in gewone taal.
-- [Belangrijke documenten](https://[DOMEIN]/regels-en-rechten/documenten/): Overzicht van de documenten in je re-integratie: wat is het, wie maakt het en wanneer? Van probleemanalyse tot re-integratieverslag.
-- [Wie doet wat?](https://[DOMEIN]/regels-en-rechten/wie-doet-wat/): Overzicht van de mensen die je tegenkomt als je ziek bent: van arbo-adviseur en bedrijfsarts tot casemanager, arbeidsdeskundige en verzekeringsarts.
-- [Je medische gegevens en privacy](https://[DOMEIN]/regels-en-rechten/privacy/): Wie mag je medische gegevens zien als je ziek bent? Over het beroepsgeheim, je dossier bij de arbodienst en je recht op inzage.
-- [Niet eens met het advies](https://[DOMEIN]/regels-en-rechten/niet-eens/): Ben je het niet eens met de bedrijfsarts of met je werkgever? Over praten, een second opinion, een deskundigenoordeel bij UWV, een klacht en juridische hulp.
-- [Loonsanctie en langer loon](https://[DOMEIN]/regels-en-rechten/loonsanctie/): Wat is een loonsanctie, wanneer geeft UWV die, en wat betekent het voor jou? Plus: vrijwillig langer loon en uitstel van de WIA.
-- [Ziektewet en het vangnet](https://[DOMEIN]/regels-en-rechten/ziektewet/): Wanneer krijg je een Ziektewet-uitkering van UWV? Bijvoorbeeld als je ziek uit dienst gaat, flexwerker bent of in een vangnetsituatie zit.
-- [Na 104 weken: de WIA](https://[DOMEIN]/regels-en-rechten/wia/): Wat gebeurt er na 2 jaar ziekte? Over het aanvragen van de WIA, de keuring door UWV, WGA en IVA, en wat er gebeurt als je minder dan 35% arbeidsongeschikt bent.
-- [Het gesprek bij UWV](https://[DOMEIN]/regels-en-rechten/gesprek-uwv/): Wat kun je verwachten van de gesprekken bij UWV voor de WIA? Over de verzekeringsarts, de arbeidsdeskundige en hoe je je voorbereidt.
-- [Ontslag na 2 jaar ziekte](https://[DOMEIN]/regels-en-rechten/ontslag-na-2-jaar/): Wat gebeurt er met je contract na 2 jaar ziekte? Over ontslag via UWV, ontslag in overleg en de transitievergoeding.
-- [Zelfstandig en ziek](https://[DOMEIN]/regels-en-rechten/zelfstandig/): Als zelfstandige heb je geen werkgever die je loon doorbetaalt. Over een arbeidsongeschiktheidsverzekering, de plannen voor een verplichte verzekering en waar je hulp vindt.
-- [Ziek door je werk](https://[DOMEIN]/regels-en-rechten/ziek-door-werk/): Ben je ziek geworden door je werk, of had je een ongeluk op je werk? Over beroepsziekten, melden en wat je kunt doen.
+- [De Wet verbetering poortwachter](https://werkenherstel.online/regels-en-rechten/): Wat regelt de Wet verbetering poortwachter, voor wie geldt hij en wat betekent hij voor jou als werknemer? Uitleg in gewone taal.
+- [Belangrijke documenten](https://werkenherstel.online/regels-en-rechten/documenten/): Overzicht van de documenten in je re-integratie: wat is het, wie maakt het en wanneer? Van probleemanalyse tot re-integratieverslag.
+- [Wie doet wat?](https://werkenherstel.online/regels-en-rechten/wie-doet-wat/): Overzicht van de mensen die je tegenkomt als je ziek bent: van bedrijfsarts, arboarts en taakgedelegeerde tot casemanager, arbeidsdeskundige en verzekeringsarts.
+- [Je medische gegevens en privacy](https://werkenherstel.online/regels-en-rechten/privacy/): Wie mag je medische gegevens zien als je ziek bent? Over het beroepsgeheim, je dossier bij de arbodienst en je recht op inzage.
+- [Niet eens met het advies](https://werkenherstel.online/regels-en-rechten/niet-eens/): Ben je het niet eens met de bedrijfsarts of met je werkgever? Een keuzehulp: wanneer kies je een second opinion, een deskundigenoordeel bij UWV, een klacht of juridische hulp?
+- [Voorbeeldbrieven](https://werkenherstel.online/regels-en-rechten/voorbeeldbrieven/): Gratis voorbeeldbrieven om te kopiëren: je medisch dossier opvragen bij de arbodienst, een second opinion vragen en je visie op het plan van aanpak geven. Plus links naar de brieven van het Juridisch Loket.
+- [Loonsanctie en langer loon](https://werkenherstel.online/regels-en-rechten/loonsanctie/): Wat is een loonsanctie, wanneer geeft UWV die, en wat betekent het voor jou? Plus: vrijwillig langer loon en uitstel van de WIA.
+- [Ziektewet en het vangnet](https://werkenherstel.online/regels-en-rechten/ziektewet/): Wanneer krijg je een Ziektewet-uitkering van UWV? Bijvoorbeeld als je ziek uit dienst gaat, flexwerker bent of in een vangnetsituatie zit.
+- [Na 104 weken: de WIA](https://werkenherstel.online/regels-en-rechten/wia/): Wat gebeurt er na 2 jaar ziekte? Over het aanvragen van de WIA, de keuring door UWV, WGA en IVA, en wat er gebeurt als je minder dan 35% arbeidsongeschikt bent.
+- [Het gesprek bij UWV](https://werkenherstel.online/regels-en-rechten/gesprek-uwv/): Wat kun je verwachten van de gesprekken bij UWV voor de WIA? Over de verzekeringsarts, de arbeidsdeskundige en hoe je je voorbereidt.
+- [Ontslag na 2 jaar ziekte](https://werkenherstel.online/regels-en-rechten/ontslag-na-2-jaar/): Wat gebeurt er met je contract na 2 jaar ziekte? Over ontslag via UWV, ontslag in overleg en de transitievergoeding.
+- [Zelfstandig en ziek](https://werkenherstel.online/regels-en-rechten/zelfstandig/): Als zelfstandige heb je geen werkgever die je loon doorbetaalt. Over een arbeidsongeschiktheidsverzekering, de plannen voor een verplichte verzekering en waar je hulp vindt.
+- [Ziek door je werk](https://werkenherstel.online/regels-en-rechten/ziek-door-werk/): Ben je ziek geworden door je werk, of had je een ongeluk op je werk? Over beroepsziekten, melden en wat je kunt doen.
 
 ## Voor werkgevers
-- [Jouw rol bij verzuim](https://[DOMEIN]/werkgevers/): Wat moet je als werkgever doen als een werknemer ziek is? Overzicht van je verplichtingen: loon, re-integratie, bedrijfsarts en privacy.
-- [De eerste week](https://[DOMEIN]/werkgevers/eerste-week/): Een werknemer meldt zich ziek. Wat doe je in de eerste week? Van ziekmelding aannemen tot melden bij de arbodienst en contact afspreken.
-- [Wat je wel en niet mag vragen](https://[DOMEIN]/werkgevers/wat-mag-je-vragen/): Wat mag je als werkgever vragen en vastleggen als een werknemer ziek is? De regels van de Autoriteit Persoonsgegevens op een rij.
-- [Het verzuimgesprek](https://[DOMEIN]/werkgevers/verzuimgesprek/): Hoe voer je een goed gesprek met een zieke werknemer? Met voorbeeldvragen die wel kunnen, en wat je beter niet zegt.
-- [Contact houden](https://[DOMEIN]/werkgevers/contact-houden/): Hoe vaak en hoe houd je contact met een zieke werknemer? Tips voor betrokken contact zonder druk.
-- [Re-integratie organiseren](https://[DOMEIN]/werkgevers/re-integratie/): Hoe organiseer je als werkgever de re-integratie van een zieke werknemer? Over casemanager, plan van aanpak, passend werk en spoor 2.
-- [Loonsanctie voorkomen](https://[DOMEIN]/werkgevers/loonsanctie/): Hoe voorkom je als werkgever een loonsanctie van UWV? Wat UWV beoordeelt, veelgemaakte fouten en hoe je je dossier op orde houdt.
-- [Kosten en verzekeringen](https://[DOMEIN]/werkgevers/kosten-en-verzekeringen/): Wat kost verzuim en hoe kun je je verzekeren? Over verzuimverzekering, eigenrisicodragerschap, de no-riskpolis en vergoedingen van UWV.
-- [Werkplek aanpassen](https://[DOMEIN]/werkgevers/werkplek/): Hoe pas je de werkplek aan zodat je werknemer eerder terug kan? Over aanpassingen, hulpmiddelen, de jobcoach en vergoedingen van UWV.
-- [Conflict en ziekte](https://[DOMEIN]/werkgevers/conflict/): Een werknemer meldt zich ziek na een conflict. Wat doe je? Over de rol van de bedrijfsarts, een time-out, mediation en wat je beter niet doet.
-- [Preventie en gezond werken](https://[DOMEIN]/werkgevers/preventie/): Wat moet je als werkgever doen om verzuim te voorkomen? Over de RI&E, de preventiemedewerker, het PAGO, het spreekuur van de bedrijfsarts en werkdruk.
-- [Na 104 weken](https://[DOMEIN]/werkgevers/na-104-weken/): Wat gebeurt er na 104 weken ziekte voor jou als werkgever? Over de WIA-aanvraag, de toets van UWV, ontslag en de transitievergoeding.
+- [Jouw rol bij verzuim](https://werkenherstel.online/werkgevers/): Wat moet je als werkgever doen als een werknemer ziek is? Overzicht van je verplichtingen: loon, re-integratie, bedrijfsarts en privacy.
+- [De eerste week](https://werkenherstel.online/werkgevers/eerste-week/): Een werknemer meldt zich ziek. Wat doe je in de eerste week? Van ziekmelding aannemen tot melden bij de arbodienst en contact afspreken.
+- [Wat je wel en niet mag vragen](https://werkenherstel.online/werkgevers/wat-mag-je-vragen/): Wat mag je als werkgever vragen en vastleggen als een werknemer ziek is? De regels van de Autoriteit Persoonsgegevens op een rij.
+- [Het verzuimgesprek](https://werkenherstel.online/werkgevers/verzuimgesprek/): Hoe voer je een goed gesprek met een zieke werknemer? Met voorbeeldvragen die wel kunnen, en wat je beter niet zegt.
+- [Verzuimprotocol opstellen](https://werkenherstel.online/werkgevers/verzuimprotocol/): Een verzuimprotocol legt vast hoe werknemers zich ziek melden en wat jullie tijdens ziekte afspreken. Met een voorbeeld om te kopiëren en aan te passen.
+- [Het terugkeergesprek](https://werkenherstel.online/werkgevers/terugkeergesprek/): Een goed gesprek vóór of op de eerste werkdag na ziekte maakt de terugkeer makkelijker. Met een gespreksleidraad voor leidinggevenden.
+- [Contact houden](https://werkenherstel.online/werkgevers/contact-houden/): Hoe vaak en hoe houd je contact met een zieke werknemer? Tips voor betrokken contact zonder druk.
+- [Re-integratie organiseren](https://werkenherstel.online/werkgevers/re-integratie/): Hoe organiseer je als werkgever de re-integratie van een zieke werknemer? Over casemanager, plan van aanpak, passend werk en spoor 2.
+- [Loonsanctie voorkomen](https://werkenherstel.online/werkgevers/loonsanctie/): Hoe voorkom je als werkgever een loonsanctie van UWV? Wat UWV beoordeelt, veelgemaakte fouten en hoe je je dossier op orde houdt.
+- [Kosten en verzekeringen](https://werkenherstel.online/werkgevers/kosten-en-verzekeringen/): Wat kost verzuim en hoe kun je je verzekeren? Over verzuimverzekering, eigenrisicodragerschap, de no-riskpolis en vergoedingen van UWV.
+- [Werkplek aanpassen](https://werkenherstel.online/werkgevers/werkplek/): Hoe pas je de werkplek aan zodat je werknemer eerder terug kan? Over aanpassingen, hulpmiddelen, de jobcoach en vergoedingen van UWV.
+- [Conflict en ziekte](https://werkenherstel.online/werkgevers/conflict/): Een werknemer meldt zich ziek na een conflict. Wat doe je? Over de rol van de bedrijfsarts, een time-out, mediation, sociale onveiligheid en de vertrouwenspersoon.
+- [Preventie en gezond werken](https://werkenherstel.online/werkgevers/preventie/): Wat moet je als werkgever doen om verzuim te voorkomen? Over de RI&E, de preventiemedewerker, het PAGO, het spreekuur van de bedrijfsarts en werkdruk.
+- [Na 104 weken](https://werkenherstel.online/werkgevers/na-104-weken/): Wat gebeurt er na 104 weken ziekte voor jou als werkgever? Over de WIA-aanvraag, de toets van UWV, ontslag en de transitievergoeding.
 
 ## Richtlijnen
-- [Wat zijn richtlijnen?](https://[DOMEIN]/richtlijnen/): Wat is een richtlijn, wie maakt die en hoe gebruiken bedrijfsartsen en verzekeringsartsen ze? Met uitleg in gewone taal en links naar de officiële teksten.
-- [Richtlijnen per onderwerp](https://[DOMEIN]/richtlijnen/per-onderwerp/): Overzicht van de richtlijnen die bedrijfsartsen en verzekeringsartsen gebruiken, per klacht. Met jaartal, link naar de officiële tekst en uitleg in gewone taal.
-- [Hoe werken bedrijfsartsen en verzekeringsartsen?](https://[DOMEIN]/richtlijnen/werkwijze/): Naast richtlijnen per klacht zijn er afspraken over hoe bedrijfsartsen en verzekeringsartsen werken. Over taakdelegatie, het dossier, conflicten, preventie en de WIA-keuring.
+- [Wat zijn richtlijnen?](https://werkenherstel.online/richtlijnen/): Wat is een richtlijn, wie maakt die en hoe gebruiken bedrijfsartsen en verzekeringsartsen ze? Met uitleg in gewone taal en links naar de officiële teksten.
+- [Richtlijnen per onderwerp](https://werkenherstel.online/richtlijnen/per-onderwerp/): Overzicht van de richtlijnen die bedrijfsartsen en verzekeringsartsen gebruiken, per klacht. Met jaartal, link naar de officiële tekst en uitleg in gewone taal.
+- [Hoe werken bedrijfsartsen en verzekeringsartsen?](https://werkenherstel.online/richtlijnen/werkwijze/): Naast richtlijnen per klacht zijn er afspraken over hoe bedrijfsartsen en verzekeringsartsen werken. Over taakdelegatie, het dossier, conflicten, preventie en de WIA-keuring.
+
+## Gezond werken
+- [Gezond blijven werken](https://werkenherstel.online/gezond-werken/): Ziekte voorkomen is beter dan genezen. Over werkdruk, ongewenst gedrag, zorgverlof en het spreekuur van de bedrijfsarts, voor werknemers en werkgevers.
+- [Werkdruk en stress](https://werkenherstel.online/gezond-werken/werkdruk-en-stress/): Te veel werk, te weinig tijd of te weinig grip? Over signalen van werkstress, wat je zelf kunt doen en wat je werkgever moet doen.
+- [Pesten, intimidatie en agressie](https://werkenherstel.online/gezond-werken/ongewenst-gedrag/): Word je gepest, geïntimideerd of bedreigd op je werk? Over wat ongewenst gedrag is, bij wie je terechtkunt en wat je werkgever moet doen.
+- [Zorg voor een naaste en verlof](https://werkenherstel.online/gezond-werken/zorgverlof/): Zorg je voor een zieke partner, kind of ouder? Over kortdurend en langdurend zorgverlof, calamiteitenverlof en het combineren van werk en zorg.
+
+## Tools
+- [Tools](https://werkenherstel.online/tools/): Gratis tools zonder registratie: Poortwachter-planner met agenda, rekenhulp loon bij ziekte, opbouwschema, gespreksvoorbereiding en meer.
+- [Poortwachter-planner](https://werkenherstel.online/tools/planner/): Vul de eerste ziektedag in en zie direct wanneer de probleemanalyse, het plan van aanpak, de 42e-weeksmelding, de eerstejaarsevaluatie en de WIA-aanvraag uiterlijk moeten. Zet alles in je agenda.
+- [Rekenhulp loon bij ziekte](https://werkenherstel.online/tools/loon/): Bereken ongeveer hoeveel brutoloon je krijgt als je ziek bent: 70% met het minimumloon als ondergrens in het eerste jaar, of het percentage uit je cao.
+- [Opbouwschema maken](https://werkenherstel.online/tools/opbouwschema/): Maak in een minuut een opbouwschema voor je terugkeer naar werk: van je huidige uren naar je doel, in gelijke stappen, met data. Om te bespreken met je werkgever en de bedrijfsarts.
+- [Gesprek voorbereiden](https://werkenherstel.online/tools/gesprek-voorbereiden/): Beantwoord een paar vragen en maak een spiekbriefje voor je gesprek met de bedrijfsarts of arbodienst, je werkgever of UWV. Om te printen of te kopiëren.
+- [Wat past bij mijn situatie?](https://werkenherstel.online/tools/situatiewijzer/): Beantwoord drie korte vragen en zie welke pagina's over ziekte, loon, re-integratie en rechten voor jouw situatie het belangrijkst zijn.
+- [Mag dat gevraagd worden?](https://werkenherstel.online/tools/privacycheck/): Tien korte vragen over wat een werkgever wel en niet mag vragen en vastleggen als een werknemer ziek is. Met uitleg bij elk antwoord.
+
+## Uitlegplaten
+- [Uitlegplaten](https://werkenherstel.online/uitleg/): Eenvoudige platen over de 104 weken, wie wat doet, privacy, draagkracht, spoor 1 en 2, opbouwen en energie. Om samen te bekijken, ook op een groot scherm.
+- [De 104 weken in één beeld](https://werkenherstel.online/uitleg/104-weken/): Alle stappen van de eerste ziektedag tot week 104 op één plaat.
+- [Wie doet wat?](https://werkenherstel.online/uitleg/wie-doet-wat/): Wie je tegenkomt als je ziek bent, en wat ieder doet.
+- [Wat hoort je werkgever?](https://werkenherstel.online/uitleg/wat-hoort-je-werkgever/): Het beroepsgeheim als filter tussen wat je de bedrijfsarts vertelt en wat je werkgever hoort.
+- [Draagkracht en draaglast](https://werkenherstel.online/uitleg/draagkracht-draaglast/): Een weegschaal om te laten zien waarom iemand uitgeput raakt, en waar je iets aan kunt doen.
+- [Spoor 1 en spoor 2](https://werkenherstel.online/uitleg/spoor-1-en-2/): Terugkeer naar werk bij je eigen werkgever of bij een andere werkgever.
+- [Rustig opbouwen](https://werkenherstel.online/uitleg/opbouwen/): Waarom geleidelijk opbouwen beter werkt dan snel.
+- [Je energie als batterij](https://werkenherstel.online/uitleg/energie/): Een batterij om te laten zien wat energie kost en wat energie geeft.
 
 ## Hulpmiddelen
-- [Hulpmiddelen om te printen](https://[DOMEIN]/hulpmiddelen/): Gratis checklists, dagboeken en schema's om te printen: voor je gesprek met de arbo-adviseur, je opbouw naar werk en voor werkgevers bij verzuim.
+- [Hulpmiddelen om te printen](https://werkenherstel.online/hulpmiddelen/): Gratis checklists, dagboeken, formulieren en schema's om te printen: voor je gesprek met de bedrijfsarts, je opbouw naar werk, de WIA en voor werkgevers bij verzuim.
 
 ## Vragen en woordenlijst
-- [Veelgestelde vragen](https://[DOMEIN]/vragen/): Korte antwoorden op veelgestelde vragen over ziekmelden, loon, het gesprek met de arbo-adviseur, privacy, re-integratie, UWV en herstel.
-- [Woordenlijst](https://[DOMEIN]/vragen/woordenlijst/): Moeilijke woorden over ziekte, verzuim en re-integratie uitgelegd in gewone taal. Van actueel oordeel tot Ziektewet.
+- [Veelgestelde vragen](https://werkenherstel.online/vragen/): Korte antwoorden op veelgestelde vragen over ziekmelden, loon, het gesprek met de bedrijfsarts, privacy, re-integratie, UWV en herstel.
+- [Woordenlijst](https://werkenherstel.online/vragen/woordenlijst/): Moeilijke woorden over ziekte, verzuim en re-integratie uitgelegd in gewone taal. Van actueel oordeel tot Ziektewet.
