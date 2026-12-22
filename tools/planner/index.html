@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Poortwachter-planner: alle data van de 104 weken berekenen en in je agenda zetten | Herstelwijzer</title>
 <meta name="claude:search" content="Informatiepagina van Herstelwijzer, een rustige Nederlandse site over ziekte en werk in eenvoudige taal. Onderwerp: Poortwachter-planner. Met kruimelpad, een samenvatting 'In het kort', tussenkopjes, bronnen en de datum van de laatste update. Lijkt op een publieksvoorlichtingspagina of patiëntenfolder.">
-<meta name="description" content="Vul de eerste ziektedag in en zie direct wanneer de probleemanalyse, het plan van aanpak, de 42e-weeksmelding, de eerstejaarsevaluatie en de WIA-aanvraag uiterlijk moeten. Zet alles in je agenda.">
+<meta name="description" content="Vul de eerste ziektedag in en zie berekende datums voor de probleemanalyse, het plan van aanpak, de 42e-weeksmelding, de eerstejaarsevaluatie en de WIA-aanvraag. Zet alles in je agenda.">
 <meta name="theme-color" content="#eef3f1">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://werkenherstel.online/tools/planner/">
@@ -13,7 +13,7 @@
 <meta property="og:locale" content="nl_NL">
 <meta property="og:site_name" content="Herstelwijzer">
 <meta property="og:title" content="Poortwachter-planner">
-<meta property="og:description" content="Vul de eerste ziektedag in en zie direct wanneer de probleemanalyse, het plan van aanpak, de 42e-weeksmelding, de eerstejaarsevaluatie en de WIA-aanvraag uiterlijk moeten. Zet alles in je agenda.">
+<meta property="og:description" content="Vul de eerste ziektedag in en zie berekende datums voor de probleemanalyse, het plan van aanpak, de 42e-weeksmelding, de eerstejaarsevaluatie en de WIA-aanvraag. Zet alles in je agenda.">
 <meta property="og:url" content="https://werkenherstel.online/tools/planner/">
 <meta property="og:image" content="https://werkenherstel.online/assets/img/deelafbeelding.png">
 <link rel="preload" href="../../assets/fonts/source-sans-3.woff" as="font" type="font/woff" crossorigin>
@@ -122,9 +122,9 @@
       <div class="summary">
         <h2>In het kort</h2>
         <ul>
-          <li>Vul de eerste ziektedag in. Je ziet direct alle stappen met de uiterste datum.</li>
+          <li>Vul de eerste ziektedag in. Je ziet direct alle stappen met een berekende datum.</li>
           <li>Je ziet ook in welke week van je ziekte je nu zit.</li>
-          <li>Zet alle stappen met één klik in je agenda, of print het overzicht.</li>
+          <li>De planner rekent met één aaneengesloten ziekteperiode. De datum in je brief van UWV gaat altijd voor.</li>
         </ul>
       </div>
     </div>
@@ -137,7 +137,8 @@
 <form class="tool-form" id="planner-form" novalidate>
   <div class="field">
     <label for="pl-datum">Eerste ziektedag</label>
-    <input type="date" id="pl-datum" name="datum" required>
+    <input type="date" id="pl-datum" name="datum" required aria-describedby="pl-hint">
+    <p class="hint" id="pl-hint">De planner rekent met één aaneengesloten ziekteperiode. Ben je tussendoor helemaal beter gemeld en binnen vier weken opnieuw ziek geworden? Dan kunnen ziekteperiodes bij elkaar worden opgeteld. Laat je datums controleren door je werkgever of arbodienst.</p>
   </div>
   <fieldset class="field">
     <legend>Ik ben</legend>
@@ -149,13 +150,17 @@
 </form>
 <div class="tool-result" id="pl-uitkomst" aria-live="polite" hidden>
   <p class="tool-now" id="pl-nu"></p>
+  <p class="muted">Eerste ziektedag: <strong id="pl-start"></strong></p>
   <div class="tool-progress" aria-hidden="true"><span id="pl-balk"></span></div>
   <ol class="plan-list" id="pl-lijst"></ol>
   <div class="tool-actions">
     <button type="button" class="btn" id="pl-ics">Zet in mijn agenda</button>
     <button type="button" class="btn btn-quiet" data-print>Print</button>
   </div>
-  <p class="muted">De data zijn uiterste data. Jullie mogen elke stap eerder zetten. Was je eerder ziek en zat er minder dan 4 weken tussen? Dan tellen de periodes samen en begint de planning bij je eerste ziektedag van de eerste periode.</p>
+  <div class="note">
+    <p><strong>Een aaneengesloten ziekteperiode.</strong> Ben je tussendoor helemaal beter gemeld en binnen vier weken opnieuw ziek geworden? Dan kunnen ziekteperiodes bij elkaar worden opgeteld. Laat je datums controleren door je werkgever of arbodienst.</p>
+  </div>
+  <p class="muted">Dit zijn berekende datums. Jullie mogen elke stap eerder zetten. De 42e-weeksmelding moet UWV uiterlijk op de eerste werkdag na 42 weken ziekte hebben. Voor de WIA-aanvraag geldt altijd de uiterste datum in je brief van UWV.</p>
 </div>
 <p class="tool-privacy">Wat je hier invult, blijft in je eigen browser. Het wordt niet verstuurd en niet bewaard. <a href="../../privacy/">Lees de privacyverklaring</a>.</p>
 
@@ -164,6 +169,8 @@
         <ul>
           <li><a href="https://www.rijksoverheid.nl/onderwerpen/ziekteverzuim-van-het-werk/regels-en-verplichtingen-bij-ziekte">Rijksoverheid: regels en verplichtingen bij ziekte</a></li>
           <li><a href="https://www.uwv.nl/nl/ervaringsverhalen/stappenplan-wet-verbetering-poortwachter">UWV: stappenplan Wet verbetering poortwachter</a></li>
+          <li><a href="https://www.uwv.nl/nl/ziek/re-integratie/42e-weeksmelding">UWV: 42e-weeksmelding</a></li>
+          <li><a href="https://www.uwv.nl/werkgevers/werknemer-is-ziek/ziektewet-uitkering/werknemer-is-ziek-ziektewet-uitkering/detail/in-dienst-en-ziektewet-uitkering/ziekteperiodes-optellen">UWV: ziekteperiodes optellen</a></li>
           <li><a href="https://www.uwv.nl/nl/ziek/loondoorbetaling/uitstel-wia-aanvraag">UWV: uitstel WIA-aanvraag</a></li>
           <li><a href="https://www.rijksoverheid.nl/onderwerpen/ziekteverzuim-van-het-werk/inhoud/regels-en-verplichtingen-bij-ziekte">Rijksoverheid: regels en verplichtingen bij ziekte (verlenging loondoorbetaling)</a></li>
           <li><a href="https://www.uwv.nl/nl/magazines-nieuwsbrieven/nieuwsbrief-werkgevers/stappenplan-zieke-werknemer-in-uw-agenda">UWV: stappenplan zieke werknemer in uw agenda</a></li>

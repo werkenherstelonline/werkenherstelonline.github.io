@@ -123,7 +123,7 @@
         <h2>In het kort</h2>
         <ul>
           <li>Vul in met hoeveel uur je begint, waar je naartoe wilt en in hoeveel weken.</li>
-          <li>Je krijgt een schema in gelijke stappen, met data. Je kunt het printen.</li>
+          <li>Je krijgt een schema in gelijke stappen, met data. Meer dan 12 uur op een dag laat de tool niet toe.</li>
           <li>Bespreek het schema altijd met je werkgever en de bedrijfsarts of de arbodienst.</li>
         </ul>
       </div>
@@ -139,19 +139,23 @@
   <div class="field"><label for="ob-van">Uren per week waarmee je begint</label><input type="number" id="ob-van" min="0" max="60" step="0.5" value="8" required></div>
   <div class="field"><label for="ob-naar">Uren per week waar je naartoe wilt</label><input type="number" id="ob-naar" min="1" max="60" step="0.5" value="32" required></div>
   <div class="field"><label for="ob-weken">In hoeveel weken?</label><input type="number" id="ob-weken" min="1" max="52" step="1" value="8" required></div>
-  <div class="field"><label for="ob-dagen">Verdeeld over hoeveel dagen per week?</label><input type="number" id="ob-dagen" min="1" max="7" step="1" value="4" required></div>
+  <div class="field"><label for="ob-dagen">Verdeeld over hoeveel dagen per week?</label><input type="number" id="ob-dagen" min="1" max="7" step="1" value="4" required aria-describedby="ob-dagen-hint">
+    <p class="hint" id="ob-dagen-hint">Dit schema gebruikt elke week hetzelfde aantal werkdagen. Ga je later meer dagen werken? Maak voor die periode een apart schema.</p></div>
   <div class="field">
     <label for="ob-stap">Hoe vaak een stap omhoog?</label>
     <select id="ob-stap"><option value="1">Elke week</option><option value="2" selected>Elke 2 weken</option><option value="3">Elke 3 weken</option></select>
   </div>
   <button type="submit" class="btn">Maak het schema</button>
   <p class="field-error" id="ob-fout" hidden>Vul alle velden in.</p>
+  <p class="field-error" id="ob-fout-uren" tabindex="-1" role="alert" hidden></p>
 </form>
 <div class="tool-result" id="ob-uitkomst" aria-live="polite" hidden>
   <table class="result-table">
     <thead><tr><th>Week</th><th>Vanaf</th><th>Uren per week</th><th>Per dag ongeveer</th><th>Taken en afspraken</th></tr></thead>
     <tbody id="ob-rijen"></tbody>
   </table>
+  <div class="note" id="ob-let" role="status" hidden></div>
+  <p class="muted">Dit schema gebruikt elke week hetzelfde aantal werkdagen. Ga je later meer dagen werken? Maak voor die periode een apart schema. Bespreek vóór elke stap of de taken lukken en of je voldoende herstelt voor de volgende werkdag.</p>
   <div class="tool-actions"><button type="button" class="btn btn-quiet" data-print>Print</button></div>
   <p class="muted">Een schema is een afspraak, geen wedstrijd. Gaat het sneller of langzamer, pas het dan samen aan. <a href="../../weer-aan-het-werk/opbouwen/">Lees meer over opbouwen en de zeven evaluatievragen</a>.</p>
 </div>
@@ -164,6 +168,7 @@
         <h3>Bronnen</h3>
         <ul>
           <li><a href="https://www.uwv.nl/nl/ervaringsverhalen/stappenplan-wet-verbetering-poortwachter">UWV: stappenplan Wet verbetering poortwachter</a></li>
+          <li><a href="https://www.rijksoverheid.nl/onderwerpen/werktijden/vraag-en-antwoord/wettelijke-regels-werktijden-en-rusttijden">Rijksoverheid: wettelijke regels werktijden en rusttijden</a></li>
         </ul>
       </div>
       <p class="checked">Laatst bijgewerkt: december 2026</p>

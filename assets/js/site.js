@@ -125,7 +125,7 @@
     ["Pesten, intimidatie en agressie", "Gezond werken", "pesten intimidatie seksuele intimidatie discriminatie agressie vertrouwenspersoon ongewenst gedrag Word je gepest, geïntimideerd of bedreigd op je werk? Over wat ongewenst gedrag is, bij wie je terechtkunt en wat je werkgever moet doen.", "gezond-werken/ongewenst-gedrag/"],
     ["Zorg voor een naaste en verlof", "Gezond werken", "zorgverlof kortdurend langdurend calamiteitenverlof mantelzorg werk overlijden Zorg je voor een zieke partner, kind of ouder? Over kortdurend en langdurend zorgverlof, calamiteitenverlof en het combineren van werk en zorg.", "gezond-werken/zorgverlof/"],
     ["Tools", "Tools", "tool planner rekenhulp berekenen calculator opbouwschema agenda poortwachter Gratis tools zonder registratie: Poortwachter-planner met agenda, rekenhulp loon bij ziekte, opbouwschema, gespreksvoorbereiding en meer.", "tools/"],
-    ["Poortwachter-planner", "Tools", "poortwachter planner tijdlijn berekenen datum week 6 week 8 week 42 week 52 week 93 agenda ics Vul de eerste ziektedag in en zie direct wanneer de probleemanalyse, het plan van aanpak, de 42e-weeksmelding, de eerstejaarsevaluatie en de WIA-aanvraag uiterlijk moeten. Zet alles in je agenda.", "tools/planner/"],
+    ["Poortwachter-planner", "Tools", "poortwachter planner tijdlijn berekenen datum week 6 week 8 week 42 week 52 week 93 agenda ics Vul de eerste ziektedag in en zie berekende datums voor de probleemanalyse, het plan van aanpak, de 42e-weeksmelding, de eerstejaarsevaluatie en de WIA-aanvraag. Zet alles in je agenda.", "tools/planner/"],
     ["Rekenhulp loon bij ziekte", "Tools", "loon bij ziekte berekenen 70 procent minimumloon rekenhulp loondoorbetaling jaar 1 jaar 2 cao Bereken ongeveer hoeveel brutoloon je krijgt als je ziek bent: 70% met het minimumloon als ondergrens in het eerste jaar, of het percentage uit je cao.", "tools/loon/"],
     ["Opbouwschema maken", "Tools", "opbouwschema maken uren opbouwen re-integratie schema werk hervatten Maak in een minuut een opbouwschema voor je terugkeer naar werk: van je huidige uren naar je doel, in gelijke stappen, met data. Om te bespreken met je werkgever en de bedrijfsarts.", "tools/opbouwschema/"],
     ["Gesprek voorbereiden", "Tools", "gesprek voorbereiden spiekbriefje arbo-adviseur bedrijfsarts werkgever vragen Beantwoord een paar vragen en maak een spiekbriefje voor je gesprek met de bedrijfsarts of arbodienst, je werkgever of UWV. Om te printen of te kopiëren.", "tools/gesprek-voorbereiden/"],
@@ -304,7 +304,8 @@
         const teksten = [...document.querySelectorAll(sel)].filter((el) => !el.closest(".sources, .section-nav, .tool-form, nav"))
           .map((el) => el.innerText.trim()).filter((t) => t && !/^(Laatst gecontroleerd|Last checked)/.test(t));
         const taal = (document.documentElement.lang || "nl").toLowerCase();
-        const stem = speechSynthesis.getVoices().find((v) => v.lang && v.lang.toLowerCase().startsWith(taal));
+        const passend = speechSynthesis.getVoices().filter((v) => v.lang && v.lang.toLowerCase().startsWith(taal));
+        const stem = passend.find((v) => v.localService) || passend[0];
         bezig = true;
         lees.setAttribute("aria-pressed", "true");
         lees.querySelector("span").textContent = "Stop voorlezen";

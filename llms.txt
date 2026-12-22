@@ -141,7 +141,7 @@
 
 ## Tools
 - [Tools](https://werkenherstel.online/tools/): Gratis tools zonder registratie: Poortwachter-planner met agenda, rekenhulp loon bij ziekte, opbouwschema, gespreksvoorbereiding en meer.
-- [Poortwachter-planner](https://werkenherstel.online/tools/planner/): Vul de eerste ziektedag in en zie direct wanneer de probleemanalyse, het plan van aanpak, de 42e-weeksmelding, de eerstejaarsevaluatie en de WIA-aanvraag uiterlijk moeten. Zet alles in je agenda.
+- [Poortwachter-planner](https://werkenherstel.online/tools/planner/): Vul de eerste ziektedag in en zie berekende datums voor de probleemanalyse, het plan van aanpak, de 42e-weeksmelding, de eerstejaarsevaluatie en de WIA-aanvraag. Zet alles in je agenda.
 - [Rekenhulp loon bij ziekte](https://werkenherstel.online/tools/loon/): Bereken ongeveer hoeveel brutoloon je krijgt als je ziek bent: 70% met het minimumloon als ondergrens in het eerste jaar, of het percentage uit je cao.
 - [Opbouwschema maken](https://werkenherstel.online/tools/opbouwschema/): Maak in een minuut een opbouwschema voor je terugkeer naar werk: van je huidige uren naar je doel, in gelijke stappen, met data. Om te bespreken met je werkgever en de bedrijfsarts.
 - [Gesprek voorbereiden](https://werkenherstel.online/tools/gesprek-voorbereiden/): Beantwoord een paar vragen en maak een spiekbriefje voor je gesprek met de bedrijfsarts of arbodienst, je werkgever of UWV. Om te printen of te kopiëren.
